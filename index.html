@@ -431,6 +431,7 @@ async function loadData(){
     ]);
     if(!tRes.ok || !yRes.ok) throw new Error('http');
     const [today,yday] = await Promise.all([tRes.json(),yRes.json()]);
+    if(!Array.isArray(today.books) || today.books.length===0) throw new Error('bad format');
     const yMap = {};
     (yday.books||[]).forEach(b=>yMap[b.title+'|'+b.author]=b);
     state.books = (today.books||[]).map(b=>{
