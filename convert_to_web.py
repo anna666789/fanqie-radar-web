@@ -133,7 +133,7 @@ def convert():
                 readers = parse_number(item.get("reads"))
                 prev_rank, prev_readers = yidx.get(key, (0, readers))
                 reader_delta = readers - prev_readers if prev_readers else 0
-                rank_change = prev_rank - rank_in_list if prev_rank else 0
+                # 排名变化必须在全局按在读重排后，用最终名次对比；此处只记录昨日名次
 
                 # 标签：用题材分类 + 榜单类型；简介里抓取常见关键词做补充
                 tags = [t for t in [cat_name, rank_type] if t]
@@ -163,11 +163,12 @@ def convert():
                     "words": infer_words(item, readers),
                     "readers": readers,
                     "readerDelta": reader_delta,
-                    "rankChange": rank_change,
+                    "rankChange": 0,  # 排序后统一用最终名次重算
                     "publishDate": pub,
                     "tags": tags[:5],
                     "url": item.get("url", "") or "",
                     "desc": re.sub(r"\s+", " ", desc).strip()[:120],
+                    "_prevRank": prev_rank,  # 临时字段，排序后删除
                 })
 
     if not books:
@@ -178,6 +179,9 @@ def convert():
     books.sort(key=lambda b: b["readers"], reverse=True)
     for i, b in enumerate(books, 1):
         b["rank"] = i
+        # 排名变化 = 昨日最终名次 - 今日最终名次（正数=上升/黑马）
+        prev = b.pop("_prevRank", 0)
+        b["rankChange"] = (prev - i) if prev else 0
 
     updated = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
     out = {
