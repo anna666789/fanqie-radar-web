@@ -4,7 +4,7 @@ on:
   schedule:
     # UTC 00:30 = 北京时间每天早上 08:30
     - cron: '30 0 * * *'
-  workflow_dispatch:
+  workflow_dispatch: # 允许在网页上随时手动点按钮立刻运行一次
 
 permissions:
   contents: write
@@ -25,26 +25,35 @@ jobs:
         run: |
           pip install git+https://github.com/WindXRan/fanqie-radar.git
 
-      - name: 备份昨日快照并抓取今日最新榜单
+      - name: 抓取今日真实榜单
         run: |
           mkdir -p data
+          # 采集器原始快照留在 data/，文件名形如 fanqie_female_read_ranks_YYYYMMDD.json
           fanqie-radar-scrape || true
-          LATEST_JSON=$(find . -maxdepth 3 -name "*.json" \
-            ! -name "today.json" ! -name "yesterday.json" \
-            ! -name "config.json" ! -name "ads.json" \
-            -printf "%T@ %p\n" | sort -n | tail -1 | cut -d' ' -f2-)
-          if [ -n "$LATEST_JSON" ] && [ "$LATEST_JSON" != "data/today.json" ]; then
-            cp data/today.json data/yesterday.json
-            cp "$LATEST_JSON" data/today.json
-            echo "已更新今日快照: $LATEST_JSON"
-          else
-            echo "::warning::未抓到新快照，保留昨日数据，本次不滚动"
+          COUNT=$(find data -name "fanqie_*_ranks_*.json" | wc -l)
+          echo "本次抓到 $COUNT 个榜单文件"
+          if [ "$COUNT" -eq 0 ]; then
+            echo "::warning::未抓到新榜单，沿用现有 today.json"
           fi
+
+      - name: 转换成网页格式并计算增量
+        run: |
+          # 只有抓到新文件才转换；转换脚本会对比旧 today.json 自动算每日增量
+          if find data -name "fanqie_*_ranks_*.json" | grep -q .; then
+            python3 convert_to_web.py
+          else
+            echo "::warning::跳过转换，无新数据"
+          fi
+
+      - name: 清理采集器原始文件（只保留网页需要的快照）
+        run: |
+          # 转换完成后原始多文件没用了，删掉避免仓库堆积、也避免被误读为 today
+          find data -name "fanqie_*_ranks_*.json" -delete
 
       - name: 自动提交最新数据回仓库
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/
-          git diff --staged --quiet || git commit -m "chore: 自动更新今日番茄扫榜快照 ($(date +%F))"
+          git diff --staged --quiet || git commit -m "chore: 自动更新今日番茄真实榜单 ($(date +%F))"
           git push
