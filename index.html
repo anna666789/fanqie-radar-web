@@ -422,6 +422,41 @@ function closeM(id){$(id).classList.remove('show');}
 function openM(id){$(id).classList.add('show');}
 function isHorse(b){return b.words<=state.wordLimit*10000 && (b.readerDelta>=state.deltaLimit*10000 || b.rankChange>=state.jumpLimit);}
 
+/* ---------------- 采集器原始格式 → 网页格式（浏览器端兜底转换） ---------------- */
+function parseCN(n){
+  if(typeof n==='number') return n;
+  if(!n) return 0;
+  const s=String(n).replace(/,/g,'');
+  let m=s.match(/^([\d.]+)\s*万$/); if(m) return Math.round(parseFloat(m[1])*10000);
+  m=s.match(/^([\d.]+)\s*亿$/); if(m) return Math.round(parseFloat(m[1])*1e8);
+  m=s.match(/^(\d+)/); return m?parseInt(m[1]):0;
+}
+function convertRawSnapshot(raw){
+  const gender=/女频|female/.test(raw.rank_type||'')?'女频':'男频';
+  const ltype=/新书|new/.test(raw.rank_type||'')?'新书榜':(/巅峰|peak/.test(raw.rank_type||'')?'巅峰榜':(/完结|completed/.test(raw.rank_type||'')?'完结池':'阅读榜'));
+  const seen=new Set(); const books=[]; let rank=0;
+  const d=String(raw.date||'');
+  const pub=d.length===8?`${d.slice(0,4)}-${d.slice(4,6)}-${d.slice(6)}`:'—';
+  (raw.categories||[]).forEach(cat=>{
+    (cat.books||[]).forEach(it=>{
+      const title=(it.title||'').trim(), author=(it.author||'').trim();
+      if(!title||seen.has(title+'|'+author)) return;
+      seen.add(title+'|'+author); rank++;
+      const readers=parseCN(it.reads);
+      const desc=String(it.intro||'').replace(/\s+/g,' ').trim().slice(0,120);
+      const tags=[cat.name,raw.rank_type].filter(Boolean);
+      ['重生','空间','种田','团宠','甜宠','萌宝','系统','神豪','爽文','打脸','玄学','读心术','马甲','宅斗','权谋','古言','替嫁','穿书','悬疑','灵异','逆袭'].forEach(k=>{if(desc.includes(k)&&!tags.includes(k)&&tags.length<5)tags.push(k);});
+      const chapters=it.chapters?parseInt(it.chapters):0;
+      const words=chapters?Math.max(30000,Math.min(chapters*2250,3000000)):Math.max(50000,Math.min(Math.round(readers/60),2000000));
+      books.push({rank,title,author,channel:gender,listType:ltype,score:0,favorites:0,words,
+        readers,readerDelta:0,rankChange:0,publishDate:pub,tags:tags.slice(0,5),
+        url:it.url||'',desc});
+    });
+  });
+  books.sort((a,b)=>b.readers-a.readers); books.forEach((b,i)=>b.rank=i+1);
+  return {updatedAt:d||'—',source:'fanqie-radar 真实榜单',books};
+}
+
 /* ---------------- 数据加载（云端快照 → 回退演示） ---------------- */
 async function loadData(){
   try{
@@ -430,16 +465,25 @@ async function loadData(){
       fetch('./data/yesterday.json',{cache:'no-store'})
     ]);
     if(!tRes.ok || !yRes.ok) throw new Error('http');
-    const [today,yday] = await Promise.all([tRes.json(),yRes.json()]);
+    let [today,yday] = await Promise.all([tRes.json(),yRes.json()]);
+    // 若云端是采集器原始格式（categories 嵌套），在浏览器端就地转换成网页格式
+    if(!Array.isArray(today.books) && Array.isArray(today.categories)){
+      today = convertRawSnapshot(today);
+    }
     if(!Array.isArray(today.books) || today.books.length===0) throw new Error('bad format');
+    // 真实数据：转换脚本已算好增量，直接用；演示/旧格式：回退用 yesterday 现算
+    const isReal = /fanqie-radar/.test(today.source||'');
     const yMap = {};
     (yday.books||[]).forEach(b=>yMap[b.title+'|'+b.author]=b);
     state.books = (today.books||[]).map(b=>{
-      const prev = yMap[b.title+'|'+b.author];
       const o = Object.assign({},b);
-      if(prev){ o.readerDelta = (b.readers||0)-(prev.readers||0); o.rankChange = (prev.rank||0)-(b.rank||0); }
+      if(!isReal){
+        const prev = yMap[b.title+'|'+b.author];
+        if(prev){ o.readerDelta = (b.readers||0)-(prev.readers||0); o.rankChange = (prev.rank||0)-(b.rank||0); }
+      }
       return o;
     });
+    state.source = today.source || '';
     state.updatedAt = today.updatedAt || '—';
     state.isDemo = false;
     $('modeTop').textContent = '云端快照';
