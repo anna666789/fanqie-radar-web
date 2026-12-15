@@ -28,19 +28,17 @@ jobs:
       - name: 备份昨日快照并抓取今日最新榜单
         run: |
           mkdir -p data
-          if [ -f data/today.json ]; then
-            cp data/today.json data/yesterday.json
-          fi
           fanqie-radar-scrape || true
           LATEST_JSON=$(find . -maxdepth 3 -name "*.json" \
             ! -name "today.json" ! -name "yesterday.json" \
             ! -name "config.json" ! -name "ads.json" \
             -printf "%T@ %p\n" | sort -n | tail -1 | cut -d' ' -f2-)
-          if [ -n "$LATEST_JSON" ]; then
+          if [ -n "$LATEST_JSON" ] && [ "$LATEST_JSON" != "data/today.json" ]; then
+            cp data/today.json data/yesterday.json
             cp "$LATEST_JSON" data/today.json
             echo "已更新今日快照: $LATEST_JSON"
           else
-            echo "::warning::未找到新快照，本次沿用 data/today.json"
+            echo "::warning::未抓到新快照，保留昨日数据，本次不滚动"
           fi
 
       - name: 自动提交最新数据回仓库
