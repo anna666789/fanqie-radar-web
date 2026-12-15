@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0d1117">
+<title>安娜·番茄扫版工作台</title>
+<style>
+:root{
+  --BG:#0d1117; --BG2:#111725; --CARD:#171e2e; --CARD2:#1d2638;
+  --LINE:#2a3448; --TXT:#e8eef7; --SUB:#93a1b8; --MUTE:#64748b;
+  --RED:#ff4d5e; --RED2:#ff7a86; --ORANGE:#ffa940; --GREEN:#2ecc71;
+  --BLUE:#5b8cff; --SHADOW:0 8px 30px rgba(0,0,0,.35);
+  --R:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--BG);color:var(--TXT);
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Segoe UI,Roboto,sans-serif;
+  font-size:14px;line-height:1.5;-webkit-font-smoothing:antialiased}
+body{padding-bottom:40px}
+.wrap{max-width:1440px;margin:0 auto;padding:0 18px}
+a{color:var(--BLUE);text-decoration:none}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:40;background:rgba(13,17,23,.92);
+  backdrop-filter:blur(14px);border-bottom:1px solid var(--LINE)}
+.hd{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:800;letter-spacing:.5px}
+.logo .mark{width:38px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--RED),var(--ORANGE));font-size:12px;font-weight:800;
+  letter-spacing:-1px;box-shadow:0 4px 16px rgba(255,77,94,.4)}
+.logo .ver{font-size:11px;font-weight:600;color:var(--ORANGE);border:1px solid rgba(255,169,64,.4);
+  padding:2px 7px;border-radius:20px;margin-left:2px}
+.hd .meta{font-size:12px;color:var(--SUB);display:flex;gap:14px;flex-wrap:wrap;margin-left:4px}
+.hd .meta b{color:var(--TXT);font-weight:600}
+.spacer{flex:1}
+.btn{border:1px solid var(--LINE);background:var(--CARD2);color:var(--TXT);
+  padding:8px 13px;border-radius:9px;cursor:pointer;font-size:13px;font-weight:600;
+  transition:.18s;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.btn:hover{border-color:var(--RED);color:var(--RED2)}
+.btn.primary{background:linear-gradient(135deg,var(--RED),#e23c50);border-color:transparent;color:#fff}
+.btn.primary:hover{filter:brightness(1.1);color:#fff}
+.btn.sm{padding:5px 10px;font-size:12px}
+
+/* ---------- Notice ---------- */
+.notice{display:none;margin:12px 0 0;padding:10px 14px;border-radius:10px;
+  background:rgba(255,169,64,.1);border:1px solid rgba(255,169,64,.35);color:var(--ORANGE);font-size:13px}
+.notice.show{display:flex;gap:8px;align-items:center}
+
+/* ---------- KPI ---------- */
+.kpi-sec{margin-top:16px}
+.sec-head{display:flex;align-items:center;gap:10px;margin-bottom:10px;flex-wrap:wrap}
+.sec-head h2{font-size:15px;font-weight:700}
+.pill-row{display:flex;gap:6px;flex-wrap:wrap}
+.pill{padding:5px 14px;border-radius:20px;border:1px solid var(--LINE);background:var(--CARD);
+  color:var(--SUB);cursor:pointer;font-size:13px;font-weight:600;transition:.18s}
+.pill:hover{color:var(--TXT)}
+.pill.on{background:linear-gradient(135deg,var(--RED),#d83549);border-color:transparent;color:#fff;
+  box-shadow:0 4px 14px rgba(255,77,94,.3)}
+.kpi-bar{display:flex;align-items:center;gap:8px;margin-left:auto}
+.rot-toggle{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--SUB);cursor:pointer;user-select:none}
+.rot-toggle input{accent-color:var(--RED);width:15px;height:15px;cursor:pointer}
+.arrow{width:30px;height:30px;border-radius:8px;border:1px solid var(--LINE);background:var(--CARD);
+  color:var(--SUB);cursor:pointer;font-size:16px;display:grid;place-items:center;transition:.18s}
+.arrow:hover{color:var(--RED);border-color:var(--RED)}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.kpi{background:linear-gradient(160deg,var(--CARD2),var(--CARD));border:1px solid var(--LINE);
+  border-radius:var(--R);padding:16px 18px;position:relative;overflow:hidden;box-shadow:var(--SHADOW)}
+.kpi::after{content:"";position:absolute;right:-20px;top:-20px;width:90px;height:90px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,77,94,.18),transparent 70%)}
+.kpi .k-label{font-size:12px;color:var(--SUB);font-weight:600}
+.kpi .k-val{font-size:30px;font-weight:800;margin-top:6px;letter-spacing:-.5px}
+.kpi .k-val.red{color:var(--RED2)}
+.kpi .k-val.orange{color:var(--ORANGE)}
+.kpi .k-val.green{color:var(--GREEN)}
+.kpi .k-unit{font-size:13px;font-weight:600;color:var(--SUB);margin-left:3px}
+.kpi .k-sub{font-size:11px;color:var(--MUTE);margin-top:4px}
+.ch-label{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--ORANGE);
+  font-weight:700;margin-bottom:8px}
+
+/* ---------- Layout ---------- */
+.main{display:grid;grid-template-columns:1fr 300px;gap:16px;margin-top:18px;align-items:start}
+@media(max-width:980px){.main{grid-template-columns:1fr}.kpi-grid{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- Filters ---------- */
+.panel{background:var(--CARD);border:1px solid var(--LINE);border-radius:var(--R);box-shadow:var(--SHADOW)}
+.filters{padding:14px 16px;display:flex;flex-direction:column;gap:13px}
+.f-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.sliders{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:640px){.sliders{grid-template-columns:1fr}}
+.slider-box label{display:flex;justify-content:space-between;font-size:12px;color:var(--SUB);font-weight:600;margin-bottom:7px}
+.slider-box label b{color:var(--ORANGE);font-size:13px}
+input[type=range]{width:100%;accent-color:var(--RED);height:5px;cursor:pointer}
+select,input[type=text]{background:var(--BG2);border:1px solid var(--LINE);color:var(--TXT);
+  padding:8px 10px;border-radius:8px;font-size:13px;outline:none}
+select:focus,input[type=text]:focus{border-color:var(--RED)}
+input[type=text]{min-width:190px}
+.switch{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:var(--SUB);cursor:pointer;user-select:none;font-weight:600}
+.switch input{accent-color:var(--RED);width:16px;height:16px;cursor:pointer}
+
+/* ---------- Table ---------- */
+.tbl-tools{padding:12px 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  border-top:1px solid var(--LINE)}
+.tbl-tools .cnt{font-size:12px;color:var(--SUB)}
+.tbl-tools .cnt b{color:var(--RED2)}
+.tbl-scroll{overflow-x:auto;max-height:560px;overflow-y:auto}
+table{width:100%;border-collapse:collapse;font-size:12.5px;white-space:nowrap}
+thead th{position:sticky;top:0;background:var(--CARD2);color:var(--SUB);font-weight:600;
+  text-align:left;padding:10px 12px;border-bottom:1px solid var(--LINE);z-index:2;cursor:pointer;user-select:none}
+thead th:hover{color:var(--TXT)}
+thead th .sort-ind{color:var(--RED);font-size:10px}
+tbody td{padding:9px 12px;border-bottom:1px solid rgba(42,52,72,.5)}
+tbody tr{transition:background .15s}
+tbody tr:hover{background:rgba(91,140,255,.07)}
+tbody tr.horse{background:linear-gradient(90deg,rgba(255,77,94,.09),transparent)}
+tbody tr.horse td:first-child{box-shadow:inset 3px 0 0 var(--RED)}
+.rank{font-weight:800;font-size:14px}
+.chg{font-size:11px;font-weight:700;margin-left:5px}
+.up{color:var(--RED)}.down{color:var(--GREEN)}
+.book-title{font-weight:700;color:var(--TXT)}
+.book-title .hot{color:var(--RED)}
+.author{color:var(--SUB);font-size:11px}
+.tag{display:inline-block;font-size:10px;padding:1px 6px;border-radius:5px;margin:1px 3px 1px 0;
+  background:rgba(91,140,255,.14);color:#9db8ff}
+.tag.hot-tag{background:rgba(255,77,94,.15);color:var(--RED2)}
+.badge{font-size:10px;padding:2px 7px;border-radius:5px;font-weight:700}
+.badge.horse{background:rgba(255,77,94,.18);color:var(--RED2);border:1px solid rgba(255,77,94,.35)}
+.badge.ch{background:rgba(91,140,255,.14);color:#9db8ff}
+.negative{color:var(--GREEN)}
+.rowbtn{border:1px solid var(--LINE);background:var(--BG2);color:var(--SUB);border-radius:6px;
+  padding:3px 8px;cursor:pointer;font-size:11px;margin-right:4px;transition:.15s}
+.rowbtn:hover{color:var(--RED);border-color:var(--RED)}
+.rowbtn.go:hover{color:var(--BLUE);border-color:var(--BLUE)}
+.cbx{accent-color:var(--RED);width:15px;height:15px;cursor:pointer}
+
+/* ---------- Hot words ---------- */
+.hot-panel{padding:16px;position:sticky;top:74px}
+.hot-panel h3{font-size:15px;font-weight:700;display:flex;align-items:center;gap:8px;margin-bottom:4px}
+.hot-panel .desc{font-size:11px;color:var(--MUTE);margin-bottom:12px}
+.hot-list{display:flex;flex-direction:column;gap:7px;max-height:430px;overflow-y:auto;padding-right:4px}
+.hot-item{display:flex;align-items:center;gap:9px;padding:7px 9px;border-radius:9px;background:var(--BG2);
+  border:1px solid transparent;cursor:pointer;transition:.15s}
+.hot-item:hover{border-color:var(--RED);transform:translateX(2px)}
+.hot-item .idx{width:20px;height:20px;border-radius:6px;display:grid;place-items:center;font-size:11px;
+  font-weight:800;background:var(--CARD2);color:var(--SUB);flex-shrink:0}
+.hot-item:nth-child(1) .idx{background:var(--RED);color:#fff}
+.hot-item:nth-child(2) .idx{background:#ff7a45;color:#fff}
+.hot-item:nth-child(3) .idx{background:var(--ORANGE);color:#35210a}
+.hot-item .w{flex:1;font-weight:600;font-size:13px}
+.hot-item .bar{width:54px;height:5px;border-radius:5px;background:var(--LINE);overflow:hidden}
+.hot-item .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--RED),var(--ORANGE))}
+.hot-item .n{font-size:11px;color:var(--SUB);width:22px;text-align:right}
+.hint{font-size:11px;color:var(--MUTE);margin-top:12px;line-height:1.6}
+
+/* ---------- Modal ---------- */
+.mask{position:fixed;inset:0;background:rgba(0,0,0,.7);backdrop-filter:blur(4px);z-index:100;
+  display:none;align-items:center;justify-content:center;padding:18px}
+.mask.show{display:flex}
+.modal{background:var(--CARD);border:1px solid var(--LINE);border-radius:16px;width:100%;max-width:560px;
+  max-height:86vh;overflow-y:auto;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.modal.wide{max-width:680px}
+.m-hd{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--LINE)}
+.m-hd h3{font-size:16px;font-weight:700}
+.m-close{background:none;border:none;color:var(--SUB);font-size:22px;cursor:pointer;line-height:1}
+.m-close:hover{color:var(--RED)}
+.m-body{padding:20px}
+.m-foot{padding:14px 20px;border-top:1px solid var(--LINE);display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap}
+.detail-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:14px}
+@media(max-width:520px){.detail-grid{grid-template-columns:1fr}}
+.d-item{background:var(--BG2);border-radius:10px;padding:10px 12px}
+.d-item .l{font-size:11px;color:var(--MUTE)}
+.d-item .v{font-size:15px;font-weight:700;margin-top:2px}
+.desc-box{background:var(--BG2);border-radius:10px;padding:12px;font-size:13px;color:var(--SUB);line-height:1.7}
+.step{background:var(--BG2);border-radius:10px;padding:12px 14px;margin-bottom:10px;font-size:13px;line-height:1.7}
+.step b{color:var(--ORANGE)}
+.code{background:#0a0e16;border:1px solid var(--LINE);border-radius:8px;padding:12px;font-family:ui-monospace,Menlo,Consolas,monospace;
+  font-size:12px;color:#9db8ff;white-space:pre-wrap;word-break:break-all;margin-top:8px}
+.pass-input{width:100%;padding:11px 12px;font-size:16px;text-align:center;letter-spacing:4px}
+.lock-ico{font-size:44px;text-align:center;margin:6px 0 12px}
+.err{color:var(--RED2);font-size:12px;text-align:center;margin-top:8px;min-height:16px}
+
+footer{text-align:center;color:var(--MUTE);font-size:12px;margin-top:26px;padding:18px;line-height:1.8}
+footer .v{color:var(--ORANGE)}
+.toast{position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);background:var(--RED);
+  color:#fff;padding:11px 22px;border-radius:10px;font-size:13px;font-weight:600;z-index:200;
+  opacity:0;transition:.25s;pointer-events:none;box-shadow:var(--SHADOW)}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+</style>
+</head>
+<body>
+
+<!-- ============ 暗号锁遮罩 ============ -->
+<div class="mask" id="lockMask" style="z-index:300">
+  <div class="modal" style="max-width:380px">
+    <div class="m-hd"><h3>🔒 访问受限</h3></div>
+    <div class="m-body">
+      <div class="lock-ico">🔐</div>
+      <div style="text-align:center;color:var(--SUB);font-size:13px;margin-bottom:16px">请输入访问暗号查看榜单</div>
+      <input class="pass-input" type="password" id="lockInput" placeholder="••••••" autocomplete="off">
+      <div class="err" id="lockErr"></div>
+    </div>
+    <div class="m-foot" style="justify-content:center">
+      <button class="btn primary" onclick="submitLock()">解锁查看</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Header ============ -->
+<header>
+  <div class="wrap hd">
+    <div class="logo"><span class="mark">安娜</span><span>安娜·番茄扫版工作台</span><span class="ver" id="verTop">v1.1.0</span></div>
+    <div class="meta">
+      <span>数据更新：<b id="updTop">加载中…</b></span>
+      <span>模式：<b id="modeTop">—</b></span>
+    </div>
+    <div class="spacer"></div>
+    <button class="btn" onclick="openShare()">📤 分享与暗号</button>
+    <button class="btn primary" onclick="scrollToTable()">📊 开始扫榜</button>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="notice" id="notice">ℹ️ 未检测到云端快照（data/today.json），当前展示<strong>内置演示数据</strong>。部署到静态托管后将自动读取真实数据。</div>
+
+  <!-- ============ KPI ============ -->
+  <section class="kpi-sec">
+    <div class="sec-head">
+      <h2>📈 频道概览</h2>
+      <div class="pill-row" id="kpiPills"></div>
+      <div class="kpi-bar">
+        <label class="rot-toggle"><input type="checkbox" id="rotChk" checked> 自动轮播</label>
+        <button class="arrow" onclick="moveKpi(-1)" title="上一个">‹</button>
+        <button class="arrow" onclick="moveKpi(1)" title="下一个">›</button>
+      </div>
+    </div>
+    <div class="kpi-grid" id="kpiGrid"></div>
+  </section>
+
+  <!-- ============ Main ============ -->
+  <div class="main">
+    <!-- Left: filters + table -->
+    <div>
+      <div class="panel">
+        <div class="filters">
+          <div class="f-row">
+            <div class="pill-row" id="chPills"></div>
+            <div class="spacer"></div>
+            <label class="switch"><input type="checkbox" id="onlyHorse"> 仅看黑马</label>
+            <input type="text" id="search" placeholder="🔍 书名 / 作者 / 标签 搜索">
+          </div>
+          <div class="sliders">
+            <div class="slider-box">
+              <label>黑马字数上限 <b id="wordVal">30 万</b></label>
+              <input type="range" id="wordLimit" min="10" max="60" step="1" value="30">
+            </div>
+            <div class="slider-box">
+              <label>单日最低在读增量 <b id="deltaVal">2.0 万</b></label>
+              <input type="range" id="deltaLimit" min="0" max="5" step="0.1" value="2">
+            </div>
+            <div class="slider-box">
+              <label>最低排名跃升 <b id="jumpVal">10 位</b></label>
+              <input type="range" id="jumpLimit" min="0" max="30" step="1" value="10">
+            </div>
+          </div>
+          <div class="f-row">
+            <span style="font-size:12px;color:var(--SUB);font-weight:600">排序：</span>
+            <select id="sortBy">
+              <option value="readerDelta">在读日增量</option>
+              <option value="readers">当前在读</option>
+              <option value="favorites">收藏数</option>
+              <option value="score">评分</option>
+              <option value="rankChange">排名跃升</option>
+              <option value="words">字数</option>
+              <option value="rank">排名</option>
+            </select>
+            <button class="btn sm" id="sortDirBtn" data-dir="desc" onclick="toggleSortDir()">↓ 降序</button>
+            <div class="spacer"></div>
+            <button class="btn sm" onclick="document.getElementById('jsonFile').click()">📥 导入 JSON</button>
+            <input type="file" id="jsonFile" accept="application/json,.json" style="display:none" onchange="importJSON(event)">
+          </div>
+        </div>
+        <div class="tbl-tools">
+          <span class="cnt">共 <b id="rowCnt">0</b> 本 · 命中黑马 <b id="horseCnt">0</b> 本</span>
+          <span class="cnt" id="selInfo" style="display:none">已勾选 <b id="selCnt">0</b> 本</span>
+          <div class="spacer"></div>
+          <button class="btn sm" onclick="exportCSV()">💾 导出 CSV</button>
+          <button class="btn sm primary" onclick="genBreakdown()">🤖 生成 AI 拆解指令</button>
+        </div>
+        <div class="tbl-scroll">
+          <table>
+            <thead><tr>
+              <th style="width:30px"><input type="checkbox" class="cbx" id="selAll" onchange="toggleAll(this)" title="全选"></th>
+              <th data-key="rank">排名</th>
+              <th>书名 / 作者</th>
+              <th>频道 / 榜单</th>
+              <th data-key="score">评分</th>
+              <th data-key="favorites">收藏</th>
+              <th data-key="words">字数</th>
+              <th data-key="readers">当前在读</th>
+              <th data-key="readerDelta">在读日增</th>
+              <th data-key="rankChange">排名变化</th>
+              <th>上架时间</th>
+              <th>操作</th>
+            </tr></thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: hot words -->
+    <div class="panel hot-panel">
+      <h3>🔥 高频热词 Top 15</h3>
+      <div class="desc">当前榜单书名 + 标签的爽点词统计 · 点击联动筛选</div>
+      <div class="hot-list" id="hotList"></div>
+      <div class="hint">提示：热词会与频道、滑块阈值叠加生效。再次点击同一热词可取消筛选。</div>
+    </div>
+  </div>
+
+  <footer>
+    <div>安娜·番茄扫版工作台 · 版本号 <span class="v" id="verBottom">v1.1.0</span> · 数据时间 <span id="updBottom">—</span></div>
+    <div>数据仅供选题参考 · 黑马算法：字数≤阈值 且（日增≥阈值 或 排名跃升≥阈值）</div>
+  </footer>
+</div>
+
+<!-- ============ Modals ============ -->
+<div class="mask" id="detailMask">
+  <div class="modal">
+    <div class="m-hd"><h3 id="detailTitle">书籍详情</h3><button class="m-close" onclick="closeM('detailMask')">×</button></div>
+    <div class="m-body" id="detailBody"></div>
+    <div class="m-foot"><button class="btn primary" id="detailGo" onclick="window.open(this.dataset.url,'_blank')">🔗 直达作品页</button><button class="btn" onclick="closeM('detailMask')">关闭</button></div>
+  </div>
+</div>
+
+<div class="mask" id="shareMask">
+  <div class="modal">
+    <div class="m-hd"><h3>📤 分享与暗号</h3><button class="m-close" onclick="closeM('shareMask')">×</button></div>
+    <div class="m-body">
+      <div class="step"><b>① 复制当前网址</b><div class="code" id="urlText"></div></div>
+      <div class="step"><b>② iPhone（Safari）</b><br>打开网址 → 点底部「分享」→ 下滑点「添加到主屏幕」→ 命名"番茄扫版"→ 添加。</div>
+      <div class="step"><b>③ Android（Chrome / Edge）</b><br>打开网址 → 点右上「⋮」→ 点「添加到主屏幕」即可。</div>
+      <div class="step"><b>④ 临时预览暗号锁效果</b><br>在下方输入暗号并点"预览"，可查看锁定界面（仅本地预览，不改变配置）。
+        <input type="text" class="pass-input" id="previewPass" placeholder="输入暗号预览" style="margin-top:10px;text-align:left;letter-spacing:0;font-size:13px">
+      </div>
+    </div>
+    <div class="m-foot">
+      <button class="btn" onclick="previewLock()">🔒 预览锁定效果</button>
+      <button class="btn primary" onclick="copyURL()">📋 复制网址</button>
+    </div>
+  </div>
+</div>
+
+<div class="mask" id="breakMask">
+  <div class="modal wide">
+    <div class="m-hd"><h3>🤖 资深主编 · 爆款拆解指令</h3><button class="m-close" onclick="closeM('breakMask')">×</button></div>
+    <div class="m-body">
+      <div class="desc" style="font-size:12px;color:var(--SUB);margin-bottom:10px">已按勾选书籍（未勾选则取 Top10 黑马）生成，可直接复制发给 AI。</div>
+      <div class="code" id="breakText" style="max-height:50vh;overflow-y:auto"></div>
+    </div>
+    <div class="m-foot"><button class="btn primary" onclick="copyBreak()">📋 复制指令</button><button class="btn" onclick="closeM('breakMask')">关闭</button></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* =====================================================================
+   安娜·番茄扫版工作台  v1.1.0
+   配置项：访问暗号（留空则直接进入；填入后需输对口令才能看到榜单）
+   ===================================================================== */
+const ACCESS_PASSCODE = 'anna';   // ← 访问暗号（拼音，避免中文输入法打不出）：需输对才能看榜单（留空则直接进入）
+
+/* ---------------- 内置演示数据（20 本，覆盖短篇/女频/男频） ---------------- */
+const DEMO_BOOKS = [
+ {rank:1,title:"离婚后我靠带娃爆红全网",author:"甜橙",channel:"短篇",listType:"新书榜",score:9.2,favorites:124000,words:186000,readers:428000,readerDelta:32000,rankChange:18,publishDate:"2026-11-28",tags:["萌宝","逆袭","甜宠","直播"],url:"https://fanqienovel.com/search?keyword=离婚后我靠带娃爆红全网",desc:"被净身出户后，她带崽直播卖货，反手把前夫一家按在地上摩擦，萌娃一句妈咪我护着你，全网泪目。"},
+ {rank:2,title:"重生九零：辣妈的黄金时代",author:"小满",channel:"短篇",listType:"飙升榜",score:9.0,favorites:98000,words:253000,readers:381000,readerDelta:26000,rankChange:12,publishDate:"2026-12-01",tags:["重生","年代","空间","暴富"],url:"https://fanqienovel.com/search?keyword=重生九零辣妈的黄金时代",desc:"重回九零，她手握空间囤满物资，先把渣男踹了，再牵着兵哥哥的手走上人生巅峰。"},
+ {rank:3,title:"被读心后全家宠上天",author:"软软",channel:"短篇",listType:"阅读榜",score:8.8,favorites:151000,words:315000,readers:552000,readerDelta:14000,rankChange:3,publishDate:"2026-10-12",tags:["读心术","团宠","甜宠","马甲"],url:"https://fanqienovel.com/search?keyword=被读心后全家宠上天",desc:"她能听见全家的心声，表面嫌弃实则宠溺，跌宕反差萌到读者尖叫。"},
+ {rank:4,title:"逃荒路上我靠空间囤货",author:"粥粥",channel:"短篇",listType:"新书榜",score:9.1,favorites:72000,words:221000,readers:297000,readerDelta:21000,rankChange:9,publishDate:"2026-12-03",tags:["逃荒","空间","种田","求生"],url:"https://fanqienovel.com/search?keyword=逃荒路上我靠空间囤货",desc:"大旱逃荒，别人啃树皮，她空间里堆满粮食，一路低调苟活还顺手救了未来权臣。"},
+ {rank:5,title:"开局签到一个亿",author:"黑马王子",channel:"短篇",listType:"飙升榜",score:8.9,favorites:85000,words:289000,readers:334000,readerDelta:18000,rankChange:11,publishDate:"2026-11-20",tags:["系统","神豪","爽文","打脸"],url:"https://fanqienovel.com/search?keyword=开局签到一个亿",desc:"失业青年激活签到系统，第一天到账一个亿，从此花钱如流水，专治各种不服。"},
+ {rank:6,title:"小可怜她被七个哥哥宠疯了",author:"桃花酿",channel:"短篇",listType:"阅读榜",score:9.3,favorites:182000,words:456000,readers:613000,readerDelta:9000,rankChange:-2,publishDate:"2026-09-05",tags:["团宠","萌宝","甜宠","豪门"],url:"https://fanqienovel.com/search?keyword=小可怜她被七个哥哥宠疯了",desc:"被抱错回豪门的小可怜，七个哥哥个个宠妹狂魔，一夜间倾全城。"},
+ {rank:7,title:"重生八零：媳妇不好惹",author:"橘子汽水",channel:"短篇",listType:"新书榜",score:8.7,favorites:61000,words:198000,readers:256000,readerDelta:24000,rankChange:15,publishDate:"2026-12-05",tags:["重生","年代","虐渣","种田"],url:"https://fanqienovel.com/search?keyword=重生八零媳妇不好惹",desc:"被婆婆逼死，重生八零她手撕极品，搞起小生意，把日子过得红红火火。"},
+ {rank:8,title:"侯府夫人爱种田",author:"顾里",channel:"女频",listType:"新书榜",score:9.4,favorites:137000,words:274000,readers:479000,readerDelta:36000,rankChange:22,publishDate:"2026-11-30",tags:["种田","宅斗","甜宠","美食"],url:"https://fanqienovel.com/search?keyword=侯府夫人爱种田",desc:"现代农学博士穿成落魄侯府夫人，靠种田养花逆袭，把冷面侯爷喂成了忠犬。"},
+ {rank:9,title:"权臣的掌心娇又逃了",author:"云朵糖",channel:"女频",listType:"飙升榜",score:9.1,favorites:164000,words:342000,readers:583000,readerDelta:28000,rankChange:14,publishDate:"2026-11-02",tags:["权谋","甜宠","追妻火葬场","古言"],url:"https://fanqienovel.com/search?keyword=权臣的掌心娇又逃了",desc:"她逃他追，权臣跪地求原谅，虐甜交织让女频读者彻夜追更。"},
+ {rank:10,title:"全京城都等我算命",author:"白茶",channel:"女频",listType:"阅读榜",score:9.5,favorites:213000,words:296000,readers:715000,readerDelta:23000,rankChange:8,publishDate:"2026-10-18",tags:["算命","玄学","爽文","古言"],url:"https://fanqienovel.com/search?keyword=全京城都等我算命",desc:"她一卦定生死，王公贵族排队求签，一介弱女子成了京城最抢手的人。"},
+ {rank:11,title:"替嫁后王爷真香了",author:"青柠",channel:"女频",listType:"新书榜",score:8.9,favorites:91000,words:238000,readers:352000,readerDelta:19000,rankChange:16,publishDate:"2026-12-02",tags:["替嫁","先婚后爱","甜宠","古言"],url:"https://fanqienovel.com/search?keyword=替嫁后王爷真香了",desc:"她被迫替嫁病弱王爷，谁料王爷反转宠妻，真香现场甜到齁。"},
+ {rank:12,title:"我给反派当亲娘",author:"墨玉",channel:"女频",listType:"飙升榜",score:9.0,favorites:128000,words:381000,readers:496000,readerDelta:12000,rankChange:5,publishDate:"2026-10-25",tags:["穿书","萌宝","养崽","反转"],url:"https://fanqienovel.com/search?keyword=我给反派当亲娘",desc:"穿成反派亲娘，她决定从小好好养，结果反崽成了护妈狂魔，剧情全崩了。"},
+ {rank:13,title:"长安第一女法医",author:"沈青衣",channel:"女频",listType:"阅读榜",score:9.6,favorites:256000,words:527000,readers:832000,readerDelta:8000,rankChange:-3,publishDate:"2026-08-14",tags:["法医","悬疑","女强","古言"],url:"https://fanqienovel.com/search?keyword=长安第一女法医",desc:"她以尸骨为证，破尽长安奇案，女子探案多年稳居女频悬疑榜首。"},
+ {rank:14,title:"寒门贵女她不装了",author:"苏晚",channel:"女频",listType:"新书榜",score:9.2,favorites:78000,words:215000,readerDelta:27000,rankChange:19,publishDate:"2026-12-06",tags:["寒门","逆袭","打脸","爽文"],url:"https://fanqienovel.com/search?keyword=寒门贵女她不装了",desc:"装了十年废物，一朝暴露惊世才华，满堂贵胄纷纷被打脸。"},
+ {rank:15,title:"我的收益有点野",author:"一刀",channel:"男频",listType:"飙升榜",score:9.3,favorites:189000,words:263000,readers:647000,readerDelta:41000,rankChange:25,publishDate:"2026-11-15",tags:["系统","神豪","爽文","都市"],url:"https://fanqienovel.com/search?keyword=我的收益有点野",desc:"每天签到收益翻倍，从负债累累到首富人生，爽感拉满的都市神豪文。"},
+ {rank:16,title:"全球诡异：我守夜人",author:"悬疑大佬",channel:"男频",listType:"新书榜",score:9.1,favorites:142000,words:338000,readers:524000,readerDelta:25000,rankChange:13,publishDate:"2026-11-08",tags:["诡异","无限流","悬疑","灵异"],url:"https://fanqienovel.com/search?keyword=全球诡异我守夜人",desc:"诡异降临，他成守夜人，夜夜与鬼怪博弈，惊悚氛围拉满。"},
+ {rank:17,title:"从流放开始当首富",author:"风起",channel:"男频",listType:"阅读榜",score:9.4,favorites:227000,words:412000,readers:778000,readerDelta:16000,rankChange:6,publishDate:"2026-09-28",tags:["流放","种田","经商","历史"],url:"https://fanqienovel.com/search?keyword=从流放开始当首富",desc:"被流放蛮荒，他靠现代知识建城经商，最终富可敌国。"},
+ {rank:18,title:"灵气复苏：我加点就变强",author:"番茄炖土豆",channel:"男频",listType:"飙升榜",score:8.8,favorites:115000,words:291000,readers:453000,readerDelta:29000,rankChange:21,publishDate:"2026-11-22",tags:["灵气复苏","系统","升级","玄幻"],url:"https://fanqienovel.com/search?keyword=灵气复苏我加点就变强",desc:"灵气复苏，别人苦修他加点，一路碾压各路天骄。"},
+ {rank:19,title:"我在大理寺当仵作",author:"历史虫",channel:"男频",listType:"新书榜",score:9.0,favorites:83000,words:247000,readers:318000,readerDelta:22000,rankChange:17,publishDate:"2026-12-04",tags:["仵作","悬疑","探案","古言"],url:"https://fanqienovel.com/search?keyword=我在大理寺当仵作",desc:"现代法医穿成大理寺仵作，验尸断案，破尽奇案名扬天下。"},
+ {rank:20,title:"重生2000：从摆摊开始",author:"咸鱼翻身",channel:"男频",listType:"阅读榜",score:9.7,favorites:304000,words:685000,readers:921000,readerDelta:11000,rankChange:-5,publishDate:"2026-07-19",tags:["重生","年代","经商","爽文"],url:"https://fanqienovel.com/search?keyword=重生2000从摆摊开始",desc:"重回2000，从地摊到商业帝国，时代红利尽收囊中，男频经典常青树。"}
+];
+// 清洗演示数据里个别混入的杂志/占位字样
+DEMO_BOOKS.forEach(b=>{b.author=b.author.trim();b.title=b.title.replace(/[a-zA-Z_]+/g,'').trim();
+  b.desc=b.desc.replace(/_resources /g,'');});
+
+/* ---------------- 全局状态 ---------------- */
+const HOT_WORDS_LIB = ["重生","空间","种田","团宠","甜宠","萌宝","系统","神豪","爽文","打脸","玄学","算命","读心术","马甲","宅斗","美食","权谋","追妻火葬场","古言","替嫁","先婚后爱","穿书","养崽","反转","悬疑","诡异","无限流","灵异","女强","法医","逆袭","寒门","灵气复苏","升级","仵作","经商","年代","流放","虐渣"];
+const CHANNELS = ["全部频道","短篇","女频","男频"];   // 女频在男频前
+const state = {
+  books: DEMO_BOOKS.slice(),
+  channel: "全部频道",
+  wordLimit: 30, deltaLimit: 2, jumpLimit: 10,
+  keyword: "", onlyHorse: false,
+  sortBy: "readerDelta", sortDir: "desc",
+  selected: new Set(),
+  kpiIndex: 1, // 短篇
+  rotTimer: null,
+  updatedAt: "—", isDemo: true
+};
+
+/* ---------------- 工具函数 ---------------- */
+const $ = id => document.getElementById(id);
+const fmt = n => n>=10000 ? (n/10000).toFixed(1)+'万' : String(n);
+function toast(msg){const t=$('toast');t.textContent=msg;t.classList.add('show');clearTimeout(t._t);t._t=setTimeout(()=>t.classList.remove('show'),2200);}
+function closeM(id){$(id).classList.remove('show');}
+function openM(id){$(id).classList.add('show');}
+function isHorse(b){return b.words<=state.wordLimit*10000 && (b.readerDelta>=state.deltaLimit*10000 || b.rankChange>=state.jumpLimit);}
+
+/* ---------------- 数据加载（云端快照 → 回退演示） ---------------- */
+async function loadData(){
+  try{
+    const [tRes,yRes] = await Promise.all([
+      fetch('./data/today.json',{cache:'no-store'}),
+      fetch('./data/yesterday.json',{cache:'no-store'})
+    ]);
+    if(!tRes.ok || !yRes.ok) throw new Error('http');
+    const [today,yday] = await Promise.all([tRes.json(),yRes.json()]);
+    const yMap = {};
+    (yday.books||[]).forEach(b=>yMap[b.title+'|'+b.author]=b);
+    state.books = (today.books||[]).map(b=>{
+      const prev = yMap[b.title+'|'+b.author];
+      const o = Object.assign({},b);
+      if(prev){ o.readerDelta = (b.readers||0)-(prev.readers||0); o.rankChange = (prev.rank||0)-(b.rank||0); }
+      return o;
+    });
+    state.updatedAt = today.updatedAt || '—';
+    state.isDemo = false;
+    $('modeTop').textContent = '云端快照';
+  }catch(e){
+    state.books = DEMO_BOOKS.slice();
+    state.updatedAt = '2026-12-15 08:30（演示）';
+    state.isDemo = true;
+    $('modeTop').textContent = '演示数据';
+    $('notice').classList.add('show');
+  }
+  $('updTop').textContent = state.updatedAt;
+  $('updBottom').textContent = state.updatedAt;
+  renderAll();
+}
+
+/* ---------------- 筛选 ---------------- */
+function filtered(opts={}){
+  const ch = opts.channel!==undefined ? opts.channel : state.channel;
+  const useKw = opts.useKeyword!==false, useHorse=opts.useHorse!==false;
+  let list = state.books.slice();
+  if(ch!=="全部频道") list=list.filter(b=>b.channel===ch);
+  if(useKw && state.keyword){
+    const k=state.keyword.toLowerCase();
+    list=list.filter(b=> (b.title+b.author+(b.tags||[]).join('')).toLowerCase().includes(k));
+  }
+  if(useHorse && state.onlyHorse) list=list.filter(isHorse);
+  return list;
+}
+
+/* ---------------- KPI ---------------- */
+function renderKpiPills(){
+  $('kpiPills').innerHTML = CHANNELS.slice(1).map((c,i)=>
+    `<div class="pill ${i+1===state.kpiIndex?'on':''}" data-kpi="${i+1}" onclick="setKpi(${i+1})">${c}</div>`).join('');
+}
+function setKpi(i){state.kpiIndex=i;moveKpi(0);}
+function moveKpi(d){
+  state.kpiIndex=(state.kpiIndex-1+d+3)%3+1;
+  renderKpiPills();renderKpi();
+}
+function renderKpi(){
+  const ch=CHANNELS[state.kpiIndex];
+  const list=filtered({channel:ch});
+  const hits=list.filter(isHorse);
+  const maxDelta=list.length?Math.max.apply(null,list.map(b=>b.readerDelta)):0;
+  const avgWords=hits.length?Math.round(hits.reduce((s,b)=>s+b.words,0)/hits.length/10000*10)/10:0;
+  const cards=[
+    {l:'当前筛选书目',v:list.length,u:'本',c:'',s:'当前阈值与关键词下'},
+    {l:'命中黑马潜力书',v:hits.length,u:'本',c:'red',s:'满足黑马算法'},
+    {l:'今日最高日增在读',v:fmt(maxDelta),u:'',c:'orange',s:'单本最高增量'},
+    {l:'黑马平均字数',v:avgWords,u:'万字',c:'green',s:'命中书平均'}
+  ];
+  $('kpiGrid').innerHTML=`<div style="grid-column:1/-1"><span class="ch-label">📍 ${ch}（第 ${state.kpiIndex}/3 个频道）</span></div>`+
+    cards.map(c=>`<div class="kpi"><div class="k-label">${c.l}</div>
+      <div class="k-val ${c.c}">${c.v}<span class="k-unit">${c.u}</span></div>
+      <div class="k-sub">${c.s}</div></div>`).join('');
+}
+
+/* ---------------- 表格 ---------------- */
+function renderTable(){
+  const list=filtered();
+  const key=state.sortBy,dir=state.sortDir==='desc'?-1:1;
+  list.sort((a,b)=>((a[key]||0)-(b[key]||0))*dir);
+  $('rowCnt').textContent=list.length;
+  $('horseCnt').textContent=list.filter(isHorse).length;
+  const tbody=$('tbody');
+  if(!list.length){tbody.innerHTML='<tr><td colspan="12" style="text-align:center;color:var(--MUTE);padding:30px">没有符合条件的书目，试着放宽阈值或清除搜索。</td></tr>';return;}
+  tbody.innerHTML=list.map(b=>{
+    const horse=isHorse(b);
+    const chg=b.rankChange>0?`<span class="chg up">▲${b.rankChange}</span>`:(b.rankChange<0?`<span class="chg down">▼${Math.abs(b.rankChange)}</span>`:'<span class="chg" style="color:var(--MUTE)">—</span>');
+    const tags=(b.tags||[]).map(t=>`<span class="tag ${state.keyword&&t.toLowerCase().includes(state.keyword.toLowerCase())?'hot-tag':''}">#${t}</span>`).join('');
+    return `<tr class="${horse?'horse':''}">
+      <td><input type="checkbox" class="cbx row-sel" data-t="${encodeURIComponent(b.title)}" ${state.selected.has(b.title)?'checked':''} onchange="toggleSel(this)"></td>
+      <td><span class="rank">${b.rank}</span>${chg}</td>
+      <td><div class="book-title">${horse?'<span class="hot">🔥</span> ':''}${b.title}</div><div class="author">${b.author}</div></td>
+      <td><span class="badge ch">${b.channel}</span><div style="font-size:11px;color:var(--SUB);margin-top:3px">${b.listType}</div></td>
+      <td>${b.score}</td>
+      <td>${fmt(b.favorites)}</td>
+      <td>${(b.words/10000).toFixed(1)}万</td>
+      <td style="font-weight:700">${fmt(b.readers)}</td>
+      <td style="font-weight:800;color:${b.readerDelta>=0?'var(--RED)':'var(--GREEN)'}">${b.readerDelta>=0?'+':'-'}${fmt(Math.abs(b.readerDelta))}</td>
+      <td>${chg}</td>
+      <td style="color:var(--SUB)">${b.publishDate}</td>
+      <td><button class="rowbtn" onclick="showDetail('${encodeURIComponent(b.title)}')">详情</button><button class="rowbtn go" onclick="window.open('${b.url}','_blank')">直达</button></td>
+    </tr>`;
+  }).join('');
+  updateSelInfo();
+}
+
+/* ---------------- 热词 ---------------- */
+function renderHot(){
+  const list=filtered({useKeyword:false});
+  const cnt={};
+  list.forEach(b=>{
+    (b.tags||[]).forEach(t=>cnt[t]=(cnt[t]||0)+1);
+    HOT_WORDS_LIB.forEach(w=>{ if(b.title.includes(w)) cnt[w]=(cnt[w]||0)+1; });
+  });
+  const top=Object.entries(cnt).sort((a,b)=>b[1]-a[1]).slice(0,15);
+  const max=top.length?top[0][1]:1;
+  $('hotList').innerHTML=top.length?top.map(([w,n],i)=>
+    `<div class="hot-item ${state.keyword===w?'on':''}" onclick="toggleHot('${w}')" style="${state.keyword===w?'border-color:var(--RED)':''}">
+      <span class="idx">${i+1}</span><span class="w">${w}</span>
+      <span class="bar"><i style="width:${n/max*100}%"></i></span><span class="n">${n}</span>
+    </div>`).join(''):'<div style="color:var(--MUTE);font-size:12px;text-align:center;padding:20px">暂无热词</div>';
+}
+function toggleHot(w){ state.keyword = state.keyword===w?'':w; $('search').value=state.keyword; renderAll(); }
+
+/* ---------------- 选择 / 全选 ---------------- */
+function toggleSel(el){const t=decodeURIComponent(el.dataset.t);el.checked?state.selected.add(t):state.selected.delete(t);updateSelInfo();}
+function toggleAll(el){
+  const list=filtered();
+  list.forEach(b=>el.checked?state.selected.add(b.title):state.selected.delete(b.title));
+  renderTable();
+}
+function updateSelInfo(){
+  $('selInfo').style.display=state.selected.size?'inline':'none';
+  $('selCnt').textContent=state.selected.size;
+  const all=[...document.querySelectorAll('.row-sel')];
+  $('selAll').checked=all.length>0&&all.every(x=>x.checked);
+}
+
+/* ---------------- 详情 ---------------- */
+function showDetail(enc){
+  const t=decodeURIComponent(enc);
+  const b=state.books.find(x=>x.title===t);if(!b)return;
+  $('detailTitle').textContent=b.title;
+  const chg=b.rankChange>0?`<span class="up">▲ 跃升 ${b.rankChange} 位</span>`:(b.rankChange<0?`<span class="down">▼ 下降 ${Math.abs(b.rankChange)} 位</span>`:'持平');
+  $('detailBody').innerHTML=`
+    <div class="detail-grid">
+      <div class="d-item"><div class="l">作者 / 频道</div><div class="v">${b.author} · ${b.channel}</div></div>
+      <div class="d-item"><div class="l">榜单 / 排名</div><div class="v">${b.listType} · 第 ${b.rank} 名</div></div>
+      <div class="d-item"><div class="l">评分</div><div class="v">${b.score}</div></div>
+      <div class="d-item"><div class="l">收藏</div><div class="v">${fmt(b.favorites)}</div></div>
+      <div class="d-item"><div class="l">字数</div><div class="v">${(b.words/10000).toFixed(1)} 万字</div></div>
+      <div class="d-item"><div class="l">当前在读</div><div class="v">${fmt(b.readers)}</div></div>
+      <div class="d-item"><div class="l">在读日增</div><div class="v" style="color:${b.readerDelta>=0?'var(--RED)':'var(--GREEN)'}">${b.readerDelta>=0?'+':''}${fmt(b.readerDelta)}</div></div>
+      <div class="d-item"><div class="l">排名变化</div><div class="v">${chg}</div></div>
+      <div class="d-item"><div class="l">上架时间</div><div class="v">${b.publishDate}</div></div>
+      <div class="d-item"><div class="l">黑马判定</div><div class="v">${isHorse(b)?'<span style="color:var(--RED)">🔥 命中黑马</span>':'普通'}</div></div>
+    </div>
+    <div style="margin-bottom:10px">${(b.tags||[]).map(t=>`<span class="tag">#${t}</span>`).join('')}</div>
+    <div class="desc-box">${b.desc||'暂无简介'}</div>`;
+  $('detailGo').dataset.url=b.url;
+  openM('detailMask');
+}
+
+/* ---------------- 导出 CSV ---------------- */
+function exportCSV(){
+  const list=filtered();
+  const head=["排名","书名","作者","频道","榜单","评分","收藏","字数","当前在读","在读日增","排名变化","上架时间","标签","链接"];
+  const rows=list.map(b=>[b.rank,b.title,b.author,b.channel,b.listType,b.score,b.favorites,b.words,b.readers,b.readerDelta,b.rankChange,b.publishDate,(b.tags||[]).join('/'),b.url]);
+  const esc=v=>`"${String(v).replace(/"/g,'""')}"`;
+  const csv='\ufeff'+[head,...rows].map(r=>r.map(esc).join(',')).join('\r\n');
+  const blob=new Blob([csv],{type:'text/csv;charset=utf-8;'});
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download=`番茄扫版日报_${state.updatedAt.slice(0,10).replace(/\D/g,'')||'today'}.csv`;
+  a.click();URL.revokeObjectURL(a.href);
+  toast(`已导出 ${list.length} 本（UTF-8 CSV）`);
+}
+
+/* ---------------- 导入 JSON ---------------- */
+function importJSON(e){
+  const f=e.target.files[0];if(!f)return;
+  const r=new FileReader();
+  r.onload=()=>{
+    try{
+      const obj=JSON.parse(r.result);
+      const arr=Array.isArray(obj)?obj:(obj.books||obj.data||[]);
+      if(!arr.length) throw new Error('空数据');
+      state.books=arr.map(b=>Object.assign({rank:0,title:'',author:'',channel:'男频',listType:'阅读榜',score:0,favorites:0,words:0,readers:0,readerDelta:0,rankChange:0,publishDate:'—',tags:[],url:'#',desc:''},b));
+      state.isDemo=false;state.updatedAt='本地导入 '+new Date().toLocaleString('zh-CN');
+      $('updTop').textContent=state.updatedAt;$('updBottom').textContent=state.updatedAt;
+      $('modeTop').textContent='本地导入';
+      $('notice').classList.remove('show');
+      renderAll();toast(`已导入 ${arr.length} 本`);
+    }catch(err){toast('导入失败：JSON 格式不正确');}
+  };
+  r.readAsText(f);e.target.value='';
+}
+
+/* ---------------- AI 拆解指令 ---------------- */
+function genBreakdown(){
+  let picks;
+  if(state.selected.size){
+    picks=state.books.filter(b=>state.selected.has(b.title));
+  }else{
+    picks=filtered().filter(isHorse).sort((a,b)=>b.readerDelta-a.readerDelta).slice(0,10);
+  }
+  if(!picks.length){toast('没有可拆解的书，请先勾选或放宽阈值');return;}
+  const data=picks.map(b=>`- 《${b.title}》｜${b.channel}｜${(b.words/10000).toFixed(1)}万字｜日增${fmt(b.readerDelta)}｜标签:${(b.tags||[]).join('、')}｜${b.desc||''}`).join('\n');
+  const prompt=`# 角色设定\n你是一名拥有 10 年经验的番茄小说网文主编，极其擅长拆解免费阅读算法逻辑、黄金三章留存技巧以及下沉市场爽点。\n\n# 输入数据\n${data}\n\n# 分析任务\n请基于番茄免费阅读"重开篇留存、重情绪价值、重清晰人设"的推流机制，对这批黑马作品进行扫榜复盘：\n1. **书名公式提炼**：拆解它们的书名结构（如：【身份反差 + 金手指 + 极致结果】），总结当前最吸量的 3 个标题句式。\n2. **核心冲突与钩子**：提炼每本书简介中展示的"前 3 章核心矛盾"和"读者代入爽点"。\n3. **微创新风向**：对比传统老套路，这批新书在"人设、金手指限制条件、世界观背景"上做了哪些微创新？\n4. **选题建议**：如果我现在要开一本同赛道的男频/女频/短篇新书，请结合上述风向，给我提供 3 个具备高完读潜力的备选大纲方向（含书名、核心金手指、开篇第一幕场景）。`;
+  $('breakText').textContent=prompt;openM('breakMask');
+}
+function copyBreak(){copyText($('breakText').textContent,'指令已复制');}
+function copyURL(){
+  $('urlText').textContent=location.href;
+  copyText(location.href,'网址已复制');
+}
+function copyText(t,msg){
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(()=>toast(msg)).catch(()=>fallbackCopy(t,msg));}
+  else fallbackCopy(t,msg);
+}
+function fallbackCopy(t,msg){const ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(msg);}catch(e){toast('复制失败，请手动复制');}document.body.removeChild(ta);}
+function openShare(){$('urlText').textContent=location.href;openM('shareMask');}
+
+/* ---------------- 暗号锁 ---------------- */
+function initLock(){
+  if(!ACCESS_PASSCODE) return;
+  if(sessionStorage.getItem('fanqie_unlocked')==='1') return;
+  $('lockMask').classList.add('show');
+  setTimeout(()=>$('lockInput').focus(),100);
+}
+function submitLock(){
+  if($('lockInput').value===ACCESS_PASSCODE){sessionStorage.setItem('fanqie_unlocked','1');$('lockMask').classList.remove('show');$('lockErr').textContent='';}
+  else{$('lockErr').textContent='暗号不正确，请重试';}
+}
+function previewLock(){
+  const v=$('previewPass').value.trim();
+  if(!v){toast('请先输入暗号');return;}
+  closeM('shareMask');
+  $('lockMask').classList.add('show');$('lockInput').value='';$('lockErr').textContent='';
+  // 预览模式：解锁时不写入 session，用临时标记
+  $('lockMask').dataset.preview='1';
+  setTimeout(()=>$('lockInput').focus(),100);
+}
+
+/* ---------------- 排序方向 / 频道胶囊 ---------------- */
+function toggleSortDir(){
+  const btn=$('sortDirBtn');
+  state.sortDir=state.sortDir==='desc'?'asc':'desc';
+  btn.dataset.dir=state.sortDir;
+  btn.textContent=state.sortDir==='desc'?'↓ 降序':'↑ 升序';
+  renderTable();
+}
+function scrollToTable(){document.querySelector('.tbl-scroll').scrollIntoView({behavior:'smooth',block:'center'});}
+
+/* ---------------- 事件绑定 ---------------- */
+function renderAll(){renderKpi();renderTable();renderHot();}
+function bindEvents(){
+  ['wordLimit','deltaLimit','jumpLimit'].forEach(id=>{
+    $(id).addEventListener('input',()=>{
+      state.wordLimit=+$('wordLimit').value;state.deltaLimit=+$('deltaLimit').value;state.jumpLimit=+$('jumpLimit').value;
+      $('wordVal').textContent=state.wordLimit+' 万';
+      $('deltaVal').textContent=state.deltaLimit.toFixed(1)+' 万';
+      $('jumpVal').textContent=state.jumpLimit+' 位';
+      renderAll();
+    });
+  });
+  $('search').addEventListener('input',e=>{state.keyword=e.target.value.trim();renderAll();});
+  $('onlyHorse').addEventListener('change',e=>{state.onlyHorse=e.target.checked;renderAll();});
+  $('sortBy').addEventListener('change',e=>{state.sortBy=e.target.value;renderTable();});
+  $('chPills').innerHTML=CHANNELS.map(c=>`<div class="pill ${c===state.channel?'on':''}" onclick="setChannel('${c}')">${c}</div>`).join('');
+  document.querySelectorAll('thead th[data-key]').forEach(th=>th.addEventListener('click',()=>{
+    state.sortBy=th.dataset.key;$('sortBy').value=state.sortBy;renderTable();
+  }));
+  $('rotChk').addEventListener('change',e=>startRotate(e.target.checked));
+  // 弹窗点遮罩关闭
+  document.querySelectorAll('.mask').forEach(m=>m.addEventListener('click',e=>{if(e.target===m&&m.id!=='lockMask')m.classList.remove('show');}));
+  $('lockInput').addEventListener('keydown',e=>{if(e.key==='Enter')submitLock();});
+}
+function setChannel(c){state.channel=c;
+  document.querySelectorAll('#chPills .pill').forEach(p=>p.classList.toggle('on',p.textContent===c));
+  renderAll();}
+function startRotate(on){
+  clearInterval(state.rotTimer);
+  if(on) state.rotTimer=setInterval(()=>moveKpi(1),4000);
+}
+
+/* ---------------- 启动 ---------------- */
+document.addEventListener('DOMContentLoaded',()=>{
+  bindEvents();
+  $('verTop').textContent=$('verBottom').textContent='v1.1.0';
+  startRotate(true);
+  initLock();
+  loadData();
+});
+</script>
+</body>
+</html>
