@@ -1,4445 +1,4385 @@
 {
-  "updatedAt": "2026-12-21 01:54",
+  "updatedAt": "2026-12-22 01:36",
   "books": [
     {
       "title": "骇夜：我在恐怖游戏里暴富",
       "author": "阿一不是阿二",
       "rank": 1,
-      "readers": 3639555
-    },
-    {
-      "title": "恐怖游戏：开局皮嫁骨吓哭全球！",
-      "author": "芝士黑桃",
-      "rank": 2,
-      "readers": 2455629
+      "readers": 3608627
     },
     {
       "title": "神通者",
       "author": "天蚕土豆",
+      "rank": 2,
+      "readers": 2420325
+    },
+    {
+      "title": "恐怖游戏：开局皮嫁骨吓哭全球！",
+      "author": "芝士黑桃",
       "rank": 3,
-      "readers": 2454319
+      "readers": 2324268
     },
     {
       "title": "这个游戏不对劲，我挖矿成神！",
       "author": "道不易",
       "rank": 4,
-      "readers": 2001561
+      "readers": 1973678
     },
     {
       "title": "全球死考：刚下刑场你让我去考试",
       "author": "我爱吃猫片哇",
       "rank": 5,
-      "readers": 1857455
+      "readers": 1816269
     },
     {
       "title": "十日终焉",
       "author": "杀虫队队员",
       "rank": 6,
-      "readers": 1640961
+      "readers": 1628316
     },
     {
       "title": "我不是戏神",
       "author": "三九音域",
       "rank": 7,
-      "readers": 1326606
+      "readers": 1312202
     },
     {
       "title": "系统想害我，我选择上交国家",
       "author": "超级吹宝泡泡糖",
       "rank": 8,
-      "readers": 1185804
-    },
-    {
-      "title": "废土黑作坊：从造一级弹开始",
-      "author": "狗儿书",
-      "rank": 9,
-      "readers": 1098157
+      "readers": 1170522
     },
     {
       "title": "高武：我死后，掀起诡异复苏",
       "author": "真中合欢",
-      "rank": 10,
-      "readers": 1075988
+      "rank": 9,
+      "readers": 1132736
     },
     {
       "title": "文字武侠：开局破庙夜会帮主夫人",
       "author": "我想下海",
+      "rank": 10,
+      "readers": 1025771
+    },
+    {
+      "title": "废土黑作坊：从造一级弹开始",
+      "author": "狗儿书",
       "rank": 11,
-      "readers": 1036777
+      "readers": 1012773
     },
     {
       "title": "序列：吃神者",
       "author": "不要大脑要小脑",
       "rank": 12,
-      "readers": 1026043
-    },
-    {
-      "title": "跑路失败，被偏执大佬夜夜诱哄",
-      "author": "雀鸣灯",
-      "rank": 13,
-      "readers": 962462
-    },
-    {
-      "title": "全民领主：抽到人族，但来自战锤",
-      "author": "幽思长存",
-      "rank": 14,
-      "readers": 932378
+      "readers": 1009468
     },
     {
       "title": "我适应一切，什么叫遍地是外挂？",
       "author": "上山打苍蝇",
-      "rank": 15,
-      "readers": 865475
+      "rank": 13,
+      "readers": 932358
     },
     {
-      "title": "我在精神病院学斩神",
-      "author": "三九音域",
-      "rank": 16,
-      "readers": 857274
-    },
-    {
-      "title": "持械入宋",
-      "author": "茶根儿",
-      "rank": 17,
-      "readers": 832953
+      "title": "跑路失败，被偏执大佬夜夜诱哄",
+      "author": "雀鸣灯",
+      "rank": 14,
+      "readers": 915594
     },
     {
       "title": "撞见黑白无常后，我成了走阴人",
       "author": "亓宜",
+      "rank": 15,
+      "readers": 882008
+    },
+    {
+      "title": "全民领主：抽到人族，但来自战锤",
+      "author": "幽思长存",
+      "rank": 16,
+      "readers": 867297
+    },
+    {
+      "title": "我在精神病院学斩神",
+      "author": "三九音域",
+      "rank": 17,
+      "readers": 848642
+    },
+    {
+      "title": "持械入宋",
+      "author": "茶根儿",
       "rank": 18,
-      "readers": 826381
+      "readers": 831911
     },
     {
       "title": "末世选择：开局一亿只美洲大蠊",
       "author": "忆临",
       "rank": 19,
-      "readers": 823808
+      "readers": 818490
     },
     {
       "title": "开局诡宅，我被乘客当成厉诡",
       "author": "一一五七",
       "rank": 20,
-      "readers": 804396
+      "readers": 803840
     },
     {
       "title": "公安局长之扫黑风暴",
       "author": "南至",
       "rank": 21,
-      "readers": 797426
+      "readers": 794607
     },
     {
       "title": "中式恐怖降临，我用阴德升级万物",
       "author": "一三",
       "rank": 22,
-      "readers": 759524
-    },
-    {
-      "title": "废物职业？我能在万物中插入0！",
-      "author": "就还行",
-      "rank": 23,
-      "readers": 731862
+      "readers": 771564
     },
     {
       "title": "公考逆袭：从面试开始一路攀登",
       "author": "元明小阳",
-      "rank": 24,
-      "readers": 728558
-    },
-    {
-      "title": "中奖一个亿，回县城躺平香艳人生",
-      "author": "会飞的猪zz",
-      "rank": 25,
-      "readers": 719533
+      "rank": 23,
+      "readers": 729233
     },
     {
       "title": "天渊",
       "author": "沐潇三生",
-      "rank": 26,
-      "readers": 715072
+      "rank": 24,
+      "readers": 714193
     },
     {
       "title": "游戏入侵：抢男女主机缘会上瘾诶",
       "author": "猫不秃",
+      "rank": 25,
+      "readers": 709576
+    },
+    {
+      "title": "我以狐仙镇百鬼",
+      "author": "紫梦游龙",
+      "rank": 26,
+      "readers": 703811
+    },
+    {
+      "title": "死亡游戏：开局欺诈师，假扮神明",
+      "author": "暴力紫皮人",
       "rank": 27,
-      "readers": 713479
+      "readers": 701457
     },
     {
       "title": "规则怪谈：无所谓，系统会出手",
       "author": "巡山主神",
       "rank": 28,
-      "readers": 706176
+      "readers": 698681
     },
     {
       "title": "觉醒：EX级法师，开局无限火力",
       "author": "招不到财的招财猫",
       "rank": 29,
-      "readers": 702876
+      "readers": 693510
     },
     {
-      "title": "我以狐仙镇百鬼",
-      "author": "紫梦游龙",
+      "title": "中奖一个亿，我回县城享受人生！",
+      "author": "会飞的猪zz",
       "rank": 30,
-      "readers": 702622
+      "readers": 681863
     },
     {
-      "title": "死亡游戏：开局欺诈师，假扮神明",
-      "author": "暴力紫皮人",
+      "title": "废物职业？我能在万物中插入0！",
+      "author": "就还行",
       "rank": 31,
-      "readers": 693443
+      "readers": 674880
     },
     {
       "title": "惊鸿",
       "author": "一夕烟雨",
       "rank": 32,
-      "readers": 674726
+      "readers": 670804
     },
     {
       "title": "班级噩梦游戏，我主宰全校！",
       "author": "犬舍樱",
       "rank": 33,
-      "readers": 653152
+      "readers": 640433
     },
     {
       "title": "人在诡异，靠第四天灾登顶至高",
       "author": "我时糕手",
       "rank": 34,
-      "readers": 618629
+      "readers": 603521
     },
     {
       "title": "我操作的少女正在成为旧日之主",
       "author": "陷阵营营长",
       "rank": 35,
-      "readers": 612478
+      "readers": 601925
     },
     {
-      "title": "全民副本：我能打造九九八十一难",
-      "author": "嫁纱",
+      "title": "开局停职？我转投纪委调查组",
+      "author": "江门二爷",
       "rank": 36,
-      "readers": 612115
+      "readers": 597551
     },
     {
       "title": "放弃顶级选调，你说想要去乡镇？",
       "author": "我饿饿饿饿饿了",
       "rank": 37,
-      "readers": 599269
+      "readers": 580442
     },
     {
-      "title": "开局停职？我转投纪委调查组",
-      "author": "江门二爷",
+      "title": "全民副本：我能打造九九八十一难",
+      "author": "嫁纱",
       "rank": 38,
-      "readers": 598789
-    },
-    {
-      "title": "法医开局，验尸发现女明星男儿身",
-      "author": "刀舞终结技",
-      "rank": 39,
-      "readers": 593019
-    },
-    {
-      "title": "认错夫君，崔大人说他愿为爱做替",
-      "author": "油炸冰激凌",
-      "rank": 40,
-      "readers": 577554
+      "readers": 577747
     },
     {
       "title": "公路求生榜一说她要走到公路尽头",
       "author": "张泡泡",
-      "rank": 41,
-      "readers": 567582
-    },
-    {
-      "title": "游走神话时代，开局拜师道门天师",
-      "author": "六个大脑瓜",
-      "rank": 42,
-      "readers": 556208
+      "rank": 39,
+      "readers": 574552
     },
     {
       "title": "魏家孽种成首辅，全族跪求我认祖",
       "author": "生活中的咸鱼",
-      "rank": 43,
-      "readers": 550664
+      "rank": 40,
+      "readers": 565771
+    },
+    {
+      "title": "法医开局，验尸发现女明星男儿身",
+      "author": "刀舞终结技",
+      "rank": 41,
+      "readers": 555658
     },
     {
       "title": "老实员工和魅魔总裁一夜过后",
       "author": "椒江梁七",
+      "rank": 42,
+      "readers": 554171
+    },
+    {
+      "title": "糟糕！她怎么成无限流BOSS了",
+      "author": "何王黄",
+      "rank": 43,
+      "readers": 549795
+    },
+    {
+      "title": "认错夫君，崔大人说他愿为爱做替",
+      "author": "油炸冰激凌",
       "rank": 44,
-      "readers": 548038
+      "readers": 549573
     },
     {
       "title": "系统赋我长生，我熬死了所有人",
       "author": "一只榴莲3号",
       "rank": 45,
-      "readers": 544765
+      "readers": 543374
     },
     {
       "title": "每次死亡，觉醒一种SSS级异能",
       "author": "我以我笔",
       "rank": 46,
-      "readers": 535082
+      "readers": 533986
     },
     {
-      "title": "荒岛求生？我是来享乐的！",
-      "author": "光名",
+      "title": "游走神话时代，开局拜师道门天师",
+      "author": "六个大脑瓜",
       "rank": 47,
-      "readers": 523444
+      "readers": 533186
     },
     {
       "title": "你们刷怪啊，刷我干嘛！",
       "author": "喜欢吃橘子",
       "rank": 48,
-      "readers": 520204
+      "readers": 517492
     },
     {
       "title": "末日觉醒，每天一次超级四选一",
       "author": "风雨西楼",
       "rank": 49,
-      "readers": 520113
-    },
-    {
-      "title": "糟糕！她怎么成无限流BOSS了",
-      "author": "何王黄",
-      "rank": 50,
-      "readers": 515657
-    },
-    {
-      "title": "我的植物人老婆醒后，咋成病娇了",
-      "author": "三桂今天只想摆烂",
-      "rank": 51,
-      "readers": 515515
+      "readers": 510135
     },
     {
       "title": "凡骨",
       "author": "壹更大师",
-      "rank": 52,
-      "readers": 511027
+      "rank": 50,
+      "readers": 507905
     },
     {
-      "title": "心机勾引，抢了财阀男主后被强制",
-      "author": "祝越昭",
-      "rank": 53,
-      "readers": 490917
-    },
-    {
-      "title": "有丧尸请保持安静",
-      "author": "心有浩然气",
-      "rank": 54,
-      "readers": 485741
-    },
-    {
-      "title": "娇妻十九岁，禁欲老公上瘾了",
-      "author": "我是香蕉吥呐呐",
-      "rank": 55,
-      "readers": 481858
+      "title": "荒岛求生？我是来享乐的！",
+      "author": "光名",
+      "rank": 51,
+      "readers": 503366
     },
     {
       "title": "开局公司出事，我升职加薪",
       "author": "砚秋与墨清",
-      "rank": 56,
-      "readers": 478979
+      "rank": 52,
+      "readers": 498938
     },
     {
-      "title": "装纯，每晚都有人发狠想她",
-      "author": "碧优",
+      "title": "有丧尸请保持安静",
+      "author": "心有浩然气",
+      "rank": 53,
+      "readers": 492601
+    },
+    {
+      "title": "娇妻十九岁，禁欲老公上瘾了",
+      "author": "我是香蕉吥呐呐",
+      "rank": 54,
+      "readers": 491355
+    },
+    {
+      "title": "心机勾引，抢了财阀男主后被强制",
+      "author": "祝越昭",
+      "rank": 55,
+      "readers": 470006
+    },
+    {
+      "title": "救救！如何阻止男主黑化！",
+      "author": "小清总",
+      "rank": 56,
+      "readers": 465454
+    },
+    {
+      "title": "我的植物人老婆醒后，咋成病娇了",
+      "author": "三桂今天只想摆烂",
       "rank": 57,
-      "readers": 472080
+      "readers": 464513
     },
     {
       "title": "改运奇书",
       "author": "写小说的斯巴达",
       "rank": 58,
-      "readers": 468078
+      "readers": 464006
+    },
+    {
+      "title": "装纯，每晚都有人发狠想她",
+      "author": "碧优",
+      "rank": 59,
+      "readers": 459441
     },
     {
       "title": "我的防御好像没有上限",
       "author": "传说中的葡萄",
-      "rank": 59,
-      "readers": 463165
-    },
-    {
-      "title": "恋综摆烂，却被京圈大小姐赖上了",
-      "author": "辉皇皇",
       "rank": 60,
-      "readers": 460374
+      "readers": 453317
     },
     {
-      "title": "都市风水奇人",
-      "author": "七月江南",
+      "title": "综武：武功？我玩数值的！",
+      "author": "炒鸡胸",
       "rank": 61,
-      "readers": 457534
-    },
-    {
-      "title": "庇护村庄刚致富，村民就想换野神",
-      "author": "一棵快乐不老松",
-      "rank": 62,
-      "readers": 455551
-    },
-    {
-      "title": "救救！如何阻止男主黑化！",
-      "author": "小清总",
-      "rank": 63,
-      "readers": 454411
-    },
-    {
-      "title": "穿成强取豪夺哑巴男主的作精女友",
-      "author": "叶不鸿",
-      "rank": 64,
-      "readers": 454228
+      "readers": 444924
     },
     {
       "title": "宦海官途",
       "author": "风流小二",
-      "rank": 65,
-      "readers": 447864
+      "rank": 62,
+      "readers": 444121
     },
     {
-      "title": "全民求生：我，虫母？生崽崽？",
-      "author": "下笔如有神经病",
-      "rank": 66,
-      "readers": 445350
+      "title": "病娇姐姐？那是我给自己养的老婆",
+      "author": "麻辣兔头加点糖",
+      "rank": 63,
+      "readers": 443168
     },
     {
-      "title": "毒雾末世：我能提取万物词条",
-      "author": "云梦残叶",
-      "rank": 67,
-      "readers": 442042
-    },
-    {
-      "title": "我在苦主世界每天殴打黄毛",
-      "author": "生吞萝卜",
-      "rank": 68,
-      "readers": 435349
+      "title": "恋综摆烂，却被京圈大小姐赖上了",
+      "author": "辉皇皇",
+      "rank": 64,
+      "readers": 443098
     },
     {
       "title": "把主任叫成主人是要被亲哭的",
       "author": "小岛雾",
-      "rank": 69,
-      "readers": 433472
+      "rank": 65,
+      "readers": 443009
     },
     {
-      "title": "死亡列车：开局SSS级天赋！",
-      "author": "番茄酱油紫菜汤",
-      "rank": 70,
-      "readers": 432840
+      "title": "毒雾末世：我能提取万物词条",
+      "author": "云梦残叶",
+      "rank": 66,
+      "readers": 441303
+    },
+    {
+      "title": "让你读高三，你把悬案全破了",
+      "author": "高山煮茶",
+      "rank": 67,
+      "readers": 439077
+    },
+    {
+      "title": "穿成强取豪夺哑巴男主的作精女友",
+      "author": "叶不鸿",
+      "rank": 68,
+      "readers": 437425
     },
     {
       "title": "冒姓琅琊",
       "author": "东周公子南",
+      "rank": 69,
+      "readers": 430265
+    },
+    {
+      "title": "都市风水奇人",
+      "author": "七月江南",
+      "rank": 70,
+      "readers": 429332
+    },
+    {
+      "title": "小区求生：开局觉醒奇迹药剂师",
+      "author": "爱吃燕麦吐司的张二",
       "rank": 71,
-      "readers": 431637
+      "readers": 429053
     },
     {
       "title": "青梅暗恋我十年，还好我重生了",
       "author": "夜雨i",
       "rank": 72,
-      "readers": 427299
+      "readers": 425902
     },
     {
-      "title": "穿越百年，异世界被上交了？",
-      "author": "乘马倚斜桥",
+      "title": "庇护村庄刚致富，村民就想换野神",
+      "author": "一棵快乐不老松",
       "rank": 73,
-      "readers": 424484
+      "readers": 416899
     },
     {
-      "title": "病娇姐姐？那是我给自己养的老婆",
-      "author": "麻辣兔头加点糖",
+      "title": "死亡列车：开局SSS级天赋！",
+      "author": "番茄酱油紫菜汤",
       "rank": 74,
-      "readers": 421850
+      "readers": 416567
+    },
+    {
+      "title": "重生大一，先向她们坦白",
+      "author": "九花淡奶",
+      "rank": 75,
+      "readers": 415283
     },
     {
       "title": "天眼风水师",
       "author": "道之光",
-      "rank": 75,
-      "readers": 419316
-    },
-    {
-      "title": "高考出分前一晚，兑换北大录取书",
-      "author": "西瓜要涨价",
       "rank": 76,
-      "readers": 417536
+      "readers": 411609
     },
     {
-      "title": "一人：苦追八奇技？我万界抽技能",
-      "author": "干饭精",
+      "title": "穿书反派，把阴湿女主养成病娇了",
+      "author": "二次元的猫",
       "rank": 77,
-      "readers": 417391
+      "readers": 409533
     },
     {
       "title": "冰河末世，我囤积了百亿物资",
       "author": "记忆的海",
       "rank": 78,
-      "readers": 416635
+      "readers": 408820
     },
     {
-      "title": "重生大一，先向她们坦白",
-      "author": "九花淡奶",
+      "title": "舔你时你出轨，提离婚你后悔",
+      "author": "赵也行",
       "rank": 79,
-      "readers": 416234
+      "readers": 403929
     },
     {
-      "title": "小区求生：开局觉醒奇迹药剂师",
-      "author": "爱吃燕麦吐司的张二",
+      "title": "你一个厨子怎么混到恋综去了？",
+      "author": "墨上人如人",
       "rank": 80,
-      "readers": 414779
+      "readers": 403649
     },
     {
-      "title": "被权臣强娶后逃脱，才知是重生",
-      "author": "好好当当",
+      "title": "开局架空班主任，你管这叫八岁？",
+      "author": "水是蓝色的",
       "rank": 81,
-      "readers": 414489
+      "readers": 400378
     },
     {
       "title": "上朝第一天，吃瓜自爆我女扮男装",
       "author": "悠悠哉又哉",
       "rank": 82,
-      "readers": 412959
+      "readers": 398291
     },
     {
-      "title": "舔你时你出轨，提离婚你后悔",
-      "author": "赵也行",
+      "title": "高考出分前一晚，兑换北大录取书",
+      "author": "西瓜要涨价",
       "rank": 83,
-      "readers": 408373
+      "readers": 398006
     },
     {
-      "title": "我做老千的那些年",
-      "author": "马小虎",
+      "title": "我在苦主世界每天殴打黄毛",
+      "author": "生吞萝卜",
       "rank": 84,
-      "readers": 407977
-    },
-    {
-      "title": "你一个厨子怎么混到恋综去了？",
-      "author": "墨上人如人",
-      "rank": 85,
-      "readers": 406720
+      "readers": 394844
     },
     {
       "title": "神雕杨过：我以九阴九阳压天下！",
       "author": "边庭雪",
-      "rank": 86,
-      "readers": 406712
-    },
-    {
-      "title": "盗墓：保持优雅就无敌",
-      "author": "糖果煎饼果子",
-      "rank": 87,
-      "readers": 398119
-    },
-    {
-      "title": "综武：武功？我玩数值的！",
-      "author": "炒鸡胸",
-      "rank": 88,
-      "readers": 396618
-    },
-    {
-      "title": "末日生存方案供应商",
-      "author": "板面王仔",
-      "rank": 89,
-      "readers": 394493
-    },
-    {
-      "title": "招惹的哨兵怎么都是疯批反派",
-      "author": "脆脆小堡",
-      "rank": 90,
-      "readers": 393118
-    },
-    {
-      "title": "我叫九江，李景隆那个九江！",
-      "author": "绕指烟寒",
-      "rank": 91,
-      "readers": 389484
-    },
-    {
-      "title": "凡人仙葫",
-      "author": "西门卧雪",
-      "rank": 92,
-      "readers": 388031
-    },
-    {
-      "title": "我，最强毒士，女帝直呼活阎王",
-      "author": "星星子",
-      "rank": 93,
-      "readers": 386749
-    },
-    {
-      "title": "从小学三年级开始的完美人生",
-      "author": "记得少吃薄荷糖",
-      "rank": 94,
-      "readers": 385611
-    },
-    {
-      "title": "京圈太子嘴上说不碰，一生生一窝",
-      "author": "覃小怀",
-      "rank": 95,
-      "readers": 379115
-    },
-    {
-      "title": "序列车队：我能无限升级奇物",
-      "author": "喜欢吃酸菜鱼",
-      "rank": 96,
-      "readers": 377353
-    },
-    {
-      "title": "神算老中医",
-      "author": "活在路上",
-      "rank": 97,
-      "readers": 372382
-    },
-    {
-      "title": "苦练十年，你说基础武学没招式？",
-      "author": "东叔不争这些",
-      "rank": 98,
-      "readers": 371092
-    },
-    {
-      "title": "别装了，你就是修仙者",
-      "author": "孤月",
-      "rank": 99,
-      "readers": 369103
+      "rank": 85,
+      "readers": 394098
     },
     {
       "title": "逆天萌兽：绝世妖女倾天下",
       "author": "初一见月",
-      "rank": 100,
-      "readers": 367823
+      "rank": 86,
+      "readers": 391662
     },
     {
-      "title": "温夜潮湿",
-      "author": "暴富小玲",
-      "rank": 101,
-      "readers": 366319
+      "title": "招惹的哨兵怎么都是疯批反派",
+      "author": "脆脆小堡",
+      "rank": 87,
+      "readers": 387357
     },
     {
-      "title": "年代59：带着傻媳妇去京城",
-      "author": "我是铁拐何",
-      "rank": 102,
-      "readers": 365907
+      "title": "末日生存方案供应商",
+      "author": "板面王仔",
+      "rank": 88,
+      "readers": 386391
     },
     {
-      "title": "盛夏青苹果",
-      "author": "桃气乌龙正常糖",
-      "rank": 103,
-      "readers": 365617
+      "title": "被权臣强娶后逃脱，才知是重生",
+      "author": "好好当当",
+      "rank": 89,
+      "readers": 386292
     },
     {
-      "title": "火影：从九尾之夜开始开挂",
-      "author": "椒盐的黄豆",
-      "rank": 104,
-      "readers": 364549
+      "title": "盗墓：保持优雅就无敌",
+      "author": "糖果煎饼果子",
+      "rank": 90,
+      "readers": 382681
     },
     {
-      "title": "五零崽崽：娘，我真是条好狗！",
-      "author": "随明月而长终",
-      "rank": 105,
-      "readers": 363782
+      "title": "我，最强毒士，女帝直呼活阎王",
+      "author": "星星子",
+      "rank": 91,
+      "readers": 381399
     },
     {
-      "title": "重生觉醒！这次她吻向财阀老公",
-      "author": "寻鹿星",
-      "rank": 106,
-      "readers": 363633
+      "title": "序列车队：我能无限升级奇物",
+      "author": "喜欢吃酸菜鱼",
+      "rank": 92,
+      "readers": 375339
     },
     {
-      "title": "救命！我每穿一次，他就更疯一点",
-      "author": "超爱小螃蟹",
-      "rank": 107,
-      "readers": 360891
+      "title": "凡人仙葫",
+      "author": "西门卧雪",
+      "rank": 93,
+      "readers": 374480
     },
     {
-      "title": "反派：我的弟弟是天选之子",
-      "author": "家养了只肥兔",
-      "rank": 108,
-      "readers": 359806
+      "title": "别装了，你就是修仙者",
+      "author": "孤月",
+      "rank": 94,
+      "readers": 373307
     },
     {
-      "title": "火影：从成为辉夜大儿子开始",
-      "author": "煮酒溫凉為锣故",
-      "rank": 109,
-      "readers": 359077
-    },
-    {
-      "title": "高武：大小姐，您又报警了？",
-      "author": "萧白练",
-      "rank": 110,
-      "readers": 356818
+      "title": "全民求生：我，虫母？生崽崽？",
+      "author": "下笔如有神经病",
+      "rank": 95,
+      "readers": 369341
     },
     {
       "title": "女尊：开局不退婚，女主都懵了！",
       "author": "陈大魔王",
-      "rank": 111,
-      "readers": 356738
+      "rank": 96,
+      "readers": 368868
     },
     {
-      "title": "让你读高三，你把悬案全破了",
-      "author": "高山煮茶",
-      "rank": 112,
-      "readers": 356502
+      "title": "我叫九江，李景隆那个九江！",
+      "author": "绕指烟寒",
+      "rank": 97,
+      "readers": 368413
+    },
+    {
+      "title": "从小学三年级开始的完美人生",
+      "author": "记得少吃薄荷糖",
+      "rank": 98,
+      "readers": 366551
+    },
+    {
+      "title": "火影：从成为辉夜大儿子开始",
+      "author": "煮酒溫凉為锣故",
+      "rank": 99,
+      "readers": 364254
+    },
+    {
+      "title": "高武：大小姐，您又报警了？",
+      "author": "萧白练",
+      "rank": 100,
+      "readers": 363516
     },
     {
       "title": "综武：我是江湖乐子人",
       "author": "吾与此鱼",
-      "rank": 113,
-      "readers": 355820
+      "rank": 101,
+      "readers": 360275
     },
     {
-      "title": "年代大佬争上位：抢个兵王做媳妇",
-      "author": "锦鲤咖啡",
-      "rank": 114,
-      "readers": 347634
+      "title": "穿越百年，异世界被上交了？",
+      "author": "乘马倚斜桥",
+      "rank": 102,
+      "readers": 359234
     },
     {
-      "title": "末世死考：开局天使魅魔三选一",
-      "author": "骑着小鸟上天",
-      "rank": 115,
-      "readers": 345986
+      "title": "反派：我的弟弟是天选之子",
+      "author": "家养了只肥兔",
+      "rank": 103,
+      "readers": 355060
+    },
+    {
+      "title": "盛夏青苹果",
+      "author": "桃气乌龙正常糖",
+      "rank": 104,
+      "readers": 354906
+    },
+    {
+      "title": "救命！我每穿一次，他就更疯一点",
+      "author": "超爱小螃蟹",
+      "rank": 105,
+      "readers": 354499
+    },
+    {
+      "title": "京圈太子嘴上说不碰，一生生一窝",
+      "author": "覃小怀",
+      "rank": 106,
+      "readers": 354264
+    },
+    {
+      "title": "五零崽崽：娘，我真是条好狗！",
+      "author": "随明月而长终",
+      "rank": 107,
+      "readers": 353620
+    },
+    {
+      "title": "重生觉醒！这次她吻向财阀老公",
+      "author": "寻鹿星",
+      "rank": 108,
+      "readers": 352910
     },
     {
       "title": "万古第一废材",
       "author": "爱哭的小十七",
-      "rank": 116,
-      "readers": 345644
+      "rank": 109,
+      "readers": 349606
     },
     {
-      "title": "四合院：1948年开局暴富躺平",
-      "author": "喜欢蓝地柏的黑蛇魂",
-      "rank": 117,
-      "readers": 345379
+      "title": "末世死考：开局天使魅魔三选一",
+      "author": "骑着小鸟上天",
+      "rank": 110,
+      "readers": 348116
     },
     {
-      "title": "重生年代：我怎么多了三个前妻",
-      "author": "雨时梅花",
-      "rank": 118,
-      "readers": 343527
+      "title": "温夜潮湿",
+      "author": "暴富小玲",
+      "rank": 111,
+      "readers": 346549
     },
     {
-      "title": "穿越乱世，每天刷新十精兵！",
-      "author": "浮华未见",
-      "rank": 119,
-      "readers": 343045
+      "title": "拜金假名媛也要被财阀太子强夺吗",
+      "author": "棠泠sally",
+      "rank": 112,
+      "readers": 340802
     },
     {
-      "title": "老婆嘛，当然是抢来的更香",
-      "author": "从来不挑食",
-      "rank": 120,
-      "readers": 342381
-    },
-    {
-      "title": "武道：天道酬勤，我成至高武圣！",
-      "author": "超级花生",
-      "rank": 121,
-      "readers": 340700
-    },
-    {
-      "title": "浓情蜜婚",
-      "author": "甜枝饺子",
-      "rank": 122,
-      "readers": 339806
-    },
-    {
-      "title": "全民公路求生：我的房车无限进化",
-      "author": "橙汁加盐",
-      "rank": 123,
-      "readers": 339188
-    },
-    {
-      "title": "开局架空班主任，你管这叫八岁？",
-      "author": "水是蓝色的",
-      "rank": 124,
-      "readers": 338564
+      "title": "扑街小道人的第6本书",
+      "author": "扑街小道人",
+      "rank": 113,
+      "readers": 339386
     },
     {
       "title": "哈哈哈，大明",
       "author": "微微的薇",
-      "rank": 125,
-      "readers": 337629
+      "rank": 114,
+      "readers": 338602
     },
     {
-      "title": "开局长生万古，苟到天荒地老",
-      "author": "紫灵风雪",
-      "rank": 126,
-      "readers": 335625
+      "title": "浓情蜜婚",
+      "author": "甜枝饺子",
+      "rank": 115,
+      "readers": 337610
     },
     {
-      "title": "开局雪中死谏，我，女频严父！",
-      "author": "扑街小道人",
-      "rank": 127,
-      "readers": 335207
+      "title": "老婆嘛，当然是抢来的更香",
+      "author": "从来不挑食",
+      "rank": 116,
+      "readers": 335435
     },
     {
-      "title": "魔女金词条？我反派先薅为敬！",
-      "author": "南安很难安",
-      "rank": 128,
-      "readers": 335026
+      "title": "武道：天道酬勤，我成至高武圣！",
+      "author": "超级花生",
+      "rank": 117,
+      "readers": 335345
     },
     {
-      "title": "抗战：四合院，长征到人民的名义",
-      "author": "抗战民兵",
-      "rank": 129,
-      "readers": 331500
+      "title": "年代大佬争上位：抢个兵王做媳妇",
+      "author": "锦鲤咖啡",
+      "rank": 118,
+      "readers": 333955
     },
     {
       "title": "认路人甲当爹后我喜提反派全家桶",
       "author": "明月望",
-      "rank": 130,
-      "readers": 330512
+      "rank": 119,
+      "readers": 333580
     },
     {
-      "title": "崩铁：寰宇最坚定命途行者",
-      "author": "垚焱",
-      "rank": 131,
-      "readers": 329150
+      "title": "魔女金词条？我反派先薅为敬！",
+      "author": "南安很难安",
+      "rank": 120,
+      "readers": 333580
+    },
+    {
+      "title": "全民公路求生：我的房车无限进化",
+      "author": "橙汁加盐",
+      "rank": 121,
+      "readers": 332676
+    },
+    {
+      "title": "重生年代：我怎么多了三个前妻",
+      "author": "雨时梅花",
+      "rank": 122,
+      "readers": 331937
+    },
+    {
+      "title": "开局长生万古，苟到天荒地老",
+      "author": "紫灵风雪",
+      "rank": 123,
+      "readers": 330809
     },
     {
       "title": "开学当天我失约，校花女友悔疯了",
       "author": "大泽水君",
-      "rank": 132,
-      "readers": 328127
+      "rank": 124,
+      "readers": 326705
     },
     {
-      "title": "洪荒：我体内有八亿四千万尊圣人",
-      "author": "桃枝药药",
-      "rank": 133,
-      "readers": 327695
+      "title": "四合院：1948年开局暴富躺平",
+      "author": "喜欢蓝地柏的黑蛇魂",
+      "rank": 125,
+      "readers": 324659
     },
     {
-      "title": "全民随机地牢，我每日多一柄飞剑",
-      "author": "肚子痛捏",
-      "rank": 134,
-      "readers": 325162
+      "title": "四合院：抗美回来，入职派出所",
+      "author": "半路徒弟",
+      "rank": 126,
+      "readers": 324611
+    },
+    {
+      "title": "苦练十年，你说基础武学没招式？",
+      "author": "东叔不争这些",
+      "rank": 127,
+      "readers": 323758
+    },
+    {
+      "title": "从变身少女开始斩妖除魔",
+      "author": "八爪触手怪",
+      "rank": 128,
+      "readers": 323758
+    },
+    {
+      "title": "神算老中医",
+      "author": "活在路上",
+      "rank": 129,
+      "readers": 319511
+    },
+    {
+      "title": "大明：进京赶考，朱元璋竟是我哥",
+      "author": "我是大魔王哼哼",
+      "rank": 130,
+      "readers": 318001
+    },
+    {
+      "title": "全民：你说种田，种出机械洪荒？",
+      "author": "周一下雪了",
+      "rank": 131,
+      "readers": 317689
     },
     {
       "title": "穿成暴君他妹",
       "author": "秋拂衣",
+      "rank": 132,
+      "readers": 317190
+    },
+    {
+      "title": "抗战：四合院，长征到人民的名义",
+      "author": "抗战民兵",
+      "rank": 133,
+      "readers": 316902
+    },
+    {
+      "title": "武道通神：功法必生神级词条",
+      "author": "将满盈",
+      "rank": 134,
+      "readers": 313835
+    },
+    {
+      "title": "七零漂亮小媳妇不追了",
+      "author": "闲时猫",
       "rank": 135,
-      "readers": 324040
+      "readers": 313812
+    },
+    {
+      "title": "穿越乱世，每天刷新十精兵！",
+      "author": "浮华未见",
+      "rank": 136,
+      "readers": 312981
     },
     {
       "title": "灵墟，剑棺，瞎剑客",
       "author": "煮熟的来福鸽",
-      "rank": 136,
-      "readers": 319462
-    },
-    {
-      "title": "名义：重生祁同伟，九个一等功",
-      "author": "七里河摸鱼王",
       "rank": 137,
-      "readers": 318733
+      "readers": 311795
     },
     {
       "title": "婚后潮涌",
       "author": "澜笙",
       "rank": 138,
-      "readers": 318227
+      "readers": 311141
     },
     {
-      "title": "四个孩子非亲生，姐宝男杀疯了",
-      "author": "公子逸",
+      "title": "高武：这个和尚太能装了",
+      "author": "躺平摆烂二选一",
       "rank": 139,
-      "readers": 318125
-    },
-    {
-      "title": "四合院之回到1949",
-      "author": "合金杠头",
-      "rank": 140,
-      "readers": 316515
-    },
-    {
-      "title": "武道通神：功法必生神级词条",
-      "author": "将满盈",
-      "rank": 141,
-      "readers": 316311
+      "readers": 311060
     },
     {
       "title": "顶级少爷的唯一例外",
       "author": "忧郁的一颗婷",
+      "rank": 140,
+      "readers": 311019
+    },
+    {
+      "title": "年代59：带着傻媳妇去京城",
+      "author": "我是铁拐何",
+      "rank": 141,
+      "readers": 310840
+    },
+    {
+      "title": "名义：重生祁同伟，九个一等功",
+      "author": "七里河摸鱼王",
       "rank": 142,
-      "readers": 316037
-    },
-    {
-      "title": "名义：从大风厂爆炸开始",
-      "author": "我一定会再回来的",
-      "rank": 143,
-      "readers": 314288
-    },
-    {
-      "title": "全家逼我坐牢，出狱后我不孝了",
-      "author": "喵白",
-      "rank": 144,
-      "readers": 313378
-    },
-    {
-      "title": "秦始皇：朕有华夏全明星阵容",
-      "author": "雪岭云杉",
-      "rank": 145,
-      "readers": 313331
-    },
-    {
-      "title": "我不过作作妖，怎么就成了白月光",
-      "author": "叁生三三",
-      "rank": 146,
-      "readers": 313100
-    },
-    {
-      "title": "老婆老婆馋老婆宠老婆夜夜想老婆",
-      "author": "蓝色卷心菜",
-      "rank": 147,
-      "readers": 312832
-    },
-    {
-      "title": "从嬴政开始：历代皇帝陆续降临",
-      "author": "来碗热干面",
-      "rank": 148,
-      "readers": 310529
-    },
-    {
-      "title": "名义：汉东大舞台，没活米别来",
-      "author": "一年级的小狗包",
-      "rank": 149,
-      "readers": 309107
-    },
-    {
-      "title": "拜金假名媛也要被财阀太子强夺吗",
-      "author": "棠泠sally",
-      "rank": 150,
-      "readers": 309059
-    },
-    {
-      "title": "八零小夫妻，闷声赚大钱",
-      "author": "流泪糖心蛋",
-      "rank": 151,
-      "readers": 308454
-    },
-    {
-      "title": "一觉醒来，朕的大明只剩十天了？",
-      "author": "土崩瓦解",
-      "rank": 152,
-      "readers": 308213
-    },
-    {
-      "title": "穿越当皇帝五年突然又能回现代了",
-      "author": "白白琪琪",
-      "rank": 153,
-      "readers": 308139
-    },
-    {
-      "title": "四合院：抗美回来，入职派出所",
-      "author": "半路徒弟",
-      "rank": 154,
-      "readers": 308018
+      "readers": 310618
     },
     {
       "title": "穿书八零，开头和痞坏糙汉处对象",
       "author": "霜争雪影",
-      "rank": 155,
-      "readers": 307998
+      "rank": 143,
+      "readers": 310482
+    },
+    {
+      "title": "我不过作作妖，怎么就成了白月光",
+      "author": "叁生三三",
+      "rank": 144,
+      "readers": 309750
+    },
+    {
+      "title": "穿越当皇帝五年突然又能回现代了",
+      "author": "白白琪琪",
+      "rank": 145,
+      "readers": 309195
+    },
+    {
+      "title": "七零团宠：极品家人的炮灰娇娇女",
+      "author": "十红叶",
+      "rank": 146,
+      "readers": 308768
+    },
+    {
+      "title": "秦始皇：朕有华夏全明星阵容",
+      "author": "雪岭云杉",
+      "rank": 147,
+      "readers": 308132
+    },
+    {
+      "title": "老婆老婆馋老婆宠老婆夜夜想老婆",
+      "author": "蓝色卷心菜",
+      "rank": 148,
+      "readers": 307520
     },
     {
       "title": "张老太重生：发疯！断亲！暴富！",
       "author": "唐小汐",
+      "rank": 149,
+      "readers": 306868
+    },
+    {
+      "title": "四个孩子非亲生，姐宝男杀疯了",
+      "author": "公子逸",
+      "rank": 150,
+      "readers": 305620
+    },
+    {
+      "title": "从嬴政开始：历代皇帝陆续降临",
+      "author": "来碗热干面",
+      "rank": 151,
+      "readers": 301739
+    },
+    {
+      "title": "聚宝仙盆",
+      "author": "香果味奶茶",
+      "rank": 152,
+      "readers": 300992
+    },
+    {
+      "title": "一觉醒来，朕的大明只剩十天了？",
+      "author": "土崩瓦解",
+      "rank": 153,
+      "readers": 300712
+    },
+    {
+      "title": "名义：汉东大舞台，没活米别来",
+      "author": "一年级的小狗包",
+      "rank": 154,
+      "readers": 297395
+    },
+    {
+      "title": "从金丹仙族开始的老祖之路！",
+      "author": "辣椒炒肉冯冯",
+      "rank": 155,
+      "readers": 297370
+    },
+    {
+      "title": "名义：从大风厂爆炸开始",
+      "author": "我一定会再回来的",
       "rank": 156,
-      "readers": 306549
+      "readers": 297195
     },
     {
       "title": "别人夺嫡偷偷来，我家皇帝下圣旨",
       "author": "荒漠之缘",
       "rank": 157,
-      "readers": 305760
-    },
-    {
-      "title": "高武：这个和尚太能装了",
-      "author": "躺平摆烂二选一",
-      "rank": 158,
-      "readers": 304977
-    },
-    {
-      "title": "全民：你说种田，种出机械洪荒？",
-      "author": "周一下雪了",
-      "rank": 159,
-      "readers": 304676
-    },
-    {
-      "title": "七零团宠：极品家人的炮灰娇娇女",
-      "author": "十红叶",
-      "rank": 160,
-      "readers": 302382
-    },
-    {
-      "title": "大明：进京赶考，朱元璋竟是我哥",
-      "author": "我是大魔王哼哼",
-      "rank": 161,
-      "readers": 301410
+      "readers": 297160
     },
     {
       "title": "武道长生，不死的我终将无敌",
       "author": "戒界",
-      "rank": 162,
-      "readers": 300867
+      "rank": 158,
+      "readers": 296199
     },
     {
-      "title": "聚宝仙盆",
-      "author": "香果味奶茶",
-      "rank": 163,
-      "readers": 300192
-    },
-    {
-      "title": "都市：修仙十年，下山即无敌",
-      "author": "冯一病",
-      "rank": 164,
-      "readers": 299102
+      "title": "五零假千金？不，她是共和国功勋",
+      "author": "飞云江水",
+      "rank": 159,
+      "readers": 294195
     },
     {
       "title": "修仙快穿之信女缺钱还缺德",
       "author": "知白道人",
-      "rank": 165,
-      "readers": 297323
+      "rank": 160,
+      "readers": 294186
+    },
+    {
+      "title": "全家逼我坐牢，出狱后我不孝了",
+      "author": "喵白",
+      "rank": 161,
+      "readers": 293689
     },
     {
       "title": "癫，都癫，癫点好啊",
       "author": "小盐子",
+      "rank": 162,
+      "readers": 292708
+    },
+    {
+      "title": "至死靡婚",
+      "author": "梦笔生花i",
+      "rank": 163,
+      "readers": 289990
+    },
+    {
+      "title": "人在漫威，MJ校园系统什么鬼？",
+      "author": "死亡的天空",
+      "rank": 164,
+      "readers": 288977
+    },
+    {
+      "title": "四合院之回到1949",
+      "author": "合金杠头",
+      "rank": 165,
+      "readers": 288595
+    },
+    {
+      "title": "完美犯罪？在我的眼里全是破绽！",
+      "author": "只抽半颗烟的老登",
       "rank": 166,
-      "readers": 296927
+      "readers": 287880
     },
     {
-      "title": "七零漂亮小媳妇不追了",
-      "author": "闲时猫",
+      "title": "刚进宗门，绝美师尊彻底沦陷了！",
+      "author": "南城遗址kl",
       "rank": 167,
-      "readers": 295310
+      "readers": 287381
     },
     {
-      "title": "从金丹仙族开始的老祖之路！",
-      "author": "辣椒炒肉冯冯",
+      "title": "男团内部消化，可我是女扮男装啊",
+      "author": "君有猫否",
       "rank": 168,
-      "readers": 295244
+      "readers": 286609
     },
     {
       "title": "新婚羔羊",
       "author": "夏柚子",
       "rank": 169,
-      "readers": 294457
-    },
-    {
-      "title": "刚进宗门，绝美师尊彻底沦陷了！",
-      "author": "南城遗址kl",
-      "rank": 170,
-      "readers": 293355
-    },
-    {
-      "title": "霍格沃茨：我真没想当黑魔王啊",
-      "author": "风烟落墨",
-      "rank": 171,
-      "readers": 293326
-    },
-    {
-      "title": "七零，四年后巧遇前任被团宠",
-      "author": "丝轩",
-      "rank": 172,
-      "readers": 291438
-    },
-    {
-      "title": "我真不想修仙啊！",
-      "author": "吾欲证道",
-      "rank": 173,
-      "readers": 291366
-    },
-    {
-      "title": "我在战锤抽词条，帝皇站起来了？",
-      "author": "忠不可言呐",
-      "rank": 174,
-      "readers": 290929
-    },
-    {
-      "title": "五零假千金？不，她是共和国功勋",
-      "author": "飞云江水",
-      "rank": 175,
-      "readers": 290104
+      "readers": 286369
     },
     {
       "title": "一剑霸天",
       "author": "永夜星河",
-      "rank": 176,
-      "readers": 287715
-    },
-    {
-      "title": "不拱火我来汉东干什么？",
-      "author": "黄四强本强",
-      "rank": 177,
-      "readers": 286857
-    },
-    {
-      "title": "狐狸精下山，顶级万人迷训狗守则",
-      "author": "骑驴点灯",
-      "rank": 178,
-      "readers": 286104
-    },
-    {
-      "title": "不是疯批反派吗？怎么红眼要抱抱",
-      "author": "赵小爻",
-      "rank": 179,
-      "readers": 285078
+      "rank": 170,
+      "readers": 286087
     },
     {
       "title": "新婚夜嫁牌位，夜夜被亡夫入梦缠",
       "author": "海盈",
-      "rank": 180,
-      "readers": 280700
+      "rank": 171,
+      "readers": 285638
     },
     {
-      "title": "西幻：我的女仆全是灭国级灾厄",
-      "author": "缄默滴滴",
-      "rank": 181,
-      "readers": 280457
+      "title": "都市：修仙十年，下山即无敌",
+      "author": "冯一病",
+      "rank": 172,
+      "readers": 284961
     },
     {
-      "title": "一心求死，反倒成为千古一帝？",
-      "author": "me小气猪",
-      "rank": 182,
-      "readers": 280229
+      "title": "不拱火我来汉东干什么？",
+      "author": "黄四强本强",
+      "rank": 173,
+      "readers": 283702
     },
     {
-      "title": "男团内部消化，可我是女扮男装啊",
-      "author": "君有猫否",
-      "rank": 183,
-      "readers": 279921
+      "title": "我真不想修仙啊！",
+      "author": "吾欲证道",
+      "rank": 174,
+      "readers": 281375
     },
     {
       "title": "领主：从骷髅兵开始打造不死军团",
       "author": "谁说我不行",
+      "rank": 175,
+      "readers": 281181
+    },
+    {
+      "title": "七零，四年后巧遇前任被团宠",
+      "author": "丝轩",
+      "rank": 176,
+      "readers": 281009
+    },
+    {
+      "title": "全民随机地牢，我每日多一柄飞剑",
+      "author": "肚子痛捏",
+      "rank": 177,
+      "readers": 280913
+    },
+    {
+      "title": "不是疯批反派吗？怎么红眼要抱抱",
+      "author": "赵小爻",
+      "rank": 178,
+      "readers": 280837
+    },
+    {
+      "title": "狐狸精下山，顶级万人迷训狗守则",
+      "author": "骑驴点灯",
+      "rank": 179,
+      "readers": 280650
+    },
+    {
+      "title": "西幻：我的女仆全是灭国级灾厄",
+      "author": "缄默滴滴",
+      "rank": 180,
+      "readers": 278443
+    },
+    {
+      "title": "霍格沃茨：我真没想当黑魔王啊",
+      "author": "风烟落墨",
+      "rank": 181,
+      "readers": 278387
+    },
+    {
+      "title": "坏了，穿成疯批权臣早夭的长子了",
+      "author": "你的小阿茶",
+      "rank": 182,
+      "readers": 276451
+    },
+    {
+      "title": "婆家欺我无人护？我将婆家全打趴",
+      "author": "西瓜火火",
+      "rank": 183,
+      "readers": 275939
+    },
+    {
+      "title": "穿越七零，我成了女主的恶毒继姐",
+      "author": "胖蜗牛很懒",
       "rank": 184,
-      "readers": 279328
+      "readers": 275140
     },
     {
-      "title": "京圈浪子和沪圈乖乖女的联姻日常",
-      "author": "柚子火火",
+      "title": "不是道友？你又悟了？！",
+      "author": "CR紫枫",
       "rank": 185,
-      "readers": 278271
+      "readers": 274291
     },
     {
-      "title": "假娘子又如何，撒个娇糙汉又舔了",
-      "author": "大富金安",
+      "title": "探花郎，她是女儿身！",
+      "author": "我不是女侠",
       "rank": 186,
-      "readers": 277553
-    },
-    {
-      "title": "完美犯罪？在我的眼里全是破绽！",
-      "author": "只抽半颗烟的老登",
-      "rank": 187,
-      "readers": 275220
-    },
-    {
-      "title": "词条模拟：开局获得雨中君子！",
-      "author": "烟井烟垣",
-      "rank": 188,
-      "readers": 273895
+      "readers": 273736
     },
     {
       "title": "溺爱成瘾：被权臣哥哥娇养",
       "author": "折腰",
+      "rank": 187,
+      "readers": 272037
+    },
+    {
+      "title": "一心求死，反倒成为千古一帝？",
+      "author": "me小气猪",
+      "rank": 188,
+      "readers": 270548
+    },
+    {
+      "title": "女配柔弱易孕，男主们总被勾引",
+      "author": "墨漓茶茶",
       "rank": 189,
-      "readers": 272146
-    },
-    {
-      "title": "亲一下！穿成龙傲天的恶毒师尊",
-      "author": "草莓糖心",
-      "rank": 190,
-      "readers": 270135
-    },
-    {
-      "title": "悬疑凶案：公安局长重案手记",
-      "author": "氰呓语",
-      "rank": 191,
-      "readers": 269018
-    },
-    {
-      "title": "神雕：我成了杨康，坟被杨过挖了",
-      "author": "柳檀",
-      "rank": 192,
-      "readers": 268622
-    },
-    {
-      "title": "异世大陆：废材辅灵师",
-      "author": "花椒猴",
-      "rank": 193,
-      "readers": 268594
-    },
-    {
-      "title": "七零崽崽父亲是隐形大佬",
-      "author": "俯视鱼的云",
-      "rank": 194,
-      "readers": 267894
-    },
-    {
-      "title": "领主：我在苦痛世界，养成少女",
-      "author": "嘎嘎乱写",
-      "rank": 195,
-      "readers": 267101
-    },
-    {
-      "title": "皇家金牌县令",
-      "author": "板面王仔",
-      "rank": 196,
-      "readers": 265659
-    },
-    {
-      "title": "被女总裁睡了后，我觉醒神级天医",
-      "author": "洛曦仙子",
-      "rank": 197,
-      "readers": 265370
-    },
-    {
-      "title": "爆仓五千万？我反手做空华尔街",
-      "author": "琵琶折刀",
-      "rank": 198,
-      "readers": 263898
-    },
-    {
-      "title": "胡说，她才不是扫把星",
-      "author": "醋味蛋黄酥",
-      "rank": 199,
-      "readers": 263001
-    },
-    {
-      "title": "归国留洋水货？叫我芯片之父！",
-      "author": "这肉有毒",
-      "rank": 200,
-      "readers": 262472
-    },
-    {
-      "title": "开局玄武门，系统让我保李渊？",
-      "author": "曾经也是个青涩的少年",
-      "rank": 201,
-      "readers": 262455
-    },
-    {
-      "title": "海贼，从雪雪果实开始冰封大海",
-      "author": "龙谷的安吉波桑",
-      "rank": 202,
-      "readers": 261375
-    },
-    {
-      "title": "闪婚的医学年轻大佬是前男友室友",
-      "author": "玄玉草莓",
-      "rank": 203,
-      "readers": 261243
+      "readers": 268257
     },
     {
       "title": "我家世代提刀，到我这儿提笔了！",
       "author": "牧野横舟",
-      "rank": 204,
-      "readers": 259442
+      "rank": 190,
+      "readers": 266316
+    },
+    {
+      "title": "领主：我在苦痛世界，养成少女",
+      "author": "嘎嘎乱写",
+      "rank": 191,
+      "readers": 265832
+    },
+    {
+      "title": "胡说，她才不是扫把星",
+      "author": "醋味蛋黄酥",
+      "rank": 192,
+      "readers": 265680
+    },
+    {
+      "title": "词条模拟：开局获得雨中君子！",
+      "author": "烟井烟垣",
+      "rank": 193,
+      "readers": 265499
+    },
+    {
+      "title": "爆仓五千万？我反手做空华尔街",
+      "author": "琵琶折刀",
+      "rank": 194,
+      "readers": 264988
+    },
+    {
+      "title": "全民列车求生：开局SSS级强化",
+      "author": "低头点烟",
+      "rank": 195,
+      "readers": 264585
+    },
+    {
+      "title": "开局玄武门，系统让我保李渊？",
+      "author": "曾经也是个青涩的少年",
+      "rank": 196,
+      "readers": 264152
+    },
+    {
+      "title": "亲一下！穿成龙傲天的恶毒师尊",
+      "author": "草莓糖心",
+      "rank": 197,
+      "readers": 262883
+    },
+    {
+      "title": "异世大陆：废材辅灵师",
+      "author": "花椒猴",
+      "rank": 198,
+      "readers": 261127
     },
     {
       "title": "镇龙棺，阎王命",
       "author": "匪夷",
+      "rank": 199,
+      "readers": 259646
+    },
+    {
+      "title": "穿成农家长姐后，种田致富养娃娃",
+      "author": "天莲噬鬼",
+      "rank": 200,
+      "readers": 259509
+    },
+    {
+      "title": "归国留洋水货？叫我芯片之父！",
+      "author": "这肉有毒",
+      "rank": 201,
+      "readers": 257056
+    },
+    {
+      "title": "悬疑凶案：公安局长重案手记",
+      "author": "氰呓语",
+      "rank": 202,
+      "readers": 256984
+    },
+    {
+      "title": "假娘子又如何，撒个娇糙汉又舔了",
+      "author": "大富金安",
+      "rank": 203,
+      "readers": 256876
+    },
+    {
+      "title": "皇家金牌县令",
+      "author": "板面王仔",
+      "rank": 204,
+      "readers": 256394
+    },
+    {
+      "title": "龙族：坏了！路明非得了抑郁症",
+      "author": "献给某人的花束",
       "rank": 205,
-      "readers": 258321
+      "readers": 255155
     },
     {
-      "title": "火影：纲手未婚夫，可我紫袍天师",
-      "author": "超爱吃蹄髈",
+      "title": "重生之我卖的真是高压锅",
+      "author": "v桔梗",
       "rank": 206,
-      "readers": 257310
+      "readers": 254179
     },
     {
-      "title": "穿越80，成了280斤的大胖子",
-      "author": "会飞的老叔",
+      "title": "娱乐圈风水秘闻",
+      "author": "苦瓜炒花蟹",
       "rank": 207,
-      "readers": 257127
+      "readers": 251114
     },
     {
-      "title": "至死靡婚",
-      "author": "梦笔生花i",
+      "title": "名义：边疆归来，汉大系献上忠诚",
+      "author": "疏朗",
       "rank": 208,
-      "readers": 256601
+      "readers": 251066
     },
     {
       "title": "嚣张贵妃生了个小怂包",
       "author": "云上月华露",
       "rank": 209,
-      "readers": 256182
+      "readers": 250456
+    },
+    {
+      "title": "被女总裁睡了后，我觉醒神级天医",
+      "author": "洛曦仙子",
+      "rank": 210,
+      "readers": 250079
+    },
+    {
+      "title": "穿越80，成了280斤的大胖子",
+      "author": "会飞的老叔",
+      "rank": 211,
+      "readers": 249649
     },
     {
       "title": "高冷剑尊我不要，反手睡了他的剑",
       "author": "今天也没吃饱",
-      "rank": 210,
-      "readers": 255780
-    },
-    {
-      "title": "龙族：坏了！路明非得了抑郁症",
-      "author": "献给某人的花束",
-      "rank": 211,
-      "readers": 255577
-    },
-    {
-      "title": "穿成农家长姐后，种田致富养娃娃",
-      "author": "天莲噬鬼",
       "rank": 212,
-      "readers": 254778
-    },
-    {
-      "title": "海贼：百兽海贼团的大日金乌",
-      "author": "阿飞的笔",
-      "rank": 213,
-      "readers": 253528
-    },
-    {
-      "title": "我在韩国贵族高中假装财阀二代",
-      "author": "一树挽歌",
-      "rank": 214,
-      "readers": 253136
-    },
-    {
-      "title": "快穿：小魅魔没抢男主也被强制吗",
-      "author": "来金多多",
-      "rank": 215,
-      "readers": 252588
-    },
-    {
-      "title": "女配柔弱易孕，男主们总被勾引",
-      "author": "墨漓茶茶",
-      "rank": 216,
-      "readers": 252241
-    },
-    {
-      "title": "坏了，穿成疯批权臣早夭的长子了",
-      "author": "你的小阿茶",
-      "rank": 217,
-      "readers": 252107
-    },
-    {
-      "title": "一人：老天师求我别练魔功了",
-      "author": "我最爱吃的是饭",
-      "rank": 218,
-      "readers": 250080
-    },
-    {
-      "title": "后会友期：嘉宾怎么全是前女友？",
-      "author": "有点不着调",
-      "rank": 219,
-      "readers": 250025
-    },
-    {
-      "title": "娱乐圈风水秘闻",
-      "author": "苦瓜炒花蟹",
-      "rank": 220,
-      "readers": 249750
-    },
-    {
-      "title": "综漫：催眠APP，这好感不对劲",
-      "author": "颜道大宗师",
-      "rank": 221,
-      "readers": 249132
-    },
-    {
-      "title": "一吻破戒，清贵名士步步沉沦",
-      "author": "魏殊",
-      "rank": 222,
-      "readers": 248896
-    },
-    {
-      "title": "探花郎，她是女儿身！",
-      "author": "我不是女侠",
-      "rank": 223,
-      "readers": 247984
-    },
-    {
-      "title": "重生之我卖的真是高压锅",
-      "author": "v桔梗",
-      "rank": 224,
-      "readers": 247054
+      "readers": 248718
     },
     {
       "title": "重生82年，军夫的随身空间",
       "author": "雪绝影",
-      "rank": 225,
-      "readers": 246664
+      "rank": 213,
+      "readers": 248440
     },
     {
-      "title": "开局地摊卖灵偶，女长老绷不住了",
-      "author": "爱喝82年可乐",
-      "rank": 226,
-      "readers": 246106
-    },
-    {
-      "title": "洪荒：三清小弟，开局给鸿钧搅局",
-      "author": "日角偃月",
-      "rank": 227,
-      "readers": 245174
-    },
-    {
-      "title": "被退婚三年后，姜姑娘回京了",
-      "author": "明月落枝",
-      "rank": 228,
-      "readers": 243796
-    },
-    {
-      "title": "我是皇帝我怕谁？",
-      "author": "鸢尾鸟1",
-      "rank": 229,
-      "readers": 241200
-    },
-    {
-      "title": "火影：开局穿梭之门，破除笼中鸟",
-      "author": "琉璃冰皇",
-      "rank": 230,
-      "readers": 240712
+      "title": "闪婚的医学年轻大佬是前男友室友",
+      "author": "玄玉草莓",
+      "rank": 214,
+      "readers": 248169
     },
     {
       "title": "校花尸变咋办？不怕！我专业对口",
       "author": "后端工程师",
-      "rank": 231,
-      "readers": 240006
+      "rank": 215,
+      "readers": 245916
     },
     {
-      "title": "宿舍求生：从刷广告开始变强",
-      "author": "气發財我了",
-      "rank": 232,
-      "readers": 239762
+      "title": "开局地摊卖灵偶，女长老绷不住了",
+      "author": "爱喝82年可乐",
+      "rank": 216,
+      "readers": 245776
     },
     {
-      "title": "快穿：女配稳拿拜金娇气包剧本",
-      "author": "一往无前的芝芝",
-      "rank": 233,
-      "readers": 238968
-    },
-    {
-      "title": "名义：边疆归来，汉大系献上忠诚",
-      "author": "疏朗",
-      "rank": 234,
-      "readers": 238697
-    },
-    {
-      "title": "人在漫威，MJ校园系统什么鬼？",
-      "author": "死亡的天空",
-      "rank": 235,
-      "readers": 238071
-    },
-    {
-      "title": "父王，开门！本郡主闯祸回来啦",
-      "author": "小酒谜",
-      "rank": 236,
-      "readers": 237901
-    },
-    {
-      "title": "乱世荒年：我每日一卦粮肉满仓！",
-      "author": "风起于渊",
-      "rank": 237,
-      "readers": 237574
-    },
-    {
-      "title": "不是道友？你又悟了？！",
-      "author": "CR紫枫",
-      "rank": 238,
-      "readers": 237115
-    },
-    {
-      "title": "你一个武夫，谁让你炼剑的？",
-      "author": "鳄鱼打狗头",
-      "rank": 239,
-      "readers": 236470
-    },
-    {
-      "title": "坏美人又怎样？禁欲军长甘愿沦陷",
-      "author": "二鹿鹿",
-      "rank": 240,
-      "readers": 235850
-    },
-    {
-      "title": "北平37：从抽到警局到拥兵百万",
-      "author": "土豆勇者",
-      "rank": 241,
-      "readers": 234881
-    },
-    {
-      "title": "高手下山，我家师姐太宠我了",
-      "author": "求求你让我火吧",
-      "rank": 242,
-      "readers": 234447
-    },
-    {
-      "title": "异世求生：神在末世卖房包租",
-      "author": "由鹿",
-      "rank": 243,
-      "readers": 233547
-    },
-    {
-      "title": "大唐：报告陛下，太子爷杀疯了",
-      "author": "七月观雨",
-      "rank": 244,
-      "readers": 232990
-    },
-    {
-      "title": "大唐：开局诬告长孙无忌谋杀我！",
-      "author": "锅锅吉",
-      "rank": 245,
-      "readers": 232219
-    },
-    {
-      "title": "娘娘，陛下失忆带一女子回宫！",
-      "author": "流光一羽",
-      "rank": 246,
-      "readers": 231090
-    },
-    {
-      "title": "我的法宝都是规则系",
-      "author": "板面王仔",
-      "rank": 247,
-      "readers": 230912
-    },
-    {
-      "title": "重生千禧：她靠一把手术刀杀疯了",
-      "author": "徐七娘",
-      "rank": 248,
-      "readers": 230867
+      "title": "我是皇帝我怕谁？",
+      "author": "鸢尾鸟1",
+      "rank": 217,
+      "readers": 243935
     },
     {
       "title": "全民自创武学，就我手搓修仙功法",
       "author": "梦溪凤",
-      "rank": 249,
-      "readers": 230180
+      "rank": 218,
+      "readers": 243745
     },
     {
-      "title": "谁家宿主被男主囚禁懒到不想跑啊",
-      "author": "鲲姐大大",
-      "rank": 250,
-      "readers": 229675
+      "title": "一吻破戒，清贵名士步步沉沦",
+      "author": "魏殊",
+      "rank": 219,
+      "readers": 241317
     },
     {
-      "title": "尸生子，鬼抬棺",
-      "author": "界玉",
-      "rank": 251,
-      "readers": 229407
+      "title": "洪荒：三清小弟，开局给鸿钧搅局",
+      "author": "日角偃月",
+      "rank": 220,
+      "readers": 239231
     },
     {
-      "title": "满宫不孕，唯我三年抱俩！",
-      "author": "酸辣鱼丸粉",
-      "rank": 252,
-      "readers": 227956
-    },
-    {
-      "title": "符道之祖",
-      "author": "番茄蘸大酱",
-      "rank": 253,
-      "readers": 226795
-    },
-    {
-      "title": "全民大航海，我开局一条幽灵船",
-      "author": "新买的桃子",
-      "rank": 254,
-      "readers": 226785
-    },
-    {
-      "title": "重生后，姐姐非要嫁给我",
-      "author": "城区哲学家",
-      "rank": 255,
-      "readers": 226146
-    },
-    {
-      "title": "末世胎穿年代独生女，我是王继宗",
-      "author": "三采",
-      "rank": 256,
-      "readers": 225944
-    },
-    {
-      "title": "我的婆婆，我罩着",
-      "author": "半两禅心",
-      "rank": 257,
-      "readers": 224438
-    },
-    {
-      "title": "重生八零：写了本科幻，军方炸了",
-      "author": "夏夜如秋",
-      "rank": 258,
-      "readers": 223074
-    },
-    {
-      "title": "开局桂系，我要下南洋",
-      "author": "晋东南",
-      "rank": 259,
-      "readers": 222545
-    },
-    {
-      "title": "贵女重生后，儿子成了我迷弟",
-      "author": "上善若水烹小鲜",
-      "rank": 260,
-      "readers": 221801
-    },
-    {
-      "title": "国术：每日结算，从黄包车夫开始",
-      "author": "闻柳却顾",
-      "rank": 261,
-      "readers": 221093
-    },
-    {
-      "title": "让你荒淫无道，千古一帝什么鬼？",
-      "author": "翰墨松桢",
-      "rank": 262,
-      "readers": 220480
+      "title": "快穿：女配稳拿拜金娇气包剧本",
+      "author": "一往无前的芝芝",
+      "rank": 221,
+      "readers": 239026
     },
     {
       "title": "财富自由后，回东北猫冬过年",
       "author": "白马踏歌",
-      "rank": 263,
-      "readers": 220367
+      "rank": 222,
+      "readers": 237860
     },
     {
-      "title": "开局最弱大帝，但我能每世保送！",
-      "author": "致校原",
-      "rank": 264,
-      "readers": 219413
+      "title": "大唐：报告陛下，太子爷杀疯了",
+      "author": "七月观雨",
+      "rank": 223,
+      "readers": 237670
+    },
+    {
+      "title": "父王，开门！本郡主闯祸回来啦",
+      "author": "小酒谜",
+      "rank": 224,
+      "readers": 237171
+    },
+    {
+      "title": "重生千禧：她靠一把手术刀杀疯了",
+      "author": "徐七娘",
+      "rank": 225,
+      "readers": 237051
+    },
+    {
+      "title": "宿舍求生：从刷广告开始变强",
+      "author": "气發財我了",
+      "rank": 226,
+      "readers": 236622
+    },
+    {
+      "title": "尸生子，鬼抬棺",
+      "author": "界玉",
+      "rank": 227,
+      "readers": 236356
+    },
+    {
+      "title": "后会友期：嘉宾怎么全是前女友？",
+      "author": "有点不着调",
+      "rank": 228,
+      "readers": 236034
+    },
+    {
+      "title": "海贼，从雪雪果实开始冰封大海",
+      "author": "龙谷的安吉波桑",
+      "rank": 229,
+      "readers": 235199
+    },
+    {
+      "title": "大唐：开局诬告长孙无忌谋杀我！",
+      "author": "锅锅吉",
+      "rank": 230,
+      "readers": 233971
+    },
+    {
+      "title": "被退婚三年后，姜姑娘回京了",
+      "author": "明月落枝",
+      "rank": 231,
+      "readers": 233909
+    },
+    {
+      "title": "我在韩国贵族高中假装财阀二代",
+      "author": "一树挽歌",
+      "rank": 232,
+      "readers": 233487
+    },
+    {
+      "title": "高手下山，我家师姐太宠我了",
+      "author": "求求你让我火吧",
+      "rank": 233,
+      "readers": 232673
+    },
+    {
+      "title": "坏美人又怎样？禁欲军长甘愿沦陷",
+      "author": "二鹿鹿",
+      "rank": 234,
+      "readers": 230320
+    },
+    {
+      "title": "你一个武夫，谁让你炼剑的？",
+      "author": "鳄鱼打狗头",
+      "rank": 235,
+      "readers": 230111
+    },
+    {
+      "title": "乱世荒年：我每日一卦粮肉满仓！",
+      "author": "风起于渊",
+      "rank": 236,
+      "readers": 230094
+    },
+    {
+      "title": "中奖5亿回县城，人送绰号西门庆",
+      "author": "拉轰的大表哥",
+      "rank": 237,
+      "readers": 229888
+    },
+    {
+      "title": "异世求生：神在末世卖房包租",
+      "author": "由鹿",
+      "rank": 238,
+      "readers": 226993
+    },
+    {
+      "title": "北平37：从抽到警局到拥兵百万",
+      "author": "土豆勇者",
+      "rank": 239,
+      "readers": 226818
+    },
+    {
+      "title": "符道之祖",
+      "author": "番茄蘸大酱",
+      "rank": 240,
+      "readers": 226375
     },
     {
       "title": "重生1945：我靠空间苟成大佬",
       "author": "拾渡沧野",
-      "rank": 265,
-      "readers": 218715
+      "rank": 241,
+      "readers": 226352
     },
     {
-      "title": "上报国家！我有打卡签到系统！",
-      "author": "木木二少爷",
-      "rank": 266,
-      "readers": 218145
+      "title": "末世胎穿年代独生女，我是王继宗",
+      "author": "三采",
+      "rank": 242,
+      "readers": 226144
+    },
+    {
+      "title": "满宫不孕，唯我三年抱俩！",
+      "author": "酸辣鱼丸粉",
+      "rank": 243,
+      "readers": 226057
+    },
+    {
+      "title": "全民大航海，我开局一条幽灵船",
+      "author": "新买的桃子",
+      "rank": 244,
+      "readers": 225474
+    },
+    {
+      "title": "恶役领主只想洗白上岸",
+      "author": "狐望星",
+      "rank": 245,
+      "readers": 225071
+    },
+    {
+      "title": "我的婆婆，我罩着",
+      "author": "半两禅心",
+      "rank": 246,
+      "readers": 224736
     },
     {
       "title": "男主都是恋爱脑，只有我是真修仙",
       "author": "晨光熹微",
-      "rank": 267,
-      "readers": 217425
+      "rank": 247,
+      "readers": 223705
+    },
+    {
+      "title": "我的法宝都是规则系",
+      "author": "板面王仔",
+      "rank": 248,
+      "readers": 222328
+    },
+    {
+      "title": "上报国家！我有打卡签到系统！",
+      "author": "木木二少爷",
+      "rank": 249,
+      "readers": 222163
+    },
+    {
+      "title": "镇国杀神：从拯救落难贵妇开始",
+      "author": "好大的茄子",
+      "rank": 250,
+      "readers": 220174
+    },
+    {
+      "title": "开局桂系，我要下南洋",
+      "author": "晋东南",
+      "rank": 251,
+      "readers": 219366
+    },
+    {
+      "title": "国术：每日结算，从黄包车夫开始",
+      "author": "闻柳却顾",
+      "rank": 252,
+      "readers": 218411
+    },
+    {
+      "title": "重生后，姐姐非要嫁给我",
+      "author": "城区哲学家",
+      "rank": 253,
+      "readers": 218149
+    },
+    {
+      "title": "重生八零：写了本科幻，军方炸了",
+      "author": "夏夜如秋",
+      "rank": 254,
+      "readers": 217475
+    },
+    {
+      "title": "贵女重生后，儿子成了我迷弟",
+      "author": "上善若水烹小鲜",
+      "rank": 255,
+      "readers": 217277
+    },
+    {
+      "title": "娘娘，陛下失忆带一女子回宫！",
+      "author": "流光一羽",
+      "rank": 256,
+      "readers": 217119
     },
     {
       "title": "从零开始，打造华夏首支特种部队",
       "author": "KID大魔王",
+      "rank": 257,
+      "readers": 216310
+    },
+    {
+      "title": "谍战：这个外科医生潜伏得很深",
+      "author": "红尘阡陌客",
+      "rank": 258,
+      "readers": 215542
+    },
+    {
+      "title": "入狱五年，归来仍是大佬",
+      "author": "梭罗果",
+      "rank": 259,
+      "readers": 215060
+    },
+    {
+      "title": "强闯军区被捕？我带国家去抗战！",
+      "author": "榴万安",
+      "rank": 260,
+      "readers": 214508
+    },
+    {
+      "title": "震惊！玄学大佬被读心了",
+      "author": "黄桃土土",
+      "rank": 261,
+      "readers": 214442
+    },
+    {
+      "title": "登录神话，从灌江口斩妖开始",
+      "author": "青团锁烟云",
+      "rank": 262,
+      "readers": 214359
+    },
+    {
+      "title": "谁家宿主被男主囚禁懒到不想跑啊",
+      "author": "鲲姐大大",
+      "rank": 263,
+      "readers": 213220
+    },
+    {
+      "title": "开局契约结婚，老婆天天要亲要抱",
+      "author": "山中墨客",
+      "rank": 264,
+      "readers": 213054
+    },
+    {
+      "title": "我在娱乐圈当风水顾问的那些年",
+      "author": "苦瓜炒花蟹",
+      "rank": 265,
+      "readers": 212653
+    },
+    {
+      "title": "满门反派疯批，唯有师妹逗比",
+      "author": "未小兮",
+      "rank": 266,
+      "readers": 212550
+    },
+    {
+      "title": "全民恐怖垂钓：我觉醒空军序列！",
+      "author": "今天能不能得吃",
+      "rank": 267,
+      "readers": 211757
+    },
+    {
+      "title": "我，许仙，誓要成仙！",
+      "author": "旧衣柜里深呼吸",
       "rank": 268,
-      "readers": 217167
+      "readers": 210813
     },
     {
       "title": "长触手了还能当路人甲吗？",
       "author": "小橘兔",
       "rank": 269,
-      "readers": 216552
+      "readers": 209456
     },
     {
-      "title": "中奖5亿回县城，人送绰号西门庆",
-      "author": "拉轰的大表哥",
+      "title": "干掉穿越女后，我继承了她的空间",
+      "author": "易加二十一",
       "rank": 270,
-      "readers": 216275
+      "readers": 209283
     },
     {
-      "title": "震惊！玄学大佬被读心了",
-      "author": "黄桃土土",
+      "title": "全宗门都是恋爱脑，唯我是真疯批",
+      "author": "纸老虎",
       "rank": 271,
-      "readers": 215081
-    },
-    {
-      "title": "入狱五年，归来仍是大佬",
-      "author": "梭罗果",
-      "rank": 272,
-      "readers": 214354
-    },
-    {
-      "title": "谍战：这个外科医生潜伏得很深",
-      "author": "红尘阡陌客",
-      "rank": 273,
-      "readers": 212254
+      "readers": 209242
     },
     {
       "title": "我那柔弱可欺的夫君竟是大魔头？",
       "author": "奔跑的桃子",
-      "rank": 274,
-      "readers": 211313
+      "rank": 272,
+      "readers": 207368
+    },
+    {
+      "title": "红楼：我每天十个技能点！！",
+      "author": "喵星的憨憨猫",
+      "rank": 273,
+      "readers": 206743
     },
     {
       "title": "军阀：我奉化人，当个总统怎么了",
       "author": "爱吃西瓜的狗哥",
-      "rank": 275,
-      "readers": 210682
-    },
-    {
-      "title": "登录神话，从灌江口斩妖开始",
-      "author": "青团锁烟云",
-      "rank": 276,
-      "readers": 210623
+      "rank": 274,
+      "readers": 206271
     },
     {
       "title": "穿越70年，开局一本合欢宗秘籍",
       "author": "都退后让贫道来",
+      "rank": 275,
+      "readers": 205365
+    },
+    {
+      "title": "快穿：小魅魔没抢男主也被强制吗",
+      "author": "来金多多",
+      "rank": 276,
+      "readers": 205236
+    },
+    {
+      "title": "名义：摘桃子？我赵瑞龙未尝不利",
+      "author": "写故事的小铁匠",
       "rank": 277,
-      "readers": 210042
+      "readers": 204901
     },
     {
-      "title": "满门反派疯批，唯有师妹逗比",
-      "author": "未小兮",
+      "title": "我成了兽耳娘们的小巫？",
+      "author": "走呗",
       "rank": 278,
-      "readers": 209868
-    },
-    {
-      "title": "全员恶仙！！！",
-      "author": "天外有山",
-      "rank": 279,
-      "readers": 208561
+      "readers": 204209
     },
     {
       "title": "仲夏婚书",
       "author": "元芍七",
-      "rank": 280,
-      "readers": 207476
+      "rank": 279,
+      "readers": 202157
     },
     {
-      "title": "邪物典当铺：只收凶物",
-      "author": "虫下月半",
+      "title": "全员恶仙！！！",
+      "author": "天外有山",
+      "rank": 280,
+      "readers": 199927
+    },
+    {
+      "title": "艳寡",
+      "author": "落梅横笛",
       "rank": 281,
-      "readers": 207421
+      "readers": 198969
     },
     {
       "title": "穿越兽世，纯人类在星际被抢疯了",
       "author": "热夏晴雨天",
       "rank": 282,
-      "readers": 207264
-    },
-    {
-      "title": "全宗门都是恋爱脑，唯我是真疯批",
-      "author": "纸老虎",
-      "rank": 283,
-      "readers": 206638
+      "readers": 198731
     },
     {
       "title": "穿书兽世：恶雌她终于吃上好的了",
       "author": "小香葱煎豆腐",
-      "rank": 284,
-      "readers": 206084
-    },
-    {
-      "title": "强闯军区被捕？我带国家去抗战！",
-      "author": "榴万安",
-      "rank": 285,
-      "readers": 203847
-    },
-    {
-      "title": "名义：摘桃子？我赵瑞龙未尝不利",
-      "author": "写故事的小铁匠",
-      "rank": 286,
-      "readers": 203045
-    },
-    {
-      "title": "恶役领主只想洗白上岸",
-      "author": "狐望星",
-      "rank": 287,
-      "readers": 202994
-    },
-    {
-      "title": "全民恐怖垂钓：我觉醒空军序列！",
-      "author": "今天能不能得吃",
-      "rank": 288,
-      "readers": 202756
-    },
-    {
-      "title": "红楼：我每天十个技能点！！",
-      "author": "喵星的憨憨猫",
-      "rank": 289,
-      "readers": 202597
-    },
-    {
-      "title": "我，许仙，誓要成仙！",
-      "author": "旧衣柜里深呼吸",
-      "rank": 290,
-      "readers": 202527
-    },
-    {
-      "title": "领证三天，我被未婚妻杀死",
-      "author": "衣冠南渡0",
-      "rank": 291,
-      "readers": 201836
-    },
-    {
-      "title": "绝美万人嫌，开局召唤神明前男友",
-      "author": "月半咕噜胖",
-      "rank": 292,
-      "readers": 201503
+      "rank": 283,
+      "readers": 198406
     },
     {
       "title": "神豪：每月十选二，我躺成了大佬",
       "author": "晚上不吃宵夜",
-      "rank": 293,
-      "readers": 200432
+      "rank": 284,
+      "readers": 197766
     },
     {
-      "title": "艳寡",
-      "author": "落梅横笛",
+      "title": "港综：我洪兴大头，开局过档靓坤",
+      "author": "市井少年",
+      "rank": 285,
+      "readers": 197322
+    },
+    {
+      "title": "四合院假工程师的我有AI搞发明",
+      "author": "蟬一只",
+      "rank": 286,
+      "readers": 197254
+    },
+    {
+      "title": "开局最弱大帝，但我能每世保送！",
+      "author": "致校原",
+      "rank": 287,
+      "readers": 196701
+    },
+    {
+      "title": "王者：压力你？不压力你怎么变强",
+      "author": "阿布多斯",
+      "rank": 288,
+      "readers": 195857
+    },
+    {
+      "title": "我法师加奶妈，用七把剑不过分吧",
+      "author": "暮回春",
+      "rank": 289,
+      "readers": 194174
+    },
+    {
+      "title": "御兽？开局EX级，契约雷暴天象",
+      "author": "肥水不流不流",
+      "rank": 290,
+      "readers": 194049
+    },
+    {
+      "title": "让你写温馨故事，你开局皮嫁骨？",
+      "author": "口爬鱼",
+      "rank": 291,
+      "readers": 194045
+    },
+    {
+      "title": "让你文旅宣传，你拍盗笔长白之约",
+      "author": "你tm叫夏洛啊",
+      "rank": 292,
+      "readers": 191880
+    },
+    {
+      "title": "我靠摆烂拯救了全宗门",
+      "author": "公主不回家",
+      "rank": 293,
+      "readers": 191445
+    },
+    {
+      "title": "新婚备孕！阴湿财阀老公是我替身",
+      "author": "君千流",
       "rank": 294,
-      "readers": 199198
+      "readers": 190898
     },
     {
       "title": "我追的是你妹，你心动什么？",
       "author": "待会就去写作业",
       "rank": 295,
-      "readers": 198829
+      "readers": 190081
     },
     {
       "title": "上古成神：我的增益永久生效",
       "author": "真中合欢",
       "rank": 296,
-      "readers": 198172
+      "readers": 189330
     },
     {
-      "title": "干掉穿越女后，我继承了她的空间",
-      "author": "易加二十一",
+      "title": "极品小姑重回70，听劝就得奖励",
+      "author": "三日星",
       "rank": 297,
-      "readers": 197575
-    },
-    {
-      "title": "四合院：从杀鬼子开始的破烂王",
-      "author": "林家锅锅",
-      "rank": 298,
-      "readers": 197188
-    },
-    {
-      "title": "罗小黑：鹿野大人别追啦！",
-      "author": "亦亦亦亦独乐",
-      "rank": 299,
-      "readers": 195813
-    },
-    {
-      "title": "我成了兽耳娘们的小巫？",
-      "author": "走呗",
-      "rank": 300,
-      "readers": 195776
-    },
-    {
-      "title": "普女觉醒后，少爷们追悔莫及",
-      "author": "古早虐文爱好者",
-      "rank": 301,
-      "readers": 195614
-    },
-    {
-      "title": "我靠摆烂拯救了全宗门",
-      "author": "公主不回家",
-      "rank": 302,
-      "readers": 194438
-    },
-    {
-      "title": "我法师加奶妈，用七把剑不过分吧",
-      "author": "暮回春",
-      "rank": 303,
-      "readers": 193953
-    },
-    {
-      "title": "伪人作者穿古代，满朝文武皆素材",
-      "author": "春日渐",
-      "rank": 304,
-      "readers": 191359
+      "readers": 189106
     },
     {
       "title": "列车求生，我能升华一切！",
       "author": "听孔雀",
-      "rank": 305,
-      "readers": 191192
+      "rank": 298,
+      "readers": 188667
     },
     {
-      "title": "开局契约结婚，老婆天天要亲要抱",
-      "author": "山中墨客",
-      "rank": 306,
-      "readers": 191055
+      "title": "入职后，发现老板是一夜对象",
+      "author": "甜酿啵啵",
+      "rank": 299,
+      "readers": 188458
     },
     {
-      "title": "网络假公主但真神豪",
-      "author": "茴香什么豆",
-      "rank": 307,
-      "readers": 190989
+      "title": "四合院：从杀鬼子开始的破烂王",
+      "author": "林家锅锅",
+      "rank": 300,
+      "readers": 187980
+    },
+    {
+      "title": "青梅恨我一辈子，放手后变病娇了",
+      "author": "蓝岚兰",
+      "rank": 301,
+      "readers": 186910
+    },
+    {
+      "title": "绝区零想要表白被拒的我总被接受",
+      "author": "乐青鱼",
+      "rank": 302,
+      "readers": 186800
+    },
+    {
+      "title": "系统强制攻略，祖国，速捞！",
+      "author": "虞笑",
+      "rank": 303,
+      "readers": 186685
+    },
+    {
+      "title": "领证三天，我被未婚妻杀死",
+      "author": "衣冠南渡0",
+      "rank": 304,
+      "readers": 186292
     },
     {
       "title": "惹金枝",
       "author": "空留",
+      "rank": 305,
+      "readers": 186089
+    },
+    {
+      "title": "小公主与老干部",
+      "author": "馒头很好",
+      "rank": 306,
+      "readers": 185079
+    },
+    {
+      "title": "求生游戏：请叫我诚信商人",
+      "author": "一只福富",
+      "rank": 307,
+      "readers": 184952
+    },
+    {
+      "title": "你一老中医，怎么混进恋综了？",
+      "author": "爱幻想的金苹果",
       "rank": 308,
-      "readers": 190321
+      "readers": 184947
     },
     {
       "title": "王漫妮重生！这世她要做捞女",
       "author": "豆米和安卿",
       "rank": 309,
-      "readers": 190168
+      "readers": 184370
     },
     {
-      "title": "穿成财阀太子爷的作精前女友",
-      "author": "雀鸣灯",
+      "title": "伪人作者穿古代，满朝文武皆素材",
+      "author": "春日渐",
       "rank": 310,
-      "readers": 190002
+      "readers": 184215
     },
     {
-      "title": "系统强制攻略，祖国，速捞！",
-      "author": "虞笑",
+      "title": "给网恋对象发辣照，京圈太子爷疯",
+      "author": "天上有晕",
       "rank": 311,
-      "readers": 189196
-    },
-    {
-      "title": "御兽？开局EX级，契约雷暴天象",
-      "author": "肥水不流不流",
-      "rank": 312,
-      "readers": 188375
-    },
-    {
-      "title": "王者：压力你？不压力你怎么变强",
-      "author": "阿布多斯",
-      "rank": 313,
-      "readers": 187934
-    },
-    {
-      "title": "小公主与老干部",
-      "author": "馒头很好",
-      "rank": 314,
-      "readers": 187701
-    },
-    {
-      "title": "快穿：所有人都知道我是好人",
-      "author": "甜桃桃桃",
-      "rank": 315,
-      "readers": 186351
-    },
-    {
-      "title": "入职后，发现老板是一夜对象",
-      "author": "甜酿啵啵",
-      "rank": 316,
-      "readers": 185914
-    },
-    {
-      "title": "一见钟情：顾影帝高攀了",
-      "author": "咸鱼本鱼呀",
-      "rank": 317,
-      "readers": 185878
-    },
-    {
-      "title": "港综：最强四九",
-      "author": "123宝哥",
-      "rank": 318,
-      "readers": 185312
+      "readers": 183006
     },
     {
       "title": "撕毁婚约后，我改嫁军区冷面兵王",
       "author": "墨家小妖",
+      "rank": 312,
+      "readers": 182762
+    },
+    {
+      "title": "网络假公主但真神豪",
+      "author": "茴香什么豆",
+      "rank": 313,
+      "readers": 182469
+    },
+    {
+      "title": "快穿：所有人都知道我是好人",
+      "author": "甜桃桃桃",
+      "rank": 314,
+      "readers": 182224
+    },
+    {
+      "title": "穿成财阀太子爷的作精前女友",
+      "author": "雀鸣灯",
+      "rank": 315,
+      "readers": 182037
+    },
+    {
+      "title": "无限背包：开局公开辟邪剑谱",
+      "author": "大派星",
+      "rank": 316,
+      "readers": 181834
+    },
+    {
+      "title": "全民领主：我的奖励可以无限领取",
+      "author": "小帅同学66",
+      "rank": 317,
+      "readers": 181560
+    },
+    {
+      "title": "名义：天子门生，开局拒绝钟小艾",
+      "author": "吃个猪不",
+      "rank": 318,
+      "readers": 181343
+    },
+    {
+      "title": "四合院：家有三职工，我负责躺平",
+      "author": "三陈九",
       "rank": 319,
-      "readers": 185293
+      "readers": 181336
     },
     {
-      "title": "港综：我洪兴大头，开局过档靓坤",
-      "author": "市井少年",
+      "title": "死亡选择：我开局完美驾驭厉鬼！",
+      "author": "东方迎",
       "rank": 320,
-      "readers": 184820
+      "readers": 181333
     },
     {
-      "title": "四合院假工程师的我有AI搞发明",
-      "author": "蟬一只",
+      "title": "普女觉醒后，少爷们追悔莫及",
+      "author": "古早虐文爱好者",
       "rank": 321,
-      "readers": 184402
+      "readers": 181141
     },
     {
       "title": "生子系统，奈何宿主太能撩",
       "author": "留黎",
       "rank": 322,
-      "readers": 184367
+      "readers": 180706
     },
     {
-      "title": "阴暗痴情女配靠好孕夺走男主",
-      "author": "一口小甜鱼",
+      "title": "超神：神器分身，德玛西亚！",
+      "author": "三玖Thebest",
       "rank": 323,
-      "readers": 184213
+      "readers": 177399
     },
     {
-      "title": "名义：就我是普通人？",
-      "author": "广式黑芝麻",
+      "title": "废物炼丹师？我炼丹百分百成功！",
+      "author": "剑指九歌",
       "rank": 324,
-      "readers": 183947
+      "readers": 176984
     },
     {
-      "title": "始皇陛下，太子扶苏他又在演！",
-      "author": "思不诗",
+      "title": "开局附身甜妹，她说我死了一千年",
+      "author": "盛夏白鸽",
       "rank": 325,
-      "readers": 183476
+      "readers": 176900
     },
     {
-      "title": "极品小姑重回70，听劝就得奖励",
-      "author": "三日星",
+      "title": "顶级怜悯",
+      "author": "孟毓唐",
       "rank": 326,
-      "readers": 181937
+      "readers": 176622
     },
     {
       "title": "开局皇子！穿成华妃掌心宠",
       "author": "春日序海",
       "rank": 327,
-      "readers": 180807
-    },
-    {
-      "title": "NBA：开局融合佛祖汤普森",
-      "author": "老五爱吃地三鲜",
-      "rank": 328,
-      "readers": 179531
-    },
-    {
-      "title": "无限背包：开局公开辟邪剑谱",
-      "author": "大派星",
-      "rank": 329,
-      "readers": 178695
-    },
-    {
-      "title": "死亡选择：我开局完美驾驭厉鬼！",
-      "author": "东方迎",
-      "rank": 330,
-      "readers": 178484
-    },
-    {
-      "title": "恶役女配她只想活命",
-      "author": "暴躁123",
-      "rank": 331,
-      "readers": 177070
-    },
-    {
-      "title": "顶级怜悯",
-      "author": "孟毓唐",
-      "rank": 332,
-      "readers": 176859
-    },
-    {
-      "title": "求生游戏：请叫我诚信商人",
-      "author": "一只福富",
-      "rank": 333,
-      "readers": 176320
-    },
-    {
-      "title": "崩铁，我奇迹之光，不想被缠上",
-      "author": "偷懒吃鱼",
-      "rank": 334,
-      "readers": 175747
-    },
-    {
-      "title": "吃软饭！是人设",
-      "author": "心心负心心",
-      "rank": 335,
-      "readers": 175311
+      "readers": 176170
     },
     {
       "title": "必死反派的学院地下城生存指南",
       "author": "黑暗加鲁鲁兽",
+      "rank": 328,
+      "readers": 175540
+    },
+    {
+      "title": "每日情报，我暴富财务自由了",
+      "author": "爆火龙的夏天",
+      "rank": 329,
+      "readers": 175036
+    },
+    {
+      "title": "崩铁，我奇迹之光，不想被缠上",
+      "author": "偷懒吃鱼",
+      "rank": 330,
+      "readers": 174287
+    },
+    {
+      "title": "崛起1934：从破局东南开始",
+      "author": "佩兰公子",
+      "rank": 331,
+      "readers": 174274
+    },
+    {
+      "title": "宜修换嫁年羹尧，摆烂躺赢了",
+      "author": "桂魄西沉",
+      "rank": 332,
+      "readers": 174101
+    },
+    {
+      "title": "剑宗小魔童，三岁半超凶",
+      "author": "脑洞炸了锅",
+      "rank": 333,
+      "readers": 173280
+    },
+    {
+      "title": "游戏入侵：开局商城首充送仙法",
+      "author": "梦溪凤",
+      "rank": 334,
+      "readers": 172823
+    },
+    {
+      "title": "爱我恨我，玩家榜前十全是我",
+      "author": "霜观",
+      "rank": 335,
+      "readers": 172663
+    },
+    {
+      "title": "恶役女配她只想活命",
+      "author": "暴躁123",
       "rank": 336,
-      "readers": 175301
+      "readers": 172609
     },
     {
       "title": "网游：神级刺客，我即是暗影！",
       "author": "三元一只",
       "rank": 337,
-      "readers": 175026
+      "readers": 172590
     },
     {
-      "title": "溯雨信笺",
-      "author": "奶糖酥",
+      "title": "吃软饭！是人设",
+      "author": "心心负心心",
       "rank": 338,
-      "readers": 174756
-    },
-    {
-      "title": "你一老中医，怎么混进恋综了？",
-      "author": "爱幻想的金苹果",
-      "rank": 339,
-      "readers": 174408
-    },
-    {
-      "title": "西北军少帅，打造最强抗日阵容！",
-      "author": "张辣辣爱吃汉巴味德",
-      "rank": 340,
-      "readers": 173748
-    },
-    {
-      "title": "让你写温馨故事，你开局皮嫁骨？",
-      "author": "口爬鱼",
-      "rank": 341,
-      "readers": 173740
-    },
-    {
-      "title": "恐怖游戏：妹妹觉醒我的邪神序列",
-      "author": "一斤鱼子酱",
-      "rank": 342,
-      "readers": 173667
-    },
-    {
-      "title": "绝区零想要表白被拒的我总被接受",
-      "author": "乐青鱼",
-      "rank": 343,
-      "readers": 173434
-    },
-    {
-      "title": "崛起1934：从破局东南开始",
-      "author": "佩兰公子",
-      "rank": 344,
-      "readers": 173051
-    },
-    {
-      "title": "别急，我不追了",
-      "author": "欢裳",
-      "rank": 345,
-      "readers": 172745
-    },
-    {
-      "title": "能叠法强？那还不都给我亮起来！",
-      "author": "游戏不能不玩",
-      "rank": 346,
-      "readers": 172685
-    },
-    {
-      "title": "末世：全小区重生，我不当圣母了",
-      "author": "碗秃",
-      "rank": 347,
-      "readers": 172486
+      "readers": 172220
     },
     {
       "title": "捡到三岁小福星，落魄侯府旺疯了",
       "author": "妖月兔和秋刀鱼",
-      "rank": 348,
-      "readers": 172004
+      "rank": 339,
+      "readers": 171760
     },
     {
       "title": "重生妹妹抢亲？我换亲嫁糙汉暴富",
       "author": "麻辣牛肉粉",
-      "rank": 349,
-      "readers": 171699
+      "rank": 340,
+      "readers": 170928
     },
     {
-      "title": "新婚备孕！阴湿财阀老公是我替身",
-      "author": "君千流",
-      "rank": 350,
-      "readers": 170651
+      "title": "全民转职：我觉醒了个帝国太子",
+      "author": "林桐",
+      "rank": 341,
+      "readers": 169179
     },
     {
-      "title": "给网恋对象发辣照，京圈太子爷疯",
-      "author": "天上有晕",
-      "rank": 351,
-      "readers": 170414
-    },
-    {
-      "title": "国篮不要我，NBA却抢疯了",
-      "author": "热爱编织各色故事栖月",
-      "rank": 352,
-      "readers": 170025
-    },
-    {
-      "title": "综影视：什么乌鸦嘴？是天命福女",
-      "author": "荆芥蘸酱",
-      "rank": 353,
-      "readers": 169317
-    },
-    {
-      "title": "公寓求生：开局一只萝莉少女",
-      "author": "炫异幻城",
-      "rank": 354,
-      "readers": 169177
-    },
-    {
-      "title": "职业当嫂子后，我实现财富自由",
-      "author": "萧执月",
-      "rank": 355,
-      "readers": 168729
-    },
-    {
-      "title": "我重生了，前任们也是",
-      "author": "男村群同",
-      "rank": 356,
-      "readers": 168704
+      "title": "NBA：开局融合佛祖汤普森",
+      "author": "老五爱吃地三鲜",
+      "rank": 342,
+      "readers": 168627
     },
     {
       "title": "社恐乖女网恋禁欲教授！撩爆他！",
       "author": "挽云栖",
-      "rank": 357,
-      "readers": 168454
+      "rank": 343,
+      "readers": 168327
     },
     {
-      "title": "每日情报，我暴富财务自由了",
-      "author": "爆火龙的夏天",
-      "rank": 358,
-      "readers": 167676
+      "title": "溯雨信笺",
+      "author": "奶糖酥",
+      "rank": 344,
+      "readers": 168204
     },
     {
-      "title": "开局附身甜妹，她说我死了一千年",
-      "author": "盛夏白鸽",
-      "rank": 359,
-      "readers": 167147
-    },
-    {
-      "title": "废物炼丹师？我炼丹百分百成功！",
-      "author": "剑指九歌",
-      "rank": 360,
-      "readers": 166281
-    },
-    {
-      "title": "签了断亲书还敢来惹我，找死吗？",
-      "author": "念洋嫣",
-      "rank": 361,
-      "readers": 166114
-    },
-    {
-      "title": "危！她钓的顶级权贵都是疯批变态",
-      "author": "墨墨是墨爷",
-      "rank": 362,
-      "readers": 165919
-    },
-    {
-      "title": "让你文旅宣传，你拍盗笔长白之约",
-      "author": "你tm叫夏洛啊",
-      "rank": 363,
-      "readers": 165342
-    },
-    {
-      "title": "穿越农女断亲，有空间天天吃肉！",
-      "author": "潇潇柒",
-      "rank": 364,
-      "readers": 164953
-    },
-    {
-      "title": "超神：神器分身，德玛西亚！",
-      "author": "三玖Thebest",
-      "rank": 365,
-      "readers": 164551
-    },
-    {
-      "title": "宜修换嫁年羹尧，摆烂躺赢了",
-      "author": "桂魄西沉",
-      "rank": 366,
-      "readers": 162080
-    },
-    {
-      "title": "网游：我的药剂永久持续",
-      "author": "小陆苍",
-      "rank": 367,
-      "readers": 161978
-    },
-    {
-      "title": "不会踢球？却成了足球巨星！",
-      "author": "纯牛菜",
-      "rank": 368,
-      "readers": 161892
-    },
-    {
-      "title": "全民躲猫猫：疯批美人她满级天眼",
-      "author": "油炸雪梨",
-      "rank": 369,
-      "readers": 161276
-    },
-    {
-      "title": "表妹入宫即宠妃，帝王哄她登凤位",
-      "author": "兔子青菜",
-      "rank": 370,
-      "readers": 160897
-    },
-    {
-      "title": "我真得控制你了，女巫小姐！",
-      "author": "独角戏ultra",
-      "rank": 371,
-      "readers": 159243
-    },
-    {
-      "title": "网游：我的经验值能无限升级技能",
-      "author": "子昂的星",
-      "rank": 372,
-      "readers": 158898
-    },
-    {
-      "title": "龙骑士：银龙小姐，别炸我了啊！",
-      "author": "鱼伞吹泡泡",
-      "rank": 373,
-      "readers": 158716
-    },
-    {
-      "title": "那些被强取豪夺的娇软美人们",
-      "author": "我是小咪5151",
-      "rank": 374,
-      "readers": 158711
-    },
-    {
-      "title": "战锤里当太空之王，帝皇是我战帅",
-      "author": "骑驴赶集的猪",
-      "rank": 375,
-      "readers": 158126
-    },
-    {
-      "title": "民国：留学苏德，执教黄埔一期！",
-      "author": "北宫七瑶",
-      "rank": 376,
-      "readers": 157889
-    },
-    {
-      "title": "列车求生：等级无上限我选被动技",
-      "author": "乱飞的羽毛",
-      "rank": 377,
-      "readers": 157722
-    },
-    {
-      "title": "爱我恨我，玩家榜前十全是我",
-      "author": "霜观",
-      "rank": 378,
-      "readers": 157700
-    },
-    {
-      "title": "快穿：我成了寿终正寝部唯一员工",
-      "author": "额额额666",
-      "rank": 379,
-      "readers": 157597
+      "title": "阴暗痴情女配靠好孕夺走男主",
+      "author": "一口小甜鱼",
+      "rank": 345,
+      "readers": 167426
     },
     {
       "title": "任务奖励加个9，女NPC全倒贴",
       "author": "一碗面汤",
-      "rank": 380,
-      "readers": 157269
-    },
-    {
-      "title": "快穿拆CP：心机女配，勾引上位",
-      "author": "鸾歌",
-      "rank": 381,
-      "readers": 157092
-    },
-    {
-      "title": "宝可梦：熊徒弟？赢你无需第二拳",
-      "author": "牙仔",
-      "rank": 382,
-      "readers": 156912
-    },
-    {
-      "title": "弱鸡特效异能，你整个超赛变身？",
-      "author": "月下非仙",
-      "rank": 383,
-      "readers": 156803
-    },
-    {
-      "title": "全民领主：我的奖励可以无限领取",
-      "author": "小帅同学66",
-      "rank": 384,
-      "readers": 156667
-    },
-    {
-      "title": "青梅恨我一辈子，放手后变病娇了",
-      "author": "蓝岚兰",
-      "rank": 385,
-      "readers": 156634
-    },
-    {
-      "title": "开局成为九祖，我靠收徒逆天改命",
-      "author": "九霄人间",
-      "rank": 386,
-      "readers": 156317
-    },
-    {
-      "title": "听懂兽语，我把残疾夫君养成首辅",
-      "author": "黄豆生芽",
-      "rank": 387,
-      "readers": 155373
-    },
-    {
-      "title": "真千金被认回后竟是玄门大佬？",
-      "author": "雨落浅眠",
-      "rank": 388,
-      "readers": 154827
-    },
-    {
-      "title": "快穿：苏茶的年代生活",
-      "author": "瑾三儿",
-      "rank": 389,
-      "readers": 154427
-    },
-    {
-      "title": "小妖怪妹宝今天吞吃香火钱了吗",
-      "author": "把酒叙",
-      "rank": 390,
-      "readers": 153247
-    },
-    {
-      "title": "始皇王孙今日成为恶霸大王了吗？",
-      "author": "隋度",
-      "rank": 391,
-      "readers": 153134
-    },
-    {
-      "title": "崩铁：开局曝光终末帝开拓者",
-      "author": "笔冬儿",
-      "rank": 392,
-      "readers": 152654
-    },
-    {
-      "title": "重生把严厉daddy老公撩红瘟",
-      "author": "吉毛长娃娃",
-      "rank": 393,
-      "readers": 152606
-    },
-    {
-      "title": "穿成绝色美人，我靠福袋随遇而安",
-      "author": "影子乘风",
-      "rank": 394,
-      "readers": 152248
-    },
-    {
-      "title": "六零耀祖？不！我乃全家顶梁柱！",
-      "author": "爱吃菜菜的小胖子",
-      "rank": 395,
-      "readers": 152204
-    },
-    {
-      "title": "没有状元之资，可我是状元之子啊",
-      "author": "东海岸的风",
-      "rank": 396,
-      "readers": 152169
-    },
-    {
-      "title": "重回清冷权臣年少时，被亲哭！",
-      "author": "玫瑰不予你",
-      "rank": 397,
-      "readers": 152148
-    },
-    {
-      "title": "怪物图鉴：从哥布林血脉开始",
-      "author": "馄饨流年",
-      "rank": 398,
-      "readers": 151581
-    },
-    {
-      "title": "西幻：禁术随便放，姐姐随便撩",
-      "author": "棠花又开了",
-      "rank": 399,
-      "readers": 151112
-    },
-    {
-      "title": "全球木筏求生：我开局幽灵船打劫",
-      "author": "弥山月",
-      "rank": 400,
-      "readers": 150400
-    },
-    {
-      "title": "诸神游戏：你们管大圣叫吗喽？",
-      "author": "白云间呀",
-      "rank": 401,
-      "readers": 149517
-    },
-    {
-      "title": "古代农家夫妻的红火小日子",
-      "author": "羡慕的慕恩泽的泽",
-      "rank": 402,
-      "readers": 148818
-    },
-    {
-      "title": "小男娘穿书百合文，这下可惨了",
-      "author": "雪花花飘走啦",
-      "rank": 403,
-      "readers": 148316
-    },
-    {
-      "title": "我叫朱小八，朱重八的那个八",
-      "author": "喜欢王语嫣的小山雀",
-      "rank": 404,
-      "readers": 147162
-    },
-    {
-      "title": "暴君夭折两年的崽崽回来了",
-      "author": "身高三米八",
-      "rank": 405,
-      "readers": 146781
-    },
-    {
-      "title": "远嫁八年，回娘家难如登天！",
-      "author": "穷追不舍的雪恨",
-      "rank": 406,
-      "readers": 146250
-    },
-    {
-      "title": "我的高精力男友",
-      "author": "媛壹",
-      "rank": 407,
-      "readers": 145145
-    },
-    {
-      "title": "以为穿越修仙，结果是凡人流番剧",
-      "author": "睡得早也起不来",
-      "rank": 408,
-      "readers": 144725
+      "rank": 346,
+      "readers": 167420
     },
     {
       "title": "化龙后，被女帝捡回圣地了",
       "author": "思妻念妻不见妻",
-      "rank": 409,
-      "readers": 144483
+      "rank": 347,
+      "readers": 166930
     },
     {
-      "title": "穿成恶女配，绑定阴湿反派黑化前",
-      "author": "无糖话梅",
-      "rank": 410,
-      "readers": 144198
+      "title": "职业当嫂子后，我实现财富自由",
+      "author": "萧执月",
+      "rank": 348,
+      "readers": 166567
     },
     {
-      "title": "列车求生：我的金手指是瓶邪黑花",
-      "author": "遍迹天涯",
-      "rank": 411,
-      "readers": 143776
+      "title": "西北军少帅，打造最强抗日阵容！",
+      "author": "张辣辣爱吃汉巴味德",
+      "rank": 349,
+      "readers": 166433
     },
     {
-      "title": "夺她，为妻",
-      "author": "尧小尧",
-      "rank": 412,
-      "readers": 143566
+      "title": "危！她钓的顶级权贵都是疯批变态",
+      "author": "墨墨是墨爷",
+      "rank": 350,
+      "readers": 166117
     },
     {
-      "title": "快穿娇软炮灰又被男主觊觎了",
-      "author": "江上无春蝉",
-      "rank": 413,
-      "readers": 142834
+      "title": "一见钟情：顾影帝高攀了",
+      "author": "咸鱼本鱼呀",
+      "rank": 351,
+      "readers": 165381
     },
     {
-      "title": "地下城冒险：从成为玩家开始",
-      "author": "羽若飘零",
-      "rank": 414,
-      "readers": 142284
+      "title": "始皇陛下，太子扶苏他又在演！",
+      "author": "思不诗",
+      "rank": 352,
+      "readers": 164838
+    },
+    {
+      "title": "公寓求生：开局一只萝莉少女",
+      "author": "炫异幻城",
+      "rank": 353,
+      "readers": 164353
+    },
+    {
+      "title": "小男娘穿书百合文，这下可惨了",
+      "author": "雪花花飘走啦",
+      "rank": 354,
+      "readers": 164200
+    },
+    {
+      "title": "别急，我不追了",
+      "author": "欢裳",
+      "rank": 355,
+      "readers": 164155
+    },
+    {
+      "title": "恐怖游戏：妹妹觉醒我的邪神序列",
+      "author": "一斤鱼子酱",
+      "rank": 356,
+      "readers": 163913
+    },
+    {
+      "title": "网游：我的药剂永久持续",
+      "author": "小陆苍",
+      "rank": 357,
+      "readers": 163866
+    },
+    {
+      "title": "能叠法强？那还不都给我亮起来！",
+      "author": "游戏不能不玩",
+      "rank": 358,
+      "readers": 163701
+    },
+    {
+      "title": "网游洪荒：贫道上清一眉",
+      "author": "玄能改命",
+      "rank": 359,
+      "readers": 163399
     },
     {
       "title": "综漫，我那肆意的渣男乐子人生",
       "author": "喜欢羊肉粉的小陈",
-      "rank": 415,
-      "readers": 141421
+      "rank": 360,
+      "readers": 163311
     },
     {
-      "title": "重生年代：下乡前我掏空全城黑市",
-      "author": "路黑别回头",
-      "rank": 416,
-      "readers": 140769
+      "title": "综影视：什么乌鸦嘴？是天命福女",
+      "author": "荆芥蘸酱",
+      "rank": 361,
+      "readers": 162775
     },
     {
-      "title": "穿越春秋：公子夺我为姬",
-      "author": "咖啡朱古力",
-      "rank": 417,
-      "readers": 140452
+      "title": "六零耀祖？不！我乃全家顶梁柱！",
+      "author": "爱吃菜菜的小胖子",
+      "rank": 362,
+      "readers": 162538
     },
     {
-      "title": "天道之子黑化后非要和白月光He",
-      "author": "小鱼饼饼x",
-      "rank": 418,
-      "readers": 140220
+      "title": "签了断亲书还敢来惹我，找死吗？",
+      "author": "念洋嫣",
+      "rank": 363,
+      "readers": 162404
     },
     {
-      "title": "既然重生，那就摆烂吧",
-      "author": "纸壳狗",
-      "rank": 419,
-      "readers": 140147
+      "title": "早知道不这么玩了！",
+      "author": "洛然123",
+      "rank": 364,
+      "readers": 161814
+    },
+    {
+      "title": "穿越农女断亲，有空间天天吃肉！",
+      "author": "潇潇柒",
+      "rank": 365,
+      "readers": 160938
+    },
+    {
+      "title": "不会踢球？却成了足球巨星！",
+      "author": "纯牛菜",
+      "rank": 366,
+      "readers": 160287
+    },
+    {
+      "title": "表妹入宫即宠妃，帝王哄她登凤位",
+      "author": "兔子青菜",
+      "rank": 367,
+      "readers": 160011
+    },
+    {
+      "title": "我重生了，前任们也是",
+      "author": "男村群同",
+      "rank": 368,
+      "readers": 159438
     },
     {
       "title": "少女暴君的奴隶",
       "author": "矢禾",
-      "rank": 420,
-      "readers": 139981
+      "rank": 369,
+      "readers": 159032
+    },
+    {
+      "title": "全民躲猫猫：疯批美人她满级天眼",
+      "author": "油炸雪梨",
+      "rank": 370,
+      "readers": 158890
+    },
+    {
+      "title": "战锤里当太空之王，帝皇是我战帅",
+      "author": "骑驴赶集的猪",
+      "rank": 371,
+      "readers": 158812
+    },
+    {
+      "title": "我真得控制你了，女巫小姐！",
+      "author": "独角戏ultra",
+      "rank": 372,
+      "readers": 158405
+    },
+    {
+      "title": "宝可梦：熊徒弟？赢你无需第二拳",
+      "author": "牙仔",
+      "rank": 373,
+      "readers": 158357
+    },
+    {
+      "title": "西幻：禁术随便放，姐姐随便撩",
+      "author": "棠花又开了",
+      "rank": 374,
+      "readers": 157582
+    },
+    {
+      "title": "小妖怪妹宝今天吞吃香火钱了吗",
+      "author": "把酒叙",
+      "rank": 375,
+      "readers": 156447
+    },
+    {
+      "title": "始皇王孙今日成为恶霸大王了吗？",
+      "author": "隋度",
+      "rank": 376,
+      "readers": 156144
+    },
+    {
+      "title": "快穿：苏茶的年代生活",
+      "author": "瑾三儿",
+      "rank": 377,
+      "readers": 156102
+    },
+    {
+      "title": "听懂兽语，我把残疾夫君养成首辅",
+      "author": "黄豆生芽",
+      "rank": 378,
+      "readers": 155448
+    },
+    {
+      "title": "开局成为九祖，我靠收徒逆天改命",
+      "author": "九霄人间",
+      "rank": 379,
+      "readers": 155347
+    },
+    {
+      "title": "海岛热恋",
+      "author": "泡福",
+      "rank": 380,
+      "readers": 155280
+    },
+    {
+      "title": "末世：全小区重生，我不当圣母了",
+      "author": "碗秃",
+      "rank": 381,
+      "readers": 154708
+    },
+    {
+      "title": "崩铁：开局曝光终末帝开拓者",
+      "author": "笔冬儿",
+      "rank": 382,
+      "readers": 154184
+    },
+    {
+      "title": "那些被强取豪夺的娇软美人们",
+      "author": "我是小咪5151",
+      "rank": 383,
+      "readers": 153654
+    },
+    {
+      "title": "龙骑士：银龙小姐，别炸我了啊！",
+      "author": "鱼伞吹泡泡",
+      "rank": 384,
+      "readers": 153606
+    },
+    {
+      "title": "真千金被认回后竟是玄门大佬？",
+      "author": "雨落浅眠",
+      "rank": 385,
+      "readers": 153430
+    },
+    {
+      "title": "重生把严厉daddy老公撩红瘟",
+      "author": "吉毛长娃娃",
+      "rank": 386,
+      "readers": 153123
+    },
+    {
+      "title": "全球木筏求生：我开局幽灵船打劫",
+      "author": "弥山月",
+      "rank": 387,
+      "readers": 150883
+    },
+    {
+      "title": "快穿：我成了寿终正寝部唯一员工",
+      "author": "额额额666",
+      "rank": 388,
+      "readers": 150701
+    },
+    {
+      "title": "民国：留学苏德，执教黄埔一期！",
+      "author": "北宫七瑶",
+      "rank": 389,
+      "readers": 150462
+    },
+    {
+      "title": "远嫁八年，回娘家难如登天！",
+      "author": "穷追不舍的雪恨",
+      "rank": 390,
+      "readers": 150439
+    },
+    {
+      "title": "列车求生：等级无上限我选被动技",
+      "author": "乱飞的羽毛",
+      "rank": 391,
+      "readers": 150274
+    },
+    {
+      "title": "游戏入侵：我能无限装备",
+      "author": "是我雪落哒",
+      "rank": 392,
+      "readers": 149899
+    },
+    {
+      "title": "我的高精力男友",
+      "author": "媛壹",
+      "rank": 393,
+      "readers": 149020
+    },
+    {
+      "title": "古代农家夫妻的红火小日子",
+      "author": "羡慕的慕恩泽的泽",
+      "rank": 394,
+      "readers": 148182
+    },
+    {
+      "title": "西游：我百眼魔君，拜师太清圣人",
+      "author": "蟾宫折桂1",
+      "rank": 395,
+      "readers": 147976
     },
     {
       "title": "喂不熟",
       "author": "煎bing果子",
-      "rank": 421,
-      "readers": 139547
+      "rank": 396,
+      "readers": 147840
     },
     {
-      "title": "这个王爷有点癫",
-      "author": "男人的烟",
-      "rank": 422,
-      "readers": 139069
+      "title": "重生年代：下乡前我掏空全城黑市",
+      "author": "路黑别回头",
+      "rank": 397,
+      "readers": 145782
+    },
+    {
+      "title": "暴君夭折两年的崽崽回来了",
+      "author": "身高三米八",
+      "rank": 398,
+      "readers": 144901
+    },
+    {
+      "title": "列车求生：我的金手指是瓶邪黑花",
+      "author": "遍迹天涯",
+      "rank": 399,
+      "readers": 143964
+    },
+    {
+      "title": "重回清冷权臣年少时，被亲哭！",
+      "author": "玫瑰不予你",
+      "rank": 400,
+      "readers": 143860
+    },
+    {
+      "title": "怪物图鉴：从哥布林血脉开始",
+      "author": "馄饨流年",
+      "rank": 401,
+      "readers": 143670
     },
     {
       "title": "因为重女，今天也在为教资发愁",
       "author": "白落不睡觉",
-      "rank": 423,
-      "readers": 138957
+      "rank": 402,
+      "readers": 143109
     },
     {
-      "title": "狂龙出狱，医武天下第一",
-      "author": "苏生奈何",
-      "rank": 424,
-      "readers": 138210
-    },
-    {
-      "title": "游戏入侵：开局商城首充送仙法",
-      "author": "梦溪凤",
-      "rank": 425,
-      "readers": 137651
-    },
-    {
-      "title": "农女谋春",
-      "author": "故人心上",
-      "rank": 426,
-      "readers": 137498
-    },
-    {
-      "title": "惊悚游戏：大佬带飞，鬼怪投喂",
-      "author": "乐寻之",
-      "rank": 427,
-      "readers": 137487
-    },
-    {
-      "title": "大明沐王爷的逍遥人生",
-      "author": "平放",
-      "rank": 428,
-      "readers": 136936
+      "title": "以为穿越修仙，结果是凡人流番剧",
+      "author": "睡得早也起不来",
+      "rank": 403,
+      "readers": 142295
     },
     {
       "title": "在梁祝世界攻略马文才",
       "author": "褒褒曼曼",
-      "rank": 429,
-      "readers": 136329
+      "rank": 404,
+      "readers": 141976
     },
     {
-      "title": "手环一响，三岁女儿又去大唐了",
-      "author": "金陵城的风",
-      "rank": 430,
-      "readers": 135453
-    },
-    {
-      "title": "恶毒女友提分手，太子爷他疯批了",
-      "author": "厘椰",
-      "rank": 431,
-      "readers": 135441
-    },
-    {
-      "title": "冷落温柔姐姐，她怎么变病娇了",
-      "author": "阳光小翘嘴",
-      "rank": 432,
-      "readers": 134711
-    },
-    {
-      "title": "魂穿七零，疯批美人不好惹",
-      "author": "风中的乌桕树",
-      "rank": 433,
-      "readers": 134568
-    },
-    {
-      "title": "盗笔：我靠换装系统伪装张家祖宗",
-      "author": "盐鱼律己",
-      "rank": 434,
-      "readers": 134005
-    },
-    {
-      "title": "末世求生：本命奇物，磁悬浮列车",
-      "author": "笑笑笑笑",
-      "rank": 435,
-      "readers": 133347
-    },
-    {
-      "title": "傻女嫁傻夫，全村都看走眼了",
-      "author": "飞鸭子",
-      "rank": 436,
-      "readers": 132404
-    },
-    {
-      "title": "笨蛋美人替嫁后被疯批王爷宠上天",
-      "author": "莫栖君",
-      "rank": 437,
-      "readers": 131942
-    },
-    {
-      "title": "异兽入侵，全都觉得我是它的崽",
-      "author": "矢车菊",
-      "rank": 438,
-      "readers": 131460
-    },
-    {
-      "title": "何不同舟渡",
-      "author": "羡鱼珂",
-      "rank": 439,
-      "readers": 131154
-    },
-    {
-      "title": "多子多福，从捡漏筑基圣女开始！",
-      "author": "老仙童",
-      "rank": 440,
-      "readers": 130537
-    },
-    {
-      "title": "侯府庶女黑莲花，满京权贵争着宠",
-      "author": "廿四花朝",
-      "rank": 441,
-      "readers": 130164
-    },
-    {
-      "title": "玄门神算卦太灵，火爆全京城！",
-      "author": "灿蓝",
-      "rank": 442,
-      "readers": 130018
-    },
-    {
-      "title": "攀高枝",
-      "author": "白鹭成双",
-      "rank": 443,
-      "readers": 129592
+      "title": "诸神游戏：你们管大圣叫吗喽？",
+      "author": "白云间呀",
+      "rank": 405,
+      "readers": 141827
     },
     {
       "title": "末世被抢异能后，魅惑皆为我臣服",
       "author": "小小桃花",
-      "rank": 444,
-      "readers": 129017
+      "rank": 406,
+      "readers": 140908
     },
     {
-      "title": "重生团宠：影帝夫人又穷又凶",
-      "author": "睡醒不呆",
-      "rank": 445,
-      "readers": 128727
+      "title": "年代：一秒钟一美元，美利坚神豪",
+      "author": "抗战民兵",
+      "rank": 407,
+      "readers": 140393
+    },
+    {
+      "title": "穿成恶女配，绑定阴湿反派黑化前",
+      "author": "无糖话梅",
+      "rank": 408,
+      "readers": 140202
+    },
+    {
+      "title": "盗笔：我靠换装系统伪装张家祖宗",
+      "author": "盐鱼律己",
+      "rank": 409,
+      "readers": 140072
+    },
+    {
+      "title": "我叫朱小八，朱重八的那个八",
+      "author": "喜欢王语嫣的小山雀",
+      "rank": 410,
+      "readers": 138935
+    },
+    {
+      "title": "夺她，为妻",
+      "author": "尧小尧",
+      "rank": 411,
+      "readers": 138473
+    },
+    {
+      "title": "穿越春秋：公子夺我为姬",
+      "author": "咖啡朱古力",
+      "rank": 412,
+      "readers": 137998
+    },
+    {
+      "title": "穿成绝色美人，我靠福袋随遇而安",
+      "author": "影子乘风",
+      "rank": 413,
+      "readers": 137774
     },
     {
       "title": "全民求生，怎么才开局我就无敌了",
       "author": "叫我恙哥",
-      "rank": 446,
-      "readers": 128648
+      "rank": 414,
+      "readers": 136785
     },
     {
-      "title": "拜金小绿茶乖又软，大佬们偏心宠",
-      "author": "楮知白",
-      "rank": 447,
-      "readers": 127984
+      "title": "三国：刘备麻了，我军师能改词条",
+      "author": "墨损文香",
+      "rank": 415,
+      "readers": 136239
     },
     {
-      "title": "恶毒炮灰太漂亮是会被强制的",
-      "author": "鱼无梨",
-      "rank": 448,
-      "readers": 127358
+      "title": "手环一响，三岁女儿又去大唐了",
+      "author": "金陵城的风",
+      "rank": 416,
+      "readers": 134130
     },
     {
-      "title": "战神归来！女儿一声爸，全国跪了",
-      "author": "鱼沉晚舟",
-      "rank": 449,
-      "readers": 125372
+      "title": "既然重生，那就摆烂吧",
+      "author": "纸壳狗",
+      "rank": 417,
+      "readers": 133523
+    },
+    {
+      "title": "惊悚游戏：大佬带飞，鬼怪投喂",
+      "author": "乐寻之",
+      "rank": 418,
+      "readers": 133344
+    },
+    {
+      "title": "天道之子黑化后非要和白月光He",
+      "author": "小鱼饼饼x",
+      "rank": 419,
+      "readers": 132924
+    },
+    {
+      "title": "农女谋春",
+      "author": "故人心上",
+      "rank": 420,
+      "readers": 132557
+    },
+    {
+      "title": "大明沐王爷的逍遥人生",
+      "author": "平放",
+      "rank": 421,
+      "readers": 132485
+    },
+    {
+      "title": "魂穿七零，疯批美人不好惹",
+      "author": "风中的乌桕树",
+      "rank": 422,
+      "readers": 132027
+    },
+    {
+      "title": "狂龙出狱，医武天下第一",
+      "author": "苏生奈何",
+      "rank": 423,
+      "readers": 131653
+    },
+    {
+      "title": "笨蛋美人替嫁后被疯批王爷宠上天",
+      "author": "莫栖君",
+      "rank": 424,
+      "readers": 131443
+    },
+    {
+      "title": "玄门神算卦太灵，火爆全京城！",
+      "author": "灿蓝",
+      "rank": 425,
+      "readers": 131307
+    },
+    {
+      "title": "这个王爷有点癫",
+      "author": "男人的烟",
+      "rank": 426,
+      "readers": 131131
+    },
+    {
+      "title": "攀高枝",
+      "author": "白鹭成双",
+      "rank": 427,
+      "readers": 130624
+    },
+    {
+      "title": "何不同舟渡",
+      "author": "羡鱼珂",
+      "rank": 428,
+      "readers": 130295
+    },
+    {
+      "title": "傻女嫁傻夫，全村都看走眼了",
+      "author": "飞鸭子",
+      "rank": 429,
+      "readers": 130026
     },
     {
       "title": "最野救世小队，在线肘击世界",
       "author": "若不辞",
-      "rank": 450,
-      "readers": 124288
+      "rank": 430,
+      "readers": 129878
     },
     {
-      "title": "道士下山，我天上地下皆有人脉！",
-      "author": "浪人猫",
-      "rank": 451,
-      "readers": 123025
+      "title": "恶毒炮灰太漂亮是会被强制的",
+      "author": "鱼无梨",
+      "rank": 431,
+      "readers": 129473
     },
     {
-      "title": "重生觉醒，这次我不做恋爱脑",
-      "author": "杏词",
-      "rank": 452,
-      "readers": 123001
+      "title": "重生团宠：影帝夫人又穷又凶",
+      "author": "睡醒不呆",
+      "rank": 432,
+      "readers": 129300
     },
     {
-      "title": "贵女她只想躺平",
-      "author": "祈愿沙",
-      "rank": 453,
-      "readers": 122791
-    },
-    {
-      "title": "说好假扮情侣，大佬怎么当真了？",
-      "author": "爱吃培根的姜木风",
-      "rank": 454,
-      "readers": 121434
-    },
-    {
-      "title": "每日一百精兵，从被李家退婚开始",
-      "author": "烟雨楼台下",
-      "rank": 455,
-      "readers": 121299
-    },
-    {
-      "title": "骄纵假千金入宫，冷戾帝王宠疯了",
-      "author": "咸鱼头子",
-      "rank": 456,
-      "readers": 121154
-    },
-    {
-      "title": "老婆不让碰？我离婚怒娶她死对头",
-      "author": "开心快乐的繁星",
-      "rank": 457,
-      "readers": 120650
-    },
-    {
-      "title": "我在末世里开度假宾馆",
-      "author": "养只小蓝猫",
-      "rank": 458,
-      "readers": 120561
-    },
-    {
-      "title": "盛夏初眠",
-      "author": "权寻",
-      "rank": 459,
-      "readers": 120463
-    },
-    {
-      "title": "末日入侵：从无限列车开始求生",
-      "author": "小橘兔",
-      "rank": 460,
-      "readers": 120369
+      "title": "末世求生：本命奇物，磁悬浮列车",
+      "author": "笑笑笑笑",
+      "rank": 433,
+      "readers": 129093
     },
     {
       "title": "入赘三年，神医身份瞒不住了",
       "author": "我才不会深情",
-      "rank": 461,
-      "readers": 120209
+      "rank": 434,
+      "readers": 128574
     },
     {
-      "title": "亮剑：开局三选一，我选十级钳工",
-      "author": "我不吃牛蛙",
-      "rank": 462,
-      "readers": 119375
+      "title": "恶毒女友提分手，太子爷他疯批了",
+      "author": "厘椰",
+      "rank": 435,
+      "readers": 128359
     },
     {
-      "title": "在二凤身边当伴读的日子",
-      "author": "精酿假酒的庄园",
-      "rank": 463,
-      "readers": 119313
+      "title": "冷落温柔姐姐，她怎么变病娇了",
+      "author": "阳光小翘嘴",
+      "rank": 436,
+      "readers": 127504
     },
     {
-      "title": "抗战：手握原始股，建最强根据地",
-      "author": "刘予之",
-      "rank": 464,
-      "readers": 118817
+      "title": "快穿：笨蛋美人，但恶毒初恋",
+      "author": "璎珞桃桃",
+      "rank": 437,
+      "readers": 127378
     },
     {
-      "title": "快穿：漂亮炮灰是会被坏蛋们狠狠",
-      "author": "念念星N",
-      "rank": 465,
-      "readers": 118118
+      "title": "每秒全属性加一，这求生不烧心",
+      "author": "新婚快乐",
+      "rank": 438,
+      "readers": 127191
+    },
+    {
+      "title": "拜金小绿茶乖又软，大佬们偏心宠",
+      "author": "楮知白",
+      "rank": 439,
+      "readers": 126924
+    },
+    {
+      "title": "侯府庶女黑莲花，满京权贵争着宠",
+      "author": "廿四花朝",
+      "rank": 440,
+      "readers": 125994
+    },
+    {
+      "title": "序列车队：开局十选四，财神序列",
+      "author": "板板糕",
+      "rank": 441,
+      "readers": 125922
+    },
+    {
+      "title": "穿越乱世：开局一百壮汉逐鹿天下",
+      "author": "勤奋小萌新",
+      "rank": 442,
+      "readers": 125145
     },
     {
       "title": "诡异降临，我提前获得选择系统",
       "author": "三金暴走",
+      "rank": 443,
+      "readers": 125091
+    },
+    {
+      "title": "病弱大小姐和她的丧尸小狗",
+      "author": "浅墨麻黄",
+      "rank": 444,
+      "readers": 123949
+    },
+    {
+      "title": "盛夏初眠",
+      "author": "权寻",
+      "rank": 445,
+      "readers": 123886
+    },
+    {
+      "title": "重生觉醒，这次我不做恋爱脑",
+      "author": "杏词",
+      "rank": 446,
+      "readers": 122356
+    },
+    {
+      "title": "说好假扮情侣，大佬怎么当真了？",
+      "author": "爱吃培根的姜木风",
+      "rank": 447,
+      "readers": 122212
+    },
+    {
+      "title": "我打造神话大秦，被后世直播曝光",
+      "author": "神朝公子",
+      "rank": 448,
+      "readers": 122011
+    },
+    {
+      "title": "贵女她只想躺平",
+      "author": "祈愿沙",
+      "rank": 449,
+      "readers": 121483
+    },
+    {
+      "title": "惊悚求生，别人打怪我逃命",
+      "author": "暮雨霭霭",
+      "rank": 450,
+      "readers": 121303
+    },
+    {
+      "title": "每日一百精兵，从被李家退婚开始",
+      "author": "烟雨楼台下",
+      "rank": 451,
+      "readers": 120980
+    },
+    {
+      "title": "文娱：从媚粉男主播到天才爱嘟噜",
+      "author": "新书勇闯番番",
+      "rank": 452,
+      "readers": 120912
+    },
+    {
+      "title": "骄纵假千金入宫，冷戾帝王宠疯了",
+      "author": "咸鱼头子",
+      "rank": 453,
+      "readers": 120865
+    },
+    {
+      "title": "我是徐福？开局为始皇炼制不老药",
+      "author": "沐人间",
+      "rank": 454,
+      "readers": 120711
+    },
+    {
+      "title": "末日入侵：从无限列车开始求生",
+      "author": "小橘兔",
+      "rank": 455,
+      "readers": 120320
+    },
+    {
+      "title": "战神归来！女儿一声爸，全国跪了",
+      "author": "鱼沉晚舟",
+      "rank": 456,
+      "readers": 120208
+    },
+    {
+      "title": "抗战：手握原始股，建最强根据地",
+      "author": "刘予之",
+      "rank": 457,
+      "readers": 120098
+    },
+    {
+      "title": "亮剑：李云龙运气爆棚，惊呆旅长",
+      "author": "山人的梦",
+      "rank": 458,
+      "readers": 119632
+    },
+    {
+      "title": "老婆不让碰？我离婚怒娶她死对头",
+      "author": "开心快乐的繁星",
+      "rank": 459,
+      "readers": 119618
+    },
+    {
+      "title": "我在末世里开度假宾馆",
+      "author": "养只小蓝猫",
+      "rank": 460,
+      "readers": 119467
+    },
+    {
+      "title": "快穿娇软炮灰又被男主觊觎了",
+      "author": "江上无春蝉",
+      "rank": 461,
+      "readers": 119389
+    },
+    {
+      "title": "诡异神豪，开局十万鬼钞娶鬼新娘",
+      "author": "棠花又开了",
+      "rank": 462,
+      "readers": 118900
+    },
+    {
+      "title": "道士下山，我天上地下皆有人脉！",
+      "author": "浪人猫",
+      "rank": 463,
+      "readers": 117433
+    },
+    {
+      "title": "战神奶爸",
+      "author": "方寸山",
+      "rank": 464,
+      "readers": 117112
+    },
+    {
+      "title": "洪荒：底层小巫？证大宇宙之主",
+      "author": "千古万界",
+      "rank": 465,
+      "readers": 116529
+    },
+    {
+      "title": "在二凤身边当伴读的日子",
+      "author": "精酿假酒的庄园",
       "rank": 466,
-      "readers": 117680
+      "readers": 116496
     },
     {
       "title": "快穿之炮灰不当了",
       "author": "千金猫猫",
       "rank": 467,
-      "readers": 117204
+      "readers": 116404
     },
     {
-      "title": "欧皇鼠鼠捡到的破产哥是魔王护",
-      "author": "吃饱了没事做吖",
+      "title": "穿越六十年代成为老登的悠闲生活",
+      "author": "下酒小菜",
       "rank": 468,
-      "readers": 116114
+      "readers": 116310
     },
     {
-      "title": "穿越乱世：开局一百壮汉逐鹿天下",
-      "author": "勤奋小萌新",
+      "title": "知青返城，那男人带俩娃追来了",
+      "author": "小圆和我",
       "rank": 469,
-      "readers": 115837
+      "readers": 115619
     },
     {
-      "title": "我打造神话大秦，被后世直播曝光",
-      "author": "神朝公子",
+      "title": "快穿：漂亮炮灰是会被坏蛋们狠狠",
+      "author": "念念星N",
       "rank": 470,
-      "readers": 115127
+      "readers": 115523
     },
     {
-      "title": "末世大佬难攀？可他夜夜喊我宝宝",
-      "author": "妩眠夏",
+      "title": "殉国一万次：满朝文武求我别死！",
+      "author": "莫问青莲",
       "rank": 471,
-      "readers": 114843
-    },
-    {
-      "title": "沈世子，您真是做男做女都精彩啊",
-      "author": "今天也没吃饱",
-      "rank": 472,
-      "readers": 113546
-    },
-    {
-      "title": "开局就被鉴挂？你豪哥参数比挂高",
-      "author": "半日梦梦半生",
-      "rank": 473,
-      "readers": 113051
-    },
-    {
-      "title": "每秒全属性加一，这求生不烧心",
-      "author": "新婚快乐",
-      "rank": 474,
-      "readers": 112331
-    },
-    {
-      "title": "逃亡列车：掠夺封印师",
-      "author": "极光会Z先生",
-      "rank": 475,
-      "readers": 111869
-    },
-    {
-      "title": "C级向导？全星际哨兵都不够她治",
-      "author": "可爱滴妹妹",
-      "rank": 476,
-      "readers": 111695
-    },
-    {
-      "title": "战神奶爸",
-      "author": "方寸山",
-      "rank": 477,
-      "readers": 111497
-    },
-    {
-      "title": "纨绔小侯爷？他可是镇国武侯！",
-      "author": "六界三道",
-      "rank": 478,
-      "readers": 111020
-    },
-    {
-      "title": "年代：一秒钟一美元，美利坚神豪",
-      "author": "抗战民兵",
-      "rank": 479,
-      "readers": 110352
-    },
-    {
-      "title": "亮剑：李云龙运气爆棚，惊呆旅长",
-      "author": "山人的梦",
-      "rank": 480,
-      "readers": 110216
-    },
-    {
-      "title": "穿成黑暗男频文的男主契约兽",
-      "author": "暮云边",
-      "rank": 481,
-      "readers": 109655
-    },
-    {
-      "title": "你们选假儿子，断亲后悔干什么",
-      "author": "写封情书给自己",
-      "rank": 482,
-      "readers": 109328
+      "readers": 115268
     },
     {
       "title": "西幻：从奴隶出身到见证诸神黄昏",
       "author": "雍名",
-      "rank": 483,
-      "readers": 108889
+      "rank": 472,
+      "readers": 113713
     },
     {
-      "title": "无限剧本杀：DM掌心病美人",
-      "author": "凛冬知更鸟",
-      "rank": 484,
-      "readers": 108653
+      "title": "C级向导？全星际哨兵都不够她治",
+      "author": "可爱滴妹妹",
+      "rank": 473,
+      "readers": 111977
     },
     {
       "title": "胖妻当家，靠美食扶起一家软骨头",
       "author": "有点点困了",
-      "rank": 485,
-      "readers": 108571
+      "rank": 474,
+      "readers": 111648
     },
     {
-      "title": "开局满级抗伤巅峰大罗，C罗慌了",
-      "author": "我来试",
-      "rank": 486,
-      "readers": 108475
-    },
-    {
-      "title": "市井人家",
-      "author": "七月还没来",
-      "rank": 487,
-      "readers": 108438
-    },
-    {
-      "title": "别惹那个苗疆少年，他病娇又变态",
-      "author": "我碎了你随意",
-      "rank": 488,
-      "readers": 107963
-    },
-    {
-      "title": "序列车队：开局十选四，财神序列",
-      "author": "板板糕",
-      "rank": 489,
-      "readers": 107057
-    },
-    {
-      "title": "三国：刘备麻了，我军师能改词条",
-      "author": "墨损文香",
-      "rank": 490,
-      "readers": 106541
-    },
-    {
-      "title": "被修仙界天道踹到国运求生后",
-      "author": "多多妹来了",
-      "rank": 491,
-      "readers": 105978
-    },
-    {
-      "title": "永夜：从一缕野火肝成旧日支配者",
-      "author": "狗头大碑",
-      "rank": 492,
-      "readers": 105880
-    },
-    {
-      "title": "末日首长：开局接管一座县城",
-      "author": "行雾海",
-      "rank": 493,
-      "readers": 105578
-    },
-    {
-      "title": "洪荒：三清法则证道，鸿钧他慌了",
-      "author": "直行的小螃蟹",
-      "rank": 494,
-      "readers": 105526
+      "title": "欧皇鼠鼠捡到的破产哥是魔王护",
+      "author": "吃饱了没事做吖",
+      "rank": 475,
+      "readers": 111639
     },
     {
       "title": "穿书公路：开局截胡男主正宫美人",
       "author": "请叫我主人",
-      "rank": 495,
-      "readers": 105477
+      "rank": 476,
+      "readers": 111526
     },
     {
-      "title": "兵王妹妹回国后，特警队长沦陷了",
-      "author": "潋滟琉璃",
-      "rank": 496,
-      "readers": 105466
+      "title": "开局满级抗伤巅峰大罗，C罗慌了",
+      "author": "我来试",
+      "rank": 477,
+      "readers": 111201
     },
     {
-      "title": "洪荒：底层小巫？证大宇宙之主",
-      "author": "千古万界",
-      "rank": 497,
-      "readers": 105165
-    },
-    {
-      "title": "盗墓，穿越后我居然成为张家人！",
-      "author": "星辰与太阳",
-      "rank": 498,
-      "readers": 104993
-    },
-    {
-      "title": "烈士遗孀改嫁，驭夫教子享荣华！",
-      "author": "丁安岚",
-      "rank": 499,
-      "readers": 104864
-    },
-    {
-      "title": "侯府罪妇开天眼，满京权贵藏不住",
-      "author": "楹有闲",
-      "rank": 500,
-      "readers": 103213
-    },
-    {
-      "title": "长矛老师",
-      "author": "山外",
-      "rank": 501,
-      "readers": 103143
-    },
-    {
-      "title": "神颜路人甲觉醒后靠蹭热度爆红啦",
-      "author": "凤枝上有个凰",
-      "rank": 502,
-      "readers": 102755
+      "title": "沈世子，您真是做男做女都精彩啊",
+      "author": "今天也没吃饱",
+      "rank": 478,
+      "readers": 110523
     },
     {
       "title": "穿书后，神算大小姐她主天命",
       "author": "灿蓝",
-      "rank": 503,
-      "readers": 102672
+      "rank": 479,
+      "readers": 109898
     },
     {
-      "title": "文娱：从媚粉男主播到天才爱嘟噜",
-      "author": "新书勇闯番番",
-      "rank": 504,
-      "readers": 102486
-    },
-    {
-      "title": "师妹，你还在发育吗？",
-      "author": "一盏鹤顶红",
-      "rank": 505,
-      "readers": 102482
-    },
-    {
-      "title": "塑料兄妹上啃老下啃小",
-      "author": "塑料闺闺",
-      "rank": 506,
-      "readers": 102331
-    },
-    {
-      "title": "九岁匪女，我为父仇踏东北",
-      "author": "巴黎花街的冷",
-      "rank": 507,
-      "readers": 101920
-    },
-    {
-      "title": "就算是假千金也要勇敢摆烂",
-      "author": "纪扶染",
-      "rank": 508,
-      "readers": 101592
-    },
-    {
-      "title": "高精力债主对我生理性上瘾",
-      "author": "紫小七",
-      "rank": 509,
-      "readers": 100508
-    },
-    {
-      "title": "玄学世界，但唯物主义【刑侦】",
-      "author": "音斩",
-      "rank": 510,
-      "readers": 99991
-    },
-    {
-      "title": "笨蛋美人是刺客？搬空全京去流放",
-      "author": "财神进宝",
-      "rank": 511,
-      "readers": 99059
-    },
-    {
-      "title": "伪装财阀千金，豪门家主抢着打钱",
-      "author": "干锅肥肠c",
-      "rank": 512,
-      "readers": 98857
-    },
-    {
-      "title": "变身电竞少女，开局拿下峡谷第一",
-      "author": "麻薯很好吃",
-      "rank": 513,
-      "readers": 98736
-    },
-    {
-      "title": "你好诡异Boss，我是来打工的",
-      "author": "七一子",
-      "rank": 514,
-      "readers": 98426
-    },
-    {
-      "title": "七零签到：从糖果柜台到外交官",
-      "author": "柠厦宁",
-      "rank": 515,
-      "readers": 97702
-    },
-    {
-      "title": "刚满十八岁，全NBA为我摆烂？",
-      "author": "爱吃茶瓜子",
-      "rank": 516,
-      "readers": 97486
-    },
-    {
-      "title": "38离异，18至58霸总都爱我",
-      "author": "自由行星",
-      "rank": 517,
-      "readers": 97349
-    },
-    {
-      "title": "狂枭：地府无渡",
-      "author": "天九白鸦",
-      "rank": 518,
-      "readers": 97001
+      "title": "市井人家",
+      "author": "七月还没来",
+      "rank": 480,
+      "readers": 109128
     },
     {
       "title": "穿书女频，冰山女总裁被我虐惨了",
       "author": "别说读书太苦",
-      "rank": 519,
-      "readers": 96880
+      "rank": 481,
+      "readers": 108710
     },
     {
-      "title": "穿越异世：我带瓶邪黑花木筏求生",
-      "author": "昭月松",
+      "title": "亮剑：开局三选一，我选十级钳工",
+      "author": "我不吃牛蛙",
+      "rank": 482,
+      "readers": 107202
+    },
+    {
+      "title": "末日首长：开局接管一座县城",
+      "author": "行雾海",
+      "rank": 483,
+      "readers": 106540
+    },
+    {
+      "title": "当奸臣太难了，还是爬龙床吧",
+      "author": "之知",
+      "rank": 484,
+      "readers": 106281
+    },
+    {
+      "title": "别惹那个苗疆少年，他病娇又变态",
+      "author": "我碎了你随意",
+      "rank": 485,
+      "readers": 106139
+    },
+    {
+      "title": "开局就被鉴挂？你豪哥参数比挂高",
+      "author": "半日梦梦半生",
+      "rank": 486,
+      "readers": 105846
+    },
+    {
+      "title": "变身电竞少女，开局拿下峡谷第一",
+      "author": "麻薯很好吃",
+      "rank": 487,
+      "readers": 104954
+    },
+    {
+      "title": "七零签到：从糖果柜台到外交官",
+      "author": "柠厦宁",
+      "rank": 488,
+      "readers": 104907
+    },
+    {
+      "title": "长矛老师",
+      "author": "山外",
+      "rank": 489,
+      "readers": 104452
+    },
+    {
+      "title": "我一盗墓贼，你让我参加全球死考",
+      "author": "大梦不觉醒",
+      "rank": 490,
+      "readers": 104398
+    },
+    {
+      "title": "烈士遗孀改嫁，驭夫教子享荣华！",
+      "author": "丁安岚",
+      "rank": 491,
+      "readers": 103761
+    },
+    {
+      "title": "九岁匪女，我为父仇踏东北",
+      "author": "巴黎花街的冷",
+      "rank": 492,
+      "readers": 103733
+    },
+    {
+      "title": "纨绔小侯爷？他可是镇国武侯！",
+      "author": "六界三道",
+      "rank": 493,
+      "readers": 103066
+    },
+    {
+      "title": "塑料兄妹上啃老下啃小",
+      "author": "塑料闺闺",
+      "rank": 494,
+      "readers": 103032
+    },
+    {
+      "title": "盗墓，穿越后我居然成为张家人！",
+      "author": "星辰与太阳",
+      "rank": 495,
+      "readers": 102590
+    },
+    {
+      "title": "刚穿民国，旅长婚骗拐我上井江山",
+      "author": "殊途不钰",
+      "rank": 496,
+      "readers": 101471
+    },
+    {
+      "title": "无限剧本杀：DM掌心病美人",
+      "author": "凛冬知更鸟",
+      "rank": 497,
+      "readers": 101438
+    },
+    {
+      "title": "被修仙界天道踹到国运求生后",
+      "author": "多多妹来了",
+      "rank": 498,
+      "readers": 100929
+    },
+    {
+      "title": "无妄迷航",
+      "author": "杏兔奶",
+      "rank": 499,
+      "readers": 100837
+    },
+    {
+      "title": "兵王妹妹回国后，特警队长沦陷了",
+      "author": "潋滟琉璃",
+      "rank": 500,
+      "readers": 100748
+    },
+    {
+      "title": "神颜路人甲觉醒后靠蹭热度爆红啦",
+      "author": "凤枝上有个凰",
+      "rank": 501,
+      "readers": 100307
+    },
+    {
+      "title": "就算是假千金也要勇敢摆烂",
+      "author": "纪扶染",
+      "rank": 502,
+      "readers": 100051
+    },
+    {
+      "title": "师妹，你还在发育吗？",
+      "author": "一盏鹤顶红",
+      "rank": 503,
+      "readers": 100005
+    },
+    {
+      "title": "逃荒被弃，孤女携系统捡漏囤满仓",
+      "author": "柳姐之作",
+      "rank": 504,
+      "readers": 99821
+    },
+    {
+      "title": "三角洲：五选四，脚踢林树XDD",
+      "author": "打困鱼",
+      "rank": 505,
+      "readers": 98984
+    },
+    {
+      "title": "洪荒：三清法则证道，鸿钧他慌了",
+      "author": "直行的小螃蟹",
+      "rank": 506,
+      "readers": 98834
+    },
+    {
+      "title": "网恋跑路被逮，重欲反派亲上瘾了",
+      "author": "咸甜都吃",
+      "rank": 507,
+      "readers": 98801
+    },
+    {
+      "title": "笨蛋美人是刺客？搬空全京去流放",
+      "author": "财神进宝",
+      "rank": 508,
+      "readers": 98591
+    },
+    {
+      "title": "玄学世界，但唯物主义【刑侦】",
+      "author": "音斩",
+      "rank": 509,
+      "readers": 98333
+    },
+    {
+      "title": "合成诡异后，我成了序列之主",
+      "author": "虚无幻想",
+      "rank": 510,
+      "readers": 97078
+    },
+    {
+      "title": "你好诡异Boss，我是来打工的",
+      "author": "七一子",
+      "rank": 511,
+      "readers": 96576
+    },
+    {
+      "title": "38离异，18至58霸总都爱我",
+      "author": "自由行星",
+      "rank": 512,
+      "readers": 96289
+    },
+    {
+      "title": "出门捡垃圾，我被美女总裁强推了",
+      "author": "花纸桃",
+      "rank": 513,
+      "readers": 95720
+    },
+    {
+      "title": "小可怜被偷人生，顶级豪门来团宠",
+      "author": "青鹫",
+      "rank": 514,
+      "readers": 95584
+    },
+    {
+      "title": "出狱即战神我带十三死囚横扫边境",
+      "author": "久思长念",
+      "rank": 515,
+      "readers": 94887
+    },
+    {
+      "title": "开局冷宫装哑，暴君听心声杀疯了",
+      "author": "逸澜幻梦",
+      "rank": 516,
+      "readers": 94835
+    },
+    {
+      "title": "家父李建成，开局玄武门",
+      "author": "这个八戒有点傻",
+      "rank": 517,
+      "readers": 94484
+    },
+    {
+      "title": "大明洪武：开局复活永乐帝",
+      "author": "醒爷",
+      "rank": 518,
+      "readers": 94430
+    },
+    {
+      "title": "永夜：从一缕野火肝成旧日支配者",
+      "author": "狗头大碑",
+      "rank": 519,
+      "readers": 94370
+    },
+    {
+      "title": "HP给黑魔王当前妻的日子",
+      "author": "盛婳婳",
       "rank": 520,
-      "readers": 96812
+      "readers": 94206
     },
     {
       "title": "假千金手撕剧本，沙雕摆烂躺麻了",
       "author": "梨窈窈",
       "rank": 521,
-      "readers": 96718
-    },
-    {
-      "title": "HP给黑魔王当前妻的日子",
-      "author": "盛婳婳",
-      "rank": 522,
-      "readers": 96537
-    },
-    {
-      "title": "刚穿民国，旅长婚骗拐我上井江山",
-      "author": "殊途不钰",
-      "rank": 523,
-      "readers": 96490
-    },
-    {
-      "title": "朕惯坏了贵妃，不能不管她",
-      "author": "蹒跚行",
-      "rank": 524,
-      "readers": 96304
-    },
-    {
-      "title": "惊！穷养的电子男友咋成大佬了？",
-      "author": "流浪苍耳",
-      "rank": 525,
-      "readers": 95018
-    },
-    {
-      "title": "三角洲：五选四，脚踢林树XDD",
-      "author": "打困鱼",
-      "rank": 526,
-      "readers": 94672
-    },
-    {
-      "title": "家父李建成，开局玄武门",
-      "author": "这个八戒有点傻",
-      "rank": 527,
-      "readers": 94484
-    },
-    {
-      "title": "逃荒被弃，孤女携系统捡漏囤满仓",
-      "author": "柳姐之作",
-      "rank": 528,
-      "readers": 94378
-    },
-    {
-      "title": "无妄迷航",
-      "author": "杏兔奶",
-      "rank": 529,
-      "readers": 94253
-    },
-    {
-      "title": "我一盗墓贼，你让我参加全球死考",
-      "author": "大梦不觉醒",
-      "rank": 530,
-      "readers": 93859
-    },
-    {
-      "title": "九代单传的小纨绔一下乡就结婚了",
-      "author": "六个颜色",
-      "rank": 531,
-      "readers": 93355
-    },
-    {
-      "title": "大明，怪力皇孙只想好好种地",
-      "author": "门劫裂夫",
-      "rank": 532,
-      "readers": 93294
-    },
-    {
-      "title": "小可怜被偷人生，顶级豪门来团宠",
-      "author": "青鹫",
-      "rank": 533,
-      "readers": 92237
-    },
-    {
-      "title": "大秦封神：扶苏哪吒换乘重生",
-      "author": "红途玫瑰",
-      "rank": 534,
-      "readers": 92222
-    },
-    {
-      "title": "全网围观，病弱学妹戏耍刑侦王牌",
-      "author": "依然觉得寒冷",
-      "rank": 535,
-      "readers": 91632
-    },
-    {
-      "title": "穿越六十年代成为老登的悠闲生活",
-      "author": "下酒小菜",
-      "rank": 536,
-      "readers": 90960
-    },
-    {
-      "title": "全能顶流女星重生，卷疯娱乐圈",
-      "author": "金安似锦",
-      "rank": 537,
-      "readers": 90207
-    },
-    {
-      "title": "大明洪武：开局复活永乐帝",
-      "author": "醒爷",
-      "rank": 538,
-      "readers": 89554
-    },
-    {
-      "title": "年代58：从副食店柜员开始享福",
-      "author": "摇钱树树树",
-      "rank": 539,
-      "readers": 88361
-    },
-    {
-      "title": "规则怪谈：王子总是对我垂涎欲滴",
-      "author": "总有青葱",
-      "rank": 540,
-      "readers": 88331
-    },
-    {
-      "title": "没血条？你管这绝美NPC叫病弱",
-      "author": "大天使伽百列",
-      "rank": 541,
-      "readers": 88324
-    },
-    {
-      "title": "心理解剖者",
-      "author": "虫宝宝",
-      "rank": 542,
-      "readers": 88139
-    },
-    {
-      "title": "网恋跑路被逮，重欲反派亲上瘾了",
-      "author": "咸甜都吃",
-      "rank": 543,
-      "readers": 88120
-    },
-    {
-      "title": "我穿越就是来当皇帝的！！",
-      "author": "希腊奶BBA",
-      "rank": 544,
-      "readers": 87334
-    },
-    {
-      "title": "满级法医从实习开始",
-      "author": "楚砚尘",
-      "rank": 545,
-      "readers": 86082
-    },
-    {
-      "title": "夜半贪欢",
-      "author": "天难蓝",
-      "rank": 546,
-      "readers": 85798
-    },
-    {
-      "title": "殉国一万次：满朝文武求我别死！",
-      "author": "莫问青莲",
-      "rank": 547,
-      "readers": 84241
-    },
-    {
-      "title": "穿越中世纪教皇：我圣殿骑士呢？",
-      "author": "宇宙无敌超级霹雳暴龙",
-      "rank": 548,
-      "readers": 83403
-    },
-    {
-      "title": "开局冷宫装哑，暴君听心声杀疯了",
-      "author": "逸澜幻梦",
-      "rank": 549,
-      "readers": 81504
-    },
-    {
-      "title": "致命班级游戏：开局获得唯一天赋",
-      "author": "爱吃饭的小凡",
-      "rank": 550,
-      "readers": 81136
+      "readers": 94021
     },
     {
       "title": "童话世界的国王",
       "author": "南方的安心",
-      "rank": 551,
-      "readers": 81013
+      "rank": 522,
+      "readers": 93845
     },
     {
-      "title": "破案需要我这样的人才【刑侦】",
-      "author": "未曾设想",
-      "rank": 552,
-      "readers": 80445
+      "title": "伪装财阀千金，豪门家主抢着打钱",
+      "author": "干锅肥肠c",
+      "rank": 523,
+      "readers": 93603
+    },
+    {
+      "title": "穿成黑暗男频文的男主契约兽",
+      "author": "暮云边",
+      "rank": 524,
+      "readers": 93422
+    },
+    {
+      "title": "大秦封神：扶苏哪吒换乘重生",
+      "author": "红途玫瑰",
+      "rank": 525,
+      "readers": 92793
+    },
+    {
+      "title": "朕惯坏了贵妃，不能不管她",
+      "author": "蹒跚行",
+      "rank": 526,
+      "readers": 92601
+    },
+    {
+      "title": "穿越异世：我带瓶邪黑花木筏求生",
+      "author": "昭月松",
+      "rank": 527,
+      "readers": 91041
+    },
+    {
+      "title": "惊！穷养的电子男友咋成大佬了？",
+      "author": "流浪苍耳",
+      "rank": 528,
+      "readers": 91007
+    },
+    {
+      "title": "心理解剖者",
+      "author": "虫宝宝",
+      "rank": 529,
+      "readers": 90174
+    },
+    {
+      "title": "高精力债主对我生理性上瘾",
+      "author": "紫小七",
+      "rank": 530,
+      "readers": 89793
+    },
+    {
+      "title": "刚满十八岁，全NBA为我摆烂？",
+      "author": "爱吃茶瓜子",
+      "rank": 531,
+      "readers": 88761
+    },
+    {
+      "title": "规则怪谈：王子总是对我垂涎欲滴",
+      "author": "总有青葱",
+      "rank": 532,
+      "readers": 88413
+    },
+    {
+      "title": "在恐怖游戏里谈的恋爱千奇百怪",
+      "author": "奔跑的桃子",
+      "rank": 533,
+      "readers": 88378
+    },
+    {
+      "title": "全网围观，病弱学妹戏耍刑侦王牌",
+      "author": "依然觉得寒冷",
+      "rank": 534,
+      "readers": 88158
     },
     {
       "title": "姐姐被拐17年，我穿回去杀疯了",
       "author": "深夜走心",
-      "rank": 553,
-      "readers": 80138
+      "rank": 535,
+      "readers": 87853
     },
     {
-      "title": "灵泉空间，开局1942",
-      "author": "青衫尺",
-      "rank": 554,
-      "readers": 80137
+      "title": "万人迷神颜顶流只想演炮灰",
+      "author": "番茄土豆楠",
+      "rank": 536,
+      "readers": 87240
     },
     {
-      "title": "别抢！她雕刻的小动物真不能赐福",
-      "author": "来米啦",
-      "rank": 555,
-      "readers": 80063
+      "title": "夜半贪欢",
+      "author": "天难蓝",
+      "rank": 537,
+      "readers": 84282
     },
     {
-      "title": "九叔世界的邪修者",
-      "author": "光明重临",
-      "rank": 556,
-      "readers": 79180
-    },
-    {
-      "title": "末世：快跑！小哑巴她又说话了",
-      "author": "木土土028",
-      "rank": 557,
-      "readers": 78887
-    },
-    {
-      "title": "西幻：被异族大姐姐宠坏的领主",
-      "author": "寒川白",
-      "rank": 558,
-      "readers": 78674
-    },
-    {
-      "title": "盗笔：穿成张起灵姑姑",
-      "author": "雪糕99",
-      "rank": 559,
-      "readers": 78365
-    },
-    {
-      "title": "综影视：兔子会咬人",
-      "author": "不好笑的西瓜",
-      "rank": 560,
-      "readers": 78136
-    },
-    {
-      "title": "快穿：一睁眼，柔则请求善待宜修",
-      "author": "爱吃土豆的土豆粉",
-      "rank": 561,
-      "readers": 77726
-    },
-    {
-      "title": "小山河",
-      "author": "北斗二娘",
-      "rank": 562,
-      "readers": 77720
-    },
-    {
-      "title": "转生兔子：我能无限复制自己",
-      "author": "雪山海豚",
-      "rank": 563,
-      "readers": 77649
-    },
-    {
-      "title": "当个社畜，怎么成凶案嫌疑人了？",
-      "author": "一斤小胖墩",
-      "rank": 564,
-      "readers": 77162
-    },
-    {
-      "title": "逼我当恶女？反手把系统上交国家",
-      "author": "可爱的黄钰",
-      "rank": 565,
-      "readers": 76937
-    },
-    {
-      "title": "妖武乱世：从赶山娶妻开始",
-      "author": "霸县一刀",
-      "rank": 566,
-      "readers": 76252
-    },
-    {
-      "title": "穿进恐怖副本，但我是漂亮娇妻诶",
-      "author": "做饭鸭鸭",
-      "rank": 567,
-      "readers": 76127
-    },
-    {
-      "title": "综影视：最终赢家",
-      "author": "刁钻古怪",
-      "rank": 568,
-      "readers": 75737
-    },
-    {
-      "title": "带着拼夕夕在40",
-      "author": "水边柳杨",
-      "rank": 569,
-      "readers": 75292
-    },
-    {
-      "title": "误入欢乐颂，怪她呼吸都在赚钱咯",
-      "author": "落生辉",
-      "rank": 570,
-      "readers": 75045
+      "title": "满级法医从实习开始",
+      "author": "楚砚尘",
+      "rank": 538,
+      "readers": 83847
     },
     {
       "title": "分手三年后重逢，他再度失控",
       "author": "叶畔溪",
-      "rank": 571,
-      "readers": 74451
+      "rank": 539,
+      "readers": 83671
     },
     {
-      "title": "三夫临门：为她，个个红了眼",
-      "author": "若于",
-      "rank": 572,
-      "readers": 74418
+      "title": "大明，怪力皇孙只想好好种地",
+      "author": "门劫裂夫",
+      "rank": 540,
+      "readers": 82983
     },
     {
-      "title": "谎言成真系统整顿大如传",
-      "author": "无痕wuhenn",
-      "rank": 573,
-      "readers": 74060
+      "title": "西幻：被异族大姐姐宠坏的领主",
+      "author": "寒川白",
+      "rank": 541,
+      "readers": 82014
     },
     {
-      "title": "1934：开局一袋精盐",
-      "author": "瞒瞒瞒瞒",
-      "rank": 574,
-      "readers": 73797
+      "title": "别抢！她雕刻的小动物真不能赐福",
+      "author": "来米啦",
+      "rank": 542,
+      "readers": 81962
     },
     {
-      "title": "都市风流高手！",
-      "author": "好鱼上水",
-      "rank": 575,
-      "readers": 73569
+      "title": "穿进恐怖副本，但我是漂亮娇妻诶",
+      "author": "做饭鸭鸭",
+      "rank": 543,
+      "readers": 81125
     },
     {
-      "title": "铁血长征：我把失散的红军捡回来",
-      "author": "小苏打不掺水",
-      "rank": 576,
-      "readers": 73484
+      "title": "破案需要我这样的人才【刑侦】",
+      "author": "未曾设想",
+      "rank": 544,
+      "readers": 80486
     },
     {
-      "title": "魔女的农场：生存游戏建造家园",
-      "author": "南北鸳",
-      "rank": 577,
-      "readers": 73377
+      "title": "我穿越就是来当皇帝的！！",
+      "author": "希腊奶BBA",
+      "rank": 545,
+      "readers": 80332
     },
     {
-      "title": "剁剁剁剁，全都剁了包包子",
-      "author": "梅花小K",
-      "rank": 578,
-      "readers": 72941
-    },
-    {
-      "title": "末世：恶毒前女友勾男主又爱又恨",
-      "author": "妩眠夏",
-      "rank": 579,
-      "readers": 72811
-    },
-    {
-      "title": "网游：开局窃取无限复活",
-      "author": "一年弥天",
-      "rank": 580,
-      "readers": 72723
-    },
-    {
-      "title": "末路求生游戏，开局一辆大巴车",
-      "author": "洛时达",
-      "rank": 581,
-      "readers": 72659
+      "title": "九叔世界的邪修者",
+      "author": "光明重临",
+      "rank": 546,
+      "readers": 79835
     },
     {
       "title": "病弱白月光在帝王怀里娇里娇气",
       "author": "小青梅啦",
-      "rank": 582,
-      "readers": 72157
+      "rank": 547,
+      "readers": 78526
     },
     {
-      "title": "全息游戏当神偷，偷完他的偷你的",
-      "author": "卫斯瑞",
-      "rank": 583,
-      "readers": 71486
+      "title": "妖武乱世：从赶山娶妻开始",
+      "author": "霸县一刀",
+      "rank": 548,
+      "readers": 78390
     },
     {
-      "title": "民国影视，从娶妻神仙姐姐开始",
-      "author": "爱猫的老鼠2号",
-      "rank": 584,
-      "readers": 70960
+      "title": "普女向导也会被顶级哨兵强制爱吗",
+      "author": "松饼大人",
+      "rank": 549,
+      "readers": 78317
     },
     {
-      "title": "三嫁阎君",
-      "author": "王权月初",
-      "rank": 585,
-      "readers": 69770
+      "title": "综影视：兔子会咬人",
+      "author": "不好笑的西瓜",
+      "rank": 550,
+      "readers": 78260
     },
     {
-      "title": "拼盘一家人，供出个状元郎",
-      "author": "橙芒荔蕉",
-      "rank": 586,
-      "readers": 69701
+      "title": "你尔多隆吗！爹是皇帝我是小皇帝",
+      "author": "生物狗永不认输",
+      "rank": 551,
+      "readers": 78125
     },
     {
-      "title": "抢我青梅？我，第一世家少主",
-      "author": "大学呆四年",
-      "rank": 587,
-      "readers": 69600
+      "title": "小山河",
+      "author": "北斗二娘",
+      "rank": 552,
+      "readers": 78063
     },
     {
-      "title": "赶海：1982我靠情报系统发家",
-      "author": "邪恶的龙",
-      "rank": 588,
-      "readers": 69492
+      "title": "综影视：最终赢家",
+      "author": "刁钻古怪",
+      "rank": 553,
+      "readers": 78036
     },
     {
-      "title": "网恋渣男后，只想去父留子",
-      "author": "空梦花",
-      "rank": 589,
-      "readers": 69456
+      "title": "KPL第一野王，你怎么还有副业",
+      "author": "纸上长生",
+      "rank": 554,
+      "readers": 77494
     },
     {
-      "title": "穿成男频文反派女霸总，但才五岁",
-      "author": "妙芝霖",
-      "rank": 590,
-      "readers": 69293
+      "title": "当个社畜，怎么成凶案嫌疑人了？",
+      "author": "一斤小胖墩",
+      "rank": 555,
+      "readers": 77380
     },
     {
-      "title": "极寒末世：重生囤货深山躺平",
-      "author": "薄言归沐",
-      "rank": 591,
-      "readers": 69103
+      "title": "带着拼夕夕在40",
+      "author": "水边柳杨",
+      "rank": 556,
+      "readers": 77255
     },
     {
-      "title": "重生76，带着四个前妻发家致富",
-      "author": "冒冒",
-      "rank": 592,
-      "readers": 68916
+      "title": "逼我当恶女？反手把系统上交国家",
+      "author": "可爱的黄钰",
+      "rank": 557,
+      "readers": 76925
+    },
+    {
+      "title": "末世：恶毒前女友勾男主又爱又恨",
+      "author": "妩眠夏",
+      "rank": 558,
+      "readers": 76150
+    },
+    {
+      "title": "灵泉空间，开局1942",
+      "author": "青衫尺",
+      "rank": 559,
+      "readers": 75939
+    },
+    {
+      "title": "快穿：一睁眼，柔则请求善待宜修",
+      "author": "爱吃土豆的土豆粉",
+      "rank": 560,
+      "readers": 75866
+    },
+    {
+      "title": "盗笔：穿成张起灵姑姑",
+      "author": "雪糕99",
+      "rank": 561,
+      "readers": 75690
+    },
+    {
+      "title": "末路求生游戏，开局一辆大巴车",
+      "author": "洛时达",
+      "rank": 562,
+      "readers": 75274
+    },
+    {
+      "title": "网游：开局窃取无限复活",
+      "author": "一年弥天",
+      "rank": 563,
+      "readers": 75087
+    },
+    {
+      "title": "谎言成真系统整顿大如传",
+      "author": "无痕wuhenn",
+      "rank": 564,
+      "readers": 75030
     },
     {
       "title": "继承奶奶的堂单，我成了仙家头子",
       "author": "桃子酒香",
-      "rank": 593,
-      "readers": 68915
+      "rank": 565,
+      "readers": 74253
     },
     {
-      "title": "帐中香小外室勾勾手，将军折断腰",
-      "author": "妍知暖",
-      "rank": 594,
-      "readers": 68726
+      "title": "1934：开局一袋精盐",
+      "author": "瞒瞒瞒瞒",
+      "rank": 566,
+      "readers": 73651
+    },
+    {
+      "title": "都市风流高手！",
+      "author": "好鱼上水",
+      "rank": 567,
+      "readers": 73227
+    },
+    {
+      "title": "重生76，带着四个前妻发家致富",
+      "author": "冒冒",
+      "rank": 568,
+      "readers": 72804
+    },
+    {
+      "title": "魔女的农场：生存游戏建造家园",
+      "author": "南北鸳",
+      "rank": 569,
+      "readers": 72574
+    },
+    {
+      "title": "三夫临门：为她，个个红了眼",
+      "author": "若于",
+      "rank": 570,
+      "readers": 71890
+    },
+    {
+      "title": "年代：刚穿越，知青媳妇就回了城",
+      "author": "百望三",
+      "rank": 571,
+      "readers": 71466
+    },
+    {
+      "title": "穿越中世纪教皇：我圣殿骑士呢？",
+      "author": "宇宙无敌超级霹雳暴龙",
+      "rank": 572,
+      "readers": 71284
+    },
+    {
+      "title": "铁血长征：我把失散的红军捡回来",
+      "author": "小苏打不掺水",
+      "rank": 573,
+      "readers": 71206
+    },
+    {
+      "title": "年代：和老爹进城，结果他入赘了",
+      "author": "张紫淇",
+      "rank": 574,
+      "readers": 71135
+    },
+    {
+      "title": "抢我青梅？我，第一世家少主",
+      "author": "大学呆四年",
+      "rank": 575,
+      "readers": 71083
+    },
+    {
+      "title": "全息游戏当神偷，偷完他的偷你的",
+      "author": "卫斯瑞",
+      "rank": 576,
+      "readers": 70891
+    },
+    {
+      "title": "误入欢乐颂，怪她呼吸都在赚钱咯",
+      "author": "落生辉",
+      "rank": 577,
+      "readers": 70723
+    },
+    {
+      "title": "转生兔子：我能无限复制自己",
+      "author": "雪山海豚",
+      "rank": 578,
+      "readers": 70307
+    },
+    {
+      "title": "末世：快跑！小哑巴她又说话了",
+      "author": "木土土028",
+      "rank": 579,
+      "readers": 70055
+    },
+    {
+      "title": "三嫁阎君",
+      "author": "王权月初",
+      "rank": 580,
+      "readers": 69990
+    },
+    {
+      "title": "网恋渣男后，只想去父留子",
+      "author": "空梦花",
+      "rank": 581,
+      "readers": 69618
+    },
+    {
+      "title": "万人嫌小可怜重生成皇帝亲生的崽",
+      "author": "芒果笑笑",
+      "rank": 582,
+      "readers": 69542
+    },
+    {
+      "title": "妈妈，我也要拿大结果吗？",
+      "author": "我爱三角恋",
+      "rank": 583,
+      "readers": 68428
+    },
+    {
+      "title": "斩神：靠神明打赏走上巅峰",
+      "author": "姜羡之",
+      "rank": 584,
+      "readers": 68301
     },
     {
       "title": "穿书，反派一家的富豪亲戚回来了",
       "author": "爱吃手工麦饺的天阳峰",
-      "rank": 595,
-      "readers": 68629
+      "rank": 585,
+      "readers": 68147
+    },
+    {
+      "title": "夫人离婚后，军阀大佬一夜白头",
+      "author": "初点点",
+      "rank": 586,
+      "readers": 68090
+    },
+    {
+      "title": "赛博求生：假圣母宽恕谁了？",
+      "author": "本不本",
+      "rank": 587,
+      "readers": 67532
+    },
+    {
+      "title": "拼盘一家人，供出个状元郎",
+      "author": "橙芒荔蕉",
+      "rank": 588,
+      "readers": 67272
+    },
+    {
+      "title": "娘子冷骚稳，纨绔夫君日日沦陷",
+      "author": "易水岚",
+      "rank": 589,
+      "readers": 66847
+    },
+    {
+      "title": "婆婆生三胎让我养，我甩出离婚证",
+      "author": "芒果吃土豆",
+      "rank": 590,
+      "readers": 66594
+    },
+    {
+      "title": "末世了，还好我是人外",
+      "author": "矢车菊",
+      "rank": 591,
+      "readers": 65751
+    },
+    {
+      "title": "开局六零年，先把黑市掏空",
+      "author": "戮骏侯",
+      "rank": 592,
+      "readers": 65678
     },
     {
       "title": "公路求生，升级抽取MC生物能力",
       "author": "经常摸鱼",
+      "rank": 593,
+      "readers": 65092
+    },
+    {
+      "title": "鹊起，豹变，三尺天！",
+      "author": "龙秋源",
+      "rank": 594,
+      "readers": 64538
+    },
+    {
+      "title": "极寒末世：重生囤货深山躺平",
+      "author": "薄言归沐",
+      "rank": 595,
+      "readers": 63962
+    },
+    {
+      "title": "综影视：开局抽到小纸人",
+      "author": "黑锦鲤",
       "rank": 596,
-      "readers": 68195
+      "readers": 63676
     },
     {
       "title": "天黑别出门？我唯一道士怕什么！",
       "author": "后端工程师",
       "rank": 597,
-      "readers": 67884
-    },
-    {
-      "title": "开局六零年，先把黑市掏空",
-      "author": "戮骏侯",
-      "rank": 598,
-      "readers": 67774
-    },
-    {
-      "title": "年代：和老爹进城，结果他入赘了",
-      "author": "张紫淇",
-      "rank": 599,
-      "readers": 67584
-    },
-    {
-      "title": "末世了，还好我是人外",
-      "author": "矢车菊",
-      "rank": 600,
-      "readers": 66953
-    },
-    {
-      "title": "妈妈，我也要拿大结果吗？",
-      "author": "我爱三角恋",
-      "rank": 601,
-      "readers": 66783
-    },
-    {
-      "title": "KPL第一野王，你怎么还有副业",
-      "author": "纸上长生",
-      "rank": 602,
-      "readers": 66431
-    },
-    {
-      "title": "一九七九，妻子要报恩那我不当人",
-      "author": "简布洛芬",
-      "rank": 603,
-      "readers": 65904
-    },
-    {
-      "title": "夫人离婚后，军阀大佬一夜白头",
-      "author": "初点点",
-      "rank": 604,
-      "readers": 65891
-    },
-    {
-      "title": "婆婆生三胎让我养，我甩出离婚证",
-      "author": "芒果吃土豆",
-      "rank": 605,
-      "readers": 65016
-    },
-    {
-      "title": "神雕：穿成穆念慈，改写杨过命运",
-      "author": "柳檀",
-      "rank": 606,
-      "readers": 64646
-    },
-    {
-      "title": "万人嫌小可怜重生成皇帝亲生的崽",
-      "author": "芒果笑笑",
-      "rank": 607,
-      "readers": 64503
-    },
-    {
-      "title": "林秘书上任，开局正家风！",
-      "author": "最爱跳楼机",
-      "rank": 608,
-      "readers": 63931
-    },
-    {
-      "title": "综影视：开局抽到小纸人",
-      "author": "黑锦鲤",
-      "rank": 609,
-      "readers": 63731
-    },
-    {
-      "title": "重生！战神的糟糠前妻一胎四宝了",
-      "author": "为你去浪",
-      "rank": 610,
-      "readers": 63155
+      "readers": 63440
     },
     {
       "title": "我在病娇重女修仙界杀出重围",
       "author": "狐狸金波",
-      "rank": 611,
-      "readers": 62155
-    },
-    {
-      "title": "综影视，开局我成了李相夷表弟",
-      "author": "香芋星球湫",
-      "rank": 612,
-      "readers": 61369
-    },
-    {
-      "title": "闪婚，真千金嫁给了军阀大佬",
-      "author": "初点点",
-      "rank": 613,
-      "readers": 60464
-    },
-    {
-      "title": "恐怖副本：反派亲妈她有无限诡币",
-      "author": "木幺儿",
-      "rank": 614,
-      "readers": 60094
-    },
-    {
-      "title": "被神兽逆推后，我成了万道之源",
-      "author": "羊杨阳洋",
-      "rank": 615,
-      "readers": 59897
-    },
-    {
-      "title": "参加荒野求生综艺后，我人设塌了",
-      "author": "寒雨沉香",
-      "rank": 616,
-      "readers": 59493
+      "rank": 598,
+      "readers": 63011
     },
     {
       "title": "洪荒：截教首徒，先天紫霄雷体",
       "author": "我真不是笔神",
-      "rank": 617,
-      "readers": 59065
+      "rank": 599,
+      "readers": 62973
     },
     {
-      "title": "斩神：靠神明打赏走上巅峰",
-      "author": "姜羡之",
-      "rank": 618,
-      "readers": 58990
+      "title": "赶海：1982我靠情报系统发家",
+      "author": "邪恶的龙",
+      "rank": 600,
+      "readers": 62773
+    },
+    {
+      "title": "神雕：穿成穆念慈，改写杨过命运",
+      "author": "柳檀",
+      "rank": 601,
+      "readers": 62763
+    },
+    {
+      "title": "民国影视，从娶妻神仙姐姐开始",
+      "author": "爱猫的老鼠2号",
+      "rank": 602,
+      "readers": 62625
+    },
+    {
+      "title": "大乾：开局按住女帝强行手术",
+      "author": "湖心怪客",
+      "rank": 603,
+      "readers": 62548
+    },
+    {
+      "title": "恐怖副本：反派亲妈她有无限诡币",
+      "author": "木幺儿",
+      "rank": 604,
+      "readers": 62484
+    },
+    {
+      "title": "一九七九，妻子要报恩那我不当人",
+      "author": "简布洛芬",
+      "rank": 605,
+      "readers": 62337
+    },
+    {
+      "title": "林秘书上任，开局正家风！",
+      "author": "最爱跳楼机",
+      "rank": 606,
+      "readers": 62292
     },
     {
       "title": "重生韩娱，靠熊猫妹拿到大结果了",
       "author": "昼歧",
-      "rank": 619,
-      "readers": 58914
+      "rank": 607,
+      "readers": 61984
     },
     {
-      "title": "你尔多隆吗！爹是皇帝我是小皇帝",
-      "author": "生物狗永不认输",
-      "rank": 620,
-      "readers": 57421
+      "title": "重生！战神的糟糠前妻一胎四宝了",
+      "author": "为你去浪",
+      "rank": 608,
+      "readers": 61538
     },
     {
-      "title": "阴骸录",
-      "author": "吉诚",
-      "rank": 621,
-      "readers": 57197
+      "title": "万人嫌反派炮灰成了早逝白月光",
+      "author": "烤串梦女",
+      "rank": 609,
+      "readers": 61435
     },
     {
       "title": "谍战：我赤脚车夫，杀光小鬼子",
       "author": "北雁南飞",
-      "rank": 622,
-      "readers": 56599
-    },
-    {
-      "title": "开局平衡车，带瓶邪黑花公路求生",
-      "author": "半扇秋",
-      "rank": 623,
-      "readers": 56492
-    },
-    {
-      "title": "综影视：软妹被疯批病娇强制爱了",
-      "author": "大帅很奈斯",
-      "rank": 624,
-      "readers": 55824
+      "rank": 610,
+      "readers": 58251
     },
     {
       "title": "禁忌黑苹果",
       "author": "夏威夷帆船",
-      "rank": 625,
-      "readers": 55183
+      "rank": 611,
+      "readers": 58105
     },
     {
-      "title": "今古传奇之转房，",
-      "author": "蝙蝠的眼睛",
-      "rank": 626,
-      "readers": 54789
+      "title": "综影视：软妹被疯批病娇强制爱了",
+      "author": "大帅很奈斯",
+      "rank": 612,
+      "readers": 57866
     },
     {
-      "title": "洪荒：吾为群星主，独曜万古",
-      "author": "星夜沉天涯",
-      "rank": 627,
-      "readers": 54541
+      "title": "刚成状元，家人造反成功了？",
+      "author": "反感喝热水",
+      "rank": 613,
+      "readers": 57063
     },
     {
       "title": "什么诡异？那是我柔弱可欺的家人",
       "author": "枝南棠",
-      "rank": 628,
-      "readers": 54398
+      "rank": 614,
+      "readers": 56545
+    },
+    {
+      "title": "今古传奇之转房，",
+      "author": "蝙蝠的眼睛",
+      "rank": 615,
+      "readers": 56478
     },
     {
       "title": "嗲精撒娇怪和亲哥在综艺爆火",
       "author": "酸枣茯苓茶",
-      "rank": 629,
-      "readers": 53965
+      "rank": 616,
+      "readers": 55921
+    },
+    {
+      "title": "参加荒野求生综艺后，我人设塌了",
+      "author": "寒雨沉香",
+      "rank": 617,
+      "readers": 55856
+    },
+    {
+      "title": "闪婚，真千金嫁给了军阀大佬",
+      "author": "初点点",
+      "rank": 618,
+      "readers": 55591
+    },
+    {
+      "title": "综影视，开局我成了李相夷表弟",
+      "author": "香芋星球湫",
+      "rank": 619,
+      "readers": 55566
+    },
+    {
+      "title": "尸体换死士？我只是行侠仗义罢了",
+      "author": "落樱天候",
+      "rank": 620,
+      "readers": 55535
+    },
+    {
+      "title": "叶子成为麒麟女，孟总艰难追妻",
+      "author": "沐兮所求",
+      "rank": 621,
+      "readers": 55333
+    },
+    {
+      "title": "阴骸录",
+      "author": "吉诚",
+      "rank": 622,
+      "readers": 54587
+    },
+    {
+      "title": "让你破案，你搁这分享犯罪经验？",
+      "author": "每日审判",
+      "rank": 623,
+      "readers": 54584
     },
     {
       "title": "官宣了！我和顶流挚友是双向暗恋",
       "author": "陆迢",
+      "rank": 624,
+      "readers": 54356
+    },
+    {
+      "title": "靖哥哥对不起襄阳不能没有吕大人",
+      "author": "终极番茄",
+      "rank": 625,
+      "readers": 54311
+    },
+    {
+      "title": "还珠：乾隆跪着宠的香妃甜又娇",
+      "author": "幸运淼子吖",
+      "rank": 626,
+      "readers": 54138
+    },
+    {
+      "title": "被神兽逆推后，我成了万道之源",
+      "author": "羊杨阳洋",
+      "rank": 627,
+      "readers": 53717
+    },
+    {
+      "title": "暗香盈帐：高冷家主今天爬床了吗",
+      "author": "奶糖甜甜",
+      "rank": 628,
+      "readers": 53118
+    },
+    {
+      "title": "弹幕说我老实本分的夫君是大反派",
+      "author": "白芥子火",
+      "rank": 629,
+      "readers": 52867
+    },
+    {
+      "title": "竹马出道后成了我本命",
+      "author": "二水i",
       "rank": 630,
-      "readers": 53896
+      "readers": 52346
     },
     {
       "title": "NBA模板乔丹，劝科比逼宫湖人",
       "author": "石缝里的豌豆",
       "rank": 631,
-      "readers": 53675
-    },
-    {
-      "title": "穿越云南虫谷：献王妃求生指南",
-      "author": "似雪忆流年",
-      "rank": 632,
-      "readers": 53610
-    },
-    {
-      "title": "鹊起，豹变，三尺天！",
-      "author": "龙秋源",
-      "rank": 633,
-      "readers": 53496
-    },
-    {
-      "title": "万人嫌反派炮灰成了早逝白月光",
-      "author": "烤串梦女",
-      "rank": 634,
-      "readers": 52780
-    },
-    {
-      "title": "要杀死一个疯子怎么这么难！",
-      "author": "奔跑的桃子",
-      "rank": 635,
-      "readers": 52745
+      "readers": 51676
     },
     {
       "title": "无敌二皇子，朱元璋心态炸了！",
       "author": "妆阁小帘垂",
-      "rank": 636,
-      "readers": 52470
+      "rank": 632,
+      "readers": 51374
     },
     {
-      "title": "刚成状元，家人造反成功了？",
-      "author": "反感喝热水",
-      "rank": 637,
-      "readers": 52187
-    },
-    {
-      "title": "叶子成为麒麟女，孟总艰难追妻",
-      "author": "沐兮所求",
-      "rank": 638,
-      "readers": 52147
-    },
-    {
-      "title": "身为刑警，但师从汉尼拔",
-      "author": "朱二先生",
-      "rank": 639,
-      "readers": 51781
+      "title": "要杀死一个疯子怎么这么难！",
+      "author": "奔跑的桃子",
+      "rank": 633,
+      "readers": 51316
     },
     {
       "title": "男主为爱发疯，但你只想好好活着",
       "author": "一条冷酷的犬",
-      "rank": 640,
-      "readers": 51684
+      "rank": 634,
+      "readers": 50980
     },
     {
-      "title": "暗香盈帐：高冷家主今天爬床了吗",
-      "author": "奶糖甜甜",
-      "rank": 641,
-      "readers": 51378
+      "title": "拒帮小叔养子被逼离婚，婆家悔疯",
+      "author": "嗨鲸落",
+      "rank": 635,
+      "readers": 50698
     },
     {
-      "title": "竹马出道后成了我本命",
-      "author": "二水i",
-      "rank": 642,
-      "readers": 50634
-    },
-    {
-      "title": "兽语锦衣卫，开局病娇公主粘上我",
-      "author": "吞噬天帝",
-      "rank": 643,
-      "readers": 50522
+      "title": "穿成正韩旗后在kpop登顶了",
+      "author": "长吉不长吉",
+      "rank": 636,
+      "readers": 50561
     },
     {
       "title": "开局：获得混沌珠",
       "author": "坐着听风雨",
-      "rank": 644,
-      "readers": 50386
-    },
-    {
-      "title": "听真千金心声，皇城权贵瑟瑟发抖",
-      "author": "凤点江山",
-      "rank": 645,
-      "readers": 50352
-    },
-    {
-      "title": "还珠：乾隆跪着宠的香妃甜又娇",
-      "author": "幸运淼子吖",
-      "rank": 646,
-      "readers": 50333
-    },
-    {
-      "title": "咚咚锵？不，通天代",
-      "author": "平行世界的安布雷拉",
-      "rank": 647,
-      "readers": 49733
-    },
-    {
-      "title": "穿越兽世，前男友们都馋哭了",
-      "author": "宋讼",
-      "rank": 648,
-      "readers": 49291
+      "rank": 637,
+      "readers": 49678
     },
     {
       "title": "你攀高枝，我带崽逃荒养出异姓王",
       "author": "一瓶雪花膏",
-      "rank": 649,
-      "readers": 48772
+      "rank": 638,
+      "readers": 48238
+    },
+    {
+      "title": "知否：庶女变公主，盛家塌天富贵",
+      "author": "诶露",
+      "rank": 639,
+      "readers": 48100
+    },
+    {
+      "title": "开局平衡车，带瓶邪黑花公路求生",
+      "author": "半扇秋",
+      "rank": 640,
+      "readers": 48097
     },
     {
       "title": "穿越四零，开局全村被屠",
       "author": "麻花小萌",
+      "rank": 641,
+      "readers": 48034
+    },
+    {
+      "title": "咚咚锵？不，通天代",
+      "author": "平行世界的安布雷拉",
+      "rank": 642,
+      "readers": 47968
+    },
+    {
+      "title": "末世小娇软，疯批老公强制爱",
+      "author": "一一三三",
+      "rank": 643,
+      "readers": 47831
+    },
+    {
+      "title": "兽语锦衣卫，开局病娇公主粘上我",
+      "author": "吞噬天帝",
+      "rank": 644,
+      "readers": 47510
+    },
+    {
+      "title": "穿越兽世，前男友们都馋哭了",
+      "author": "宋讼",
+      "rank": 645,
+      "readers": 46992
+    },
+    {
+      "title": "什么？成为星际皇族也要抱大腿",
+      "author": "当星河闪烁",
+      "rank": 646,
+      "readers": 46876
+    },
+    {
+      "title": "综影视：气运拿来吧你",
+      "author": "桃夭南栀",
+      "rank": 647,
+      "readers": 46797
+    },
+    {
+      "title": "胎穿四六，我和我娘是老乡",
+      "author": "周大小姐",
+      "rank": 648,
+      "readers": 46745
+    },
+    {
+      "title": "谍战：我在敌营撒霉运",
+      "author": "黄石英",
+      "rank": 649,
+      "readers": 45298
+    },
+    {
+      "title": "炼天炉：双修就变强，我横推无敌",
+      "author": "寂冷不冷",
       "rank": 650,
-      "readers": 48491
+      "readers": 45137
     },
     {
       "title": "恶毒女配言出法随，全修仙界遭殃",
       "author": "爱吃脆皮乳鸽",
       "rank": 651,
-      "readers": 48295
-    },
-    {
-      "title": "拒帮小叔养子被逼离婚，婆家悔疯",
-      "author": "嗨鲸落",
-      "rank": 652,
-      "readers": 48229
+      "readers": 45095
     },
     {
       "title": "直播：不是，你们真刷啊",
       "author": "火炙三文鱼寿司",
-      "rank": 653,
-      "readers": 47961
-    },
-    {
-      "title": "穿成正韩旗后在kpop登顶了",
-      "author": "长吉不长吉",
-      "rank": 654,
-      "readers": 47201
-    },
-    {
-      "title": "末世小娇软，疯批老公强制爱",
-      "author": "一一三三",
-      "rank": 655,
-      "readers": 46099
-    },
-    {
-      "title": "什么？成为星际皇族也要抱大腿",
-      "author": "当星河闪烁",
-      "rank": 656,
-      "readers": 45875
-    },
-    {
-      "title": "尸体换死士？我只是行侠仗义罢了",
-      "author": "落樱天候",
-      "rank": 657,
-      "readers": 44789
-    },
-    {
-      "title": "龙阙暗刃：无名护山河",
-      "author": "妖孽哥",
-      "rank": 658,
-      "readers": 44672
-    },
-    {
-      "title": "综影视：今天也在变强",
-      "author": "喜欢橘猫的善哉善哉",
-      "rank": 659,
-      "readers": 44174
-    },
-    {
-      "title": "睁眼被卖？我搬空家底独自逃荒",
-      "author": "昭木",
-      "rank": 660,
-      "readers": 43832
-    },
-    {
-      "title": "综影视：气运拿来吧你",
-      "author": "桃夭南栀",
-      "rank": 661,
-      "readers": 43806
+      "rank": 652,
+      "readers": 44889
     },
     {
       "title": "老实人怎么谈恋爱，都那么老实了",
       "author": "江畔独步灬寻花",
-      "rank": 662,
-      "readers": 43636
+      "rank": 653,
+      "readers": 44748
     },
     {
-      "title": "胎穿四六，我和我娘是老乡",
-      "author": "周大小姐",
-      "rank": 663,
-      "readers": 43146
+      "title": "龙阙暗刃：无名护山河",
+      "author": "妖孽哥",
+      "rank": 654,
+      "readers": 43274
     },
     {
-      "title": "妖狐书生：从进京赶考开始",
-      "author": "气食牛",
-      "rank": 664,
-      "readers": 42759
-    },
-    {
-      "title": "宗门系统：我徒儿都是天命主角！",
-      "author": "河粉粉",
-      "rank": 665,
-      "readers": 42268
-    },
-    {
-      "title": "谍战：我在敌营撒霉运",
-      "author": "黄石英",
-      "rank": 666,
-      "readers": 41655
-    },
-    {
-      "title": "大乾：开局按住女帝强行手术",
-      "author": "湖心怪客",
-      "rank": 667,
-      "readers": 41607
-    },
-    {
-      "title": "这仙道把好男人变成妹啊！",
-      "author": "雷普斯顿",
-      "rank": 668,
-      "readers": 41366
-    },
-    {
-      "title": "逆徒！我才不要成为你的小娇妻",
-      "author": "爱跳舞的大猪蹄子",
-      "rank": 669,
-      "readers": 41160
+      "title": "睁眼被卖？我搬空家底独自逃荒",
+      "author": "昭木",
+      "rank": 655,
+      "readers": 42257
     },
     {
       "title": "姐妹群穿！杀杀杀！极品跪求饶命",
       "author": "曲梨瑶",
-      "rank": 670,
-      "readers": 40891
-    },
-    {
-      "title": "与天下为敌后，我成了魔头逆徒",
-      "author": "慵懒的竹林猫",
-      "rank": 671,
-      "readers": 40858
-    },
-    {
-      "title": "天降小福星，帅府全家宠上天",
-      "author": "小鸭不吃草",
-      "rank": 672,
-      "readers": 40276
-    },
-    {
-      "title": "男团选秀，万人迷就是要撩撩撩！",
-      "author": "温情匿旧酒",
-      "rank": 673,
-      "readers": 39570
-    },
-    {
-      "title": "夫管严怎么了？那魔头唤我小祖宗",
-      "author": "路有棋",
-      "rank": 674,
-      "readers": 39460
-    },
-    {
-      "title": "末世开宾馆，小岁宝成末日团宠",
-      "author": "酥染玖",
-      "rank": 675,
-      "readers": 38467
-    },
-    {
-      "title": "苦命村妇",
-      "author": "夜晚的狼",
-      "rank": 676,
-      "readers": 38100
-    },
-    {
-      "title": "捡走疯批反派大魔头做夫君生崽崽",
-      "author": "酌酌不月",
-      "rank": 677,
-      "readers": 37538
-    },
-    {
-      "title": "重生成系统，开局绑定国家",
-      "author": "红色的柿子",
-      "rank": 678,
-      "readers": 36219
-    },
-    {
-      "title": "游戏入侵：吃完云南菌子逛仙界",
-      "author": "万象留白",
-      "rank": 679,
-      "readers": 36215
-    },
-    {
-      "title": "当凤傲天的妹妹被死敌妖宗拐走",
-      "author": "斯嘉一",
-      "rank": 680,
-      "readers": 36060
+      "rank": 656,
+      "readers": 41772
     },
     {
       "title": "当满级大佬闯入幸存游戏后",
       "author": "岁拾伍",
-      "rank": 681,
-      "readers": 35951
+      "rank": 657,
+      "readers": 41632
     },
     {
-      "title": "秀才家的傻妻是个小福星",
-      "author": "月下斜影",
-      "rank": 682,
-      "readers": 35021
+      "title": "与天下为敌后，我成了魔头逆徒",
+      "author": "慵懒的竹林猫",
+      "rank": 658,
+      "readers": 41588
     },
     {
-      "title": "重生董卓：从救驾开始再造强汉",
-      "author": "许尽欢的ma",
-      "rank": 683,
-      "readers": 35018
+      "title": "逆徒！我才不要成为你的小娇妻",
+      "author": "爱跳舞的大猪蹄子",
+      "rank": 659,
+      "readers": 41336
     },
     {
-      "title": "盗墓：花儿爷的小徒弟不好惹",
-      "author": "九九重阳ing",
-      "rank": 684,
-      "readers": 34518
+      "title": "末世开宾馆，小岁宝成末日团宠",
+      "author": "酥染玖",
+      "rank": 660,
+      "readers": 40546
     },
     {
-      "title": "游戏入侵：开局一条鱼",
-      "author": "芒果耶耶冰",
-      "rank": 685,
-      "readers": 34249
+      "title": "天降小福星，帅府全家宠上天",
+      "author": "小鸭不吃草",
+      "rank": 661,
+      "readers": 38769
     },
     {
-      "title": "陆大人是童养夫",
-      "author": "萧方缘",
-      "rank": 686,
-      "readers": 34077
+      "title": "夫管严怎么了？那魔头唤我小祖宗",
+      "author": "路有棋",
+      "rank": 662,
+      "readers": 37882
     },
     {
-      "title": "春秋：从逆转田氏代齐开始",
-      "author": "弥渡",
-      "rank": 687,
-      "readers": 33997
+      "title": "宗门系统：我徒儿都是天命主角！",
+      "author": "河粉粉",
+      "rank": 663,
+      "readers": 37693
     },
     {
-      "title": "我吃剁椒鱼的第4本书",
-      "author": "我吃剁椒鱼头",
-      "rank": 688,
-      "readers": 33350
+      "title": "苦命村妇",
+      "author": "夜晚的狼",
+      "rank": 664,
+      "readers": 36878
+    },
+    {
+      "title": "捡走疯批反派大魔头做夫君生崽崽",
+      "author": "酌酌不月",
+      "rank": 665,
+      "readers": 36571
+    },
+    {
+      "title": "男团选秀，万人迷就是要撩撩撩！",
+      "author": "温情匿旧酒",
+      "rank": 666,
+      "readers": 36292
     },
     {
       "title": "小警大用之市局风云1",
       "author": "顺手牵虎",
-      "rank": 689,
-      "readers": 32885
+      "rank": 667,
+      "readers": 34824
     },
     {
-      "title": "龙隐7号",
-      "author": "击月",
-      "rank": 690,
-      "readers": 32736
+      "title": "游戏入侵：吃完云南菌子逛仙界",
+      "author": "万象留白",
+      "rank": 668,
+      "readers": 34628
     },
     {
       "title": "锦鲤鼠鼠我怎么变成了魔王护！",
       "author": "任雪",
-      "rank": 691,
-      "readers": 32606
-    },
-    {
-      "title": "鬼灭：玩家当然是万人迷",
-      "author": "柠栀Mr",
-      "rank": 692,
-      "readers": 32456
+      "rank": 669,
+      "readers": 34496
     },
     {
       "title": "替嫁，白天秀才郎晚上狼秀才",
       "author": "有钱哥哥",
-      "rank": 693,
-      "readers": 32418
+      "rank": 670,
+      "readers": 33973
     },
     {
-      "title": "魂穿农女有空间战神王爷独予盛宠",
-      "author": "柴小妞",
-      "rank": 694,
-      "readers": 32334
+      "title": "穿成废柴，开局洞房娇纵女配",
+      "author": "蓝色冰咖啡",
+      "rank": 671,
+      "readers": 33971
     },
     {
-      "title": "【美恐】恐怖片反派都想独占我",
-      "author": "印斯茅斯居民海鲜过敏",
-      "rank": 695,
-      "readers": 32330
-    },
-    {
-      "title": "重生了，但是在女尊世界",
-      "author": "目瞪口呆",
-      "rank": 696,
-      "readers": 32112
-    },
-    {
-      "title": "人到中年会透视，捡漏鉴宝美女伴",
-      "author": "忧伤的摇头",
-      "rank": 697,
-      "readers": 32081
+      "title": "三国，我的大哥是吕布",
+      "author": "阿东正传",
+      "rank": 672,
+      "readers": 33744
     },
     {
       "title": "法医：别签字，死者头上有词条！",
       "author": "八倍镜看月亮",
-      "rank": 698,
-      "readers": 31473
+      "rank": 673,
+      "readers": 33703
     },
     {
-      "title": "出府后，小夫妻的市井谋生录",
-      "author": "宸落长安",
-      "rank": 699,
-      "readers": 31358
+      "title": "秀才家的傻妻是个小福星",
+      "author": "月下斜影",
+      "rank": 674,
+      "readers": 33592
     },
     {
-      "title": "案上乔",
-      "author": "行苇",
-      "rank": 700,
-      "readers": 30675
+      "title": "三国之白袍儒将",
+      "author": "十二缘",
+      "rank": 675,
+      "readers": 33496
     },
     {
-      "title": "诡异公寓：跟瓶邪黑花胖同居了",
-      "author": "橘子Tang",
-      "rank": 701,
-      "readers": 30307
+      "title": "神算风流高手",
+      "author": "笑谈明月望春风",
+      "rank": 676,
+      "readers": 33474
     },
     {
-      "title": "盗墓：背后灵她势必要拿he剧本",
-      "author": "洛稚",
-      "rank": 702,
-      "readers": 30078
-    },
-    {
-      "title": "游戏降临：我果然是天命之子",
-      "author": "猫柚又",
-      "rank": 703,
-      "readers": 29623
+      "title": "陆大人是童养夫",
+      "author": "萧方缘",
+      "rank": 677,
+      "readers": 32864
     },
     {
       "title": "盗墓：魅魔她连黑寡夫都敢打",
       "author": "青椒小鱼",
-      "rank": 704,
-      "readers": 29347
+      "rank": 678,
+      "readers": 32751
     },
     {
-      "title": "刚断亲，好兄弟连夜把我送他姐床",
-      "author": "没有怪怪o",
-      "rank": 705,
-      "readers": 28981
+      "title": "龙隐7号",
+      "author": "击月",
+      "rank": 679,
+      "readers": 32675
     },
     {
-      "title": "蛇生子",
-      "author": "云三平",
-      "rank": 706,
-      "readers": 28253
+      "title": "游戏入侵：开局一条鱼",
+      "author": "芒果耶耶冰",
+      "rank": 680,
+      "readers": 32215
     },
     {
-      "title": "大小姐她啊重生先刨祖坟",
-      "author": "猫胡子卷卷",
-      "rank": 707,
-      "readers": 27277
+      "title": "盗墓：花儿爷的小徒弟不好惹",
+      "author": "九九重阳ing",
+      "rank": 681,
+      "readers": 32017
     },
     {
-      "title": "地窖逃生后，我在八零刑警队封神",
-      "author": "月莫",
-      "rank": 708,
-      "readers": 27106
+      "title": "鬼灭：玩家当然是万人迷",
+      "author": "柠栀Mr",
+      "rank": 682,
+      "readers": 31723
+    },
+    {
+      "title": "【美恐】恐怖片反派都想独占我",
+      "author": "印斯茅斯居民海鲜过敏",
+      "rank": 683,
+      "readers": 31695
+    },
+    {
+      "title": "神医：刚下山就被美女总裁睡了！",
+      "author": "幻空飞鱼",
+      "rank": 684,
+      "readers": 31507
+    },
+    {
+      "title": "我吃剁椒鱼的第4本书",
+      "author": "我吃剁椒鱼头",
+      "rank": 685,
+      "readers": 31091
     },
     {
       "title": "都说了不要拉欧皇进求生游戏啊！",
       "author": "再吃亿口叭",
-      "rank": 709,
-      "readers": 25735
+      "rank": 686,
+      "readers": 30644
+    },
+    {
+      "title": "游戏降临：我果然是天命之子",
+      "author": "猫柚又",
+      "rank": 687,
+      "readers": 30381
+    },
+    {
+      "title": "魂穿农女有空间战神王爷独予盛宠",
+      "author": "柴小妞",
+      "rank": 688,
+      "readers": 30342
+    },
+    {
+      "title": "案上乔",
+      "author": "行苇",
+      "rank": 689,
+      "readers": 30284
+    },
+    {
+      "title": "出府后，小夫妻的市井谋生录",
+      "author": "宸落长安",
+      "rank": 690,
+      "readers": 30133
+    },
+    {
+      "title": "重生了，但是在女尊世界",
+      "author": "目瞪口呆",
+      "rank": 691,
+      "readers": 29958
+    },
+    {
+      "title": "大小姐她啊重生先刨祖坟",
+      "author": "猫胡子卷卷",
+      "rank": 692,
+      "readers": 29810
+    },
+    {
+      "title": "盗墓：背后灵她势必要拿he剧本",
+      "author": "洛稚",
+      "rank": 693,
+      "readers": 29506
+    },
+    {
+      "title": "刚断亲，好兄弟连夜把我送他姐床",
+      "author": "没有怪怪o",
+      "rank": 694,
+      "readers": 28997
     },
     {
       "title": "绑定魅力系统后，我成了游戏主播",
       "author": "孑崽每天都在犯困",
-      "rank": 710,
-      "readers": 24817
+      "rank": 695,
+      "readers": 28576
     },
     {
-      "title": "纨绔小姐她天天想退婚",
-      "author": "南瓜酱子",
-      "rank": 711,
-      "readers": 23836
+      "title": "地窖逃生后，我在八零刑警队封神",
+      "author": "月莫",
+      "rank": 696,
+      "readers": 28172
     },
     {
-      "title": "执绾",
-      "author": "一片纭",
-      "rank": 712,
-      "readers": 22628
+      "title": "蛇生子",
+      "author": "云三平",
+      "rank": 697,
+      "readers": 27863
     },
     {
-      "title": "盗笔：情人越多越气派",
-      "author": "想想怎么取昵称",
-      "rank": 713,
-      "readers": 21877
+      "title": "重生成系统，开局绑定国家",
+      "author": "红色的柿子",
+      "rank": 698,
+      "readers": 27089
     },
     {
-      "title": "午夜枕边书：一晚一个恐怖小故事",
-      "author": "太阿秀",
-      "rank": 714,
-      "readers": 21332
+      "title": "诡异公寓：跟瓶邪黑花胖同居了",
+      "author": "橘子Tang",
+      "rank": 699,
+      "readers": 26929
     },
     {
-      "title": "国家风水有问题，女帝请我出山",
-      "author": "大茄子",
-      "rank": 715,
-      "readers": 20582
-    },
-    {
-      "title": "与探花郎食肉记",
-      "author": "叶有山",
-      "rank": 716,
-      "readers": 19528
-    },
-    {
-      "title": "新重案组一",
-      "author": "星加月",
-      "rank": 717,
-      "readers": 19454
-    },
-    {
-      "title": "包青天",
-      "author": "古金明",
-      "rank": 718,
-      "readers": 18681
-    },
-    {
-      "title": "揽明珠入怀",
-      "author": "蜉羽",
-      "rank": 719,
-      "readers": 18172
+      "title": "满门抄斩那日，我怀了他的孩子",
+      "author": "奋进的萝卜",
+      "rank": 700,
+      "readers": 23920
     },
     {
       "title": "穿越1948：烽烟囤货人",
       "author": "鱿鱼豆豆",
-      "rank": 720,
-      "readers": 17357
+      "rank": 701,
+      "readers": 23668
     },
     {
-      "title": "盗墓：求神不如求我",
-      "author": "这只小鱼",
-      "rank": 721,
-      "readers": 16940
+      "title": "午夜枕边书：一晚一个恐怖小故事",
+      "author": "太阿秀",
+      "rank": 702,
+      "readers": 23554
     },
     {
-      "title": "盗笔：孩子静悄悄，必定在作妖",
-      "author": "梦想穷成花三郎",
-      "rank": 722,
-      "readers": 16798
+      "title": "九叔：龙虎山天师，请雷祖降临",
+      "author": "魅力四射的世界",
+      "rank": 703,
+      "readers": 23514
     },
     {
-      "title": "游戏入侵：美食幻想乡",
-      "author": "道长偏爱荔枝",
-      "rank": 723,
-      "readers": 16595
+      "title": "纨绔小姐她天天想退婚",
+      "author": "南瓜酱子",
+      "rank": 704,
+      "readers": 23198
+    },
+    {
+      "title": "新重案组一",
+      "author": "星加月",
+      "rank": 705,
+      "readers": 22486
+    },
+    {
+      "title": "盗笔：情人越多越气派",
+      "author": "想想怎么取昵称",
+      "rank": 706,
+      "readers": 22069
+    },
+    {
+      "title": "执绾",
+      "author": "一片纭",
+      "rank": 707,
+      "readers": 21852
+    },
+    {
+      "title": "你一个县局刑警，凭啥专破悬案？",
+      "author": "初秋微寒",
+      "rank": 708,
+      "readers": 20297
+    },
+    {
+      "title": "揽明珠入怀",
+      "author": "蜉羽",
+      "rank": 709,
+      "readers": 20011
+    },
+    {
+      "title": "国家风水有问题，女帝请我出山",
+      "author": "大茄子",
+      "rank": 710,
+      "readers": 19997
+    },
+    {
+      "title": "包青天",
+      "author": "古金明",
+      "rank": 711,
+      "readers": 18656
     },
     {
       "title": "盗墓：灵摆药师每天都在被人觊觎",
       "author": "猫咪不加班",
-      "rank": 724,
-      "readers": 15549
+      "rank": 712,
+      "readers": 18196
     },
     {
-      "title": "让你当法医，你把悬案全破了？",
-      "author": "韬星尘",
-      "rank": 725,
-      "readers": 14580
+      "title": "盗墓：求神不如求我",
+      "author": "这只小鱼",
+      "rank": 713,
+      "readers": 16027
     },
     {
-      "title": "痞子兵王在都市",
-      "author": "砚中书海",
-      "rank": 726,
-      "readers": 14263
+      "title": "游戏入侵：美食幻想乡",
+      "author": "道长偏爱荔枝",
+      "rank": 714,
+      "readers": 16004
     },
     {
-      "title": "绯烬",
-      "author": "许清端",
-      "rank": 727,
-      "readers": 13457
+      "title": "盗笔：孩子静悄悄，必定在作妖",
+      "author": "梦想穷成花三郎",
+      "rank": 715,
+      "readers": 15196
     },
     {
       "title": "第七个新娘沈秀云",
       "author": "黄土地里的向日葵",
-      "rank": 728,
-      "readers": 13283
+      "rank": 716,
+      "readers": 15176
+    },
+    {
+      "title": "痞子兵王在都市",
+      "author": "砚中书海",
+      "rank": 717,
+      "readers": 14171
     },
     {
       "title": "阴棺契：鬼眼龙妻",
       "author": "陈酌",
-      "rank": 729,
-      "readers": 12423
+      "rank": 718,
+      "readers": 12718
     },
     {
-      "title": "盗墓：吴家小三爷的超能力小狗",
-      "author": "灵药谷的夏洛蒂",
-      "rank": 730,
-      "readers": 11671
-    },
-    {
-      "title": "抗战1938：社恐在民国开宝箱",
-      "author": "菊花鱼",
-      "rank": 731,
-      "readers": 11286
+      "title": "绯烬",
+      "author": "许清端",
+      "rank": 719,
+      "readers": 12715
     },
     {
       "title": "盗墓：人间浪客不厌山",
       "author": "文鑫泷",
-      "rank": 732,
-      "readers": 11238
+      "rank": 720,
+      "readers": 12621
+    },
+    {
+      "title": "盗墓：吴家小三爷的超能力小狗",
+      "author": "灵药谷的夏洛蒂",
+      "rank": 721,
+      "readers": 10929
+    },
+    {
+      "title": "穿越民国病美人，被九门团宠了",
+      "author": "小渝与彤",
+      "rank": 722,
+      "readers": 10865
+    },
+    {
+      "title": "抗战1938：社恐在民国开宝箱",
+      "author": "菊花鱼",
+      "rank": 723,
+      "readers": 10399
     },
     {
       "title": "穿越三十年代：我靠拼夕夕活下去",
       "author": "菊花鱼",
-      "rank": 733,
-      "readers": 9209
-    },
-    {
-      "title": "柏林之外",
-      "author": "99个钟头",
-      "rank": 734,
-      "readers": 7566
+      "rank": 724,
+      "readers": 8820
     },
     {
       "title": "三年不让碰，我开启了桃花运",
       "author": "天亮了再说",
-      "rank": 735,
-      "readers": 4024
-    },
-    {
-      "title": "跪下，我乃护国狂枭",
-      "author": "红薯乔二爷",
-      "rank": 736,
-      "readers": 2666
+      "rank": 725,
+      "readers": 4027
     },
     {
       "title": "路边捡了个女总裁，让我娶她",
       "author": "勇闯天下dallas",
-      "rank": 737,
-      "readers": 2639
+      "rank": 726,
+      "readers": 2515
     },
     {
-      "title": "让你躺平当奶爸你替老婆杀穿黑道",
-      "author": "荔枝青禾",
-      "rank": 738,
-      "readers": 2442
-    },
-    {
-      "title": "离婚当天，五个女总裁堵门求婚",
-      "author": "情缘qiu",
-      "rank": 739,
-      "readers": 2136
+      "title": "狼王归来之孟星",
+      "author": "用户犟犟",
+      "rank": 727,
+      "readers": 2323
     },
     {
       "title": "分红十八块八？我单干年入千万",
       "author": "努力的小蜗",
-      "rank": 740,
-      "readers": 1926
+      "rank": 728,
+      "readers": 1937
+    },
+    {
+      "title": "离婚当天，五个女总裁堵门求婚",
+      "author": "情缘qiu",
+      "rank": 729,
+      "readers": 1932
+    },
+    {
+      "title": "五个未婚妻，我大佬身份藏不住了",
+      "author": "在吃瓜的猹",
+      "rank": 730,
+      "readers": 1436
     }
   ]
 }
